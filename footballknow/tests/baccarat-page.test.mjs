@@ -3,14 +3,14 @@ import assert from 'node:assert/strict';
 import {JSDOM} from 'jsdom';
 import {createDeck,DEFAULT_RATES,STORAGE_KEY,dealShoe} from '../public/baccarat-core.mjs';
 import {restoreStudySession,priorContext,recordStudyBet} from '../public/baccarat-study.mjs';
-import {derivedRoad} from '../public/baccarat-roads.mjs';
+import {bigRoad,derivedRoad} from '../public/baccarat-roads.mjs';
 const dom=new JSDOM('<main id="main"></main>',{url:'https://example.test/#/baccarat'});
 Object.assign(globalThis,{document:dom.window.document,window:dom.window,location:dom.window.location,localStorage:dom.window.localStorage,FormData:dom.window.FormData});
 const {renderBaccarat}=await import('../public/baccarat-page.mjs');
 const q=s=>document.querySelector(s),click=s=>q(s).click();
 function set(selector,value,event='input'){q(selector).value=value;q(selector).dispatchEvent(new dom.window.Event(event,{bubbles:true}));}
 function submit(){q('#bac-bet-form').dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true}));}
-function seed(extra={}){localStorage.clear();localStorage.setItem(STORAGE_KEY,JSON.stringify({version:1,id:'test',deck:createDeck(),createdAt:'2026-11-23',revealed:0,rounds:[],pending:[],rates:{...DEFAULT_RATES},...extra}));}
+function seed(extra={}){localStorage.clear();localStorage.setItem(STORAGE_KEY,JSON.stringify({version:1,id:'test',view:'study',deck:createDeck(),createdAt:'2026-11-23',revealed:0,rounds:[],pending:[],rates:{...DEFAULT_RATES},...extra}));}
 function saved(){return restoreStudySession(localStorage.getItem(STORAGE_KEY));}
 test('complete 70-hand order is visible immediately; arbitrary entries settle and retain reasoning on reload',()=>{
  seed();let stop=renderBaccarat();
@@ -40,4 +40,29 @@ test('past context excludes the selected and future hands; notes are escaped and
 
 test('the first complete shoe is saved before any wager or selection',()=>{
  localStorage.clear();let stop=renderBaccarat();const original=saved().deck;assert.equal(dealShoe(original).length,70);stop();stop=renderBaccarat();assert.deepEqual(saved().deck,original);stop();
+});
+
+test('26-hand prefix hides future results, skips 27 without a wager, settles 28, and survives reload',()=>{
+ seed({view:'replay'});let stop=renderBaccarat();const deck=saved().deck,hands=dealShoe(deck);
+ set('#bac-start-select','26','change');
+ assert.match(q('.bac-current-roads h2').textContent,/前 26 口/);assert.match(q('.bac-ticket h2').textContent,/第 27 口/);
+ assert.equal(q('.bac-order-hand'),null);assert.equal(q('.playing-card'),null);assert.equal(q('#bac-start-select').options[27].textContent,'前 27 口');
+ assert.equal(q('.bac-big-road').querySelectorAll('.bac-road-cell').length,bigRoad(hands.slice(0,26)).cells.length);
+ assert.deepEqual([...document.querySelectorAll('.bac-lower')].map(e=>e.querySelectorAll('.bac-road-cell').length),[1,2,3].map(n=>derivedRoad(hands.slice(0,26),n).length));
+ click('[data-replay-skip]');assert.match(q('.bac-ticket h2').textContent,/第 28 口/);assert.match(q('.bac-statistics').textContent,/0 口有投注 · 1 口跳过/);
+ assert.equal(saved().replay.active.rounds[0].hand,27);assert.deepEqual(saved().replay.active.rounds[0].bets,[]);
+ set('#bac-amount','100');set('#bac-type','P','change');q('#bac-replay-bet-form').dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true}));
+ assert.equal(saved().replay.active.cursor,27);assert.equal(q('[data-replay-skip]').disabled,true);
+ stop();stop=renderBaccarat();assert.equal(saved().replay.active.pending[0].stake,10000);click('[data-replay-reveal]');
+ assert.match(q('.bac-ticket h2').textContent,/第 29 口/);assert.match(q('.bac-statistics').textContent,/1 口有投注 · 1 口跳过/);assert.equal(saved().replay.active.rounds[1].hand,28);
+ set('#bac-replay-review','第28口复盘');assert.equal(saved().replay.active.rounds[1].review,'第28口复盘');assert.deepEqual(saved().deck,deck);
+ const totalText=q('.bac-statistics').textContent;stop();stop=renderBaccarat();assert.equal(q('.bac-statistics').textContent,totalText);assert.equal(saved().study.entries.length,0);stop();
+});
+test('changing replay start preserves previous run and retrospective records; last hand stops cleanly',()=>{
+ seed({view:'replay'});const stop=renderBaccarat();set('#bac-start-select','26','change');click('[data-replay-skip]');const id=saved().replay.active.id;
+ set('#bac-start-select','69','change');assert.equal(saved().replay.history[0].id,id);click('[data-replay-skip]');assert.equal(q('[data-replay-skip]'),null);assert.equal(q('#bac-replay-bet-form'),null);assert.match(q('.bac-ticket').textContent,/已开完/);
+ click('[data-replay-run]');assert.equal(saved().replay.active.cursor,27);assert.match(q('.bac-ticket h2').textContent,/第 28 口/);
+ click('[data-bac-mode=study]');assert.equal(document.querySelectorAll('.bac-order-hand').length,70);click('[data-hand="42"]');submit();const entry=saved().study.entries[0];
+ click('[data-replay-after]');assert.equal(saved().replay.active.start,42);assert.match(q('.bac-ticket h2').textContent,/第 43 口/);assert.deepEqual(saved().study.entries[0],entry);
+ set('#bac-start-select','70','change');assert.doesNotMatch(q('.bac-statistics h2').textContent,/71/);stop();
 });

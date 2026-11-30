@@ -2,6 +2,9 @@ import {main,esc,pageHeading} from './ui.mjs';
 import {BET_NAMES,STORAGE_KEY,dealShoe,amountCents,settleRound,ledgerTotals,cardLabel,validRates} from './baccarat-core.mjs';
 import {bigRoad,derivedRoad,roadProbe} from './baccarat-roads.mjs';
 import {STUDY_METHODS,newStudySession,restoreStudySession,studyEntry,recordStudyBet,priorContext,outcomeExplanation,studyRounds} from './baccarat-study.mjs';
+import {ensureReplay,startReplay} from './baccarat-replay.mjs';
+import {paintReplay} from './baccarat-replay-ui.mjs';
+function restoreBaccarat(raw){const s=restoreStudySession(raw);ensureReplay(s);return s;}
 const money=n=>(n/100).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
 const profitText=n=>(n>0?'+':'')+money(n);
 const profitClass=n=>n>0?'bac-profit':n<0?'bac-loss':'bac-neutral';
@@ -36,24 +39,40 @@ function legacyHtml(session,hands){
  const rounds=session.rounds.map((r,i)=>settleRound(hands[i],r.bets,r.rates)),totals=ledgerTotals(rounds);
  return `<details class="bac-legacy"><summary>此前逐口练习记录（保留原数据）</summary><p>${totals.rounds} 口有投注，投入 ${money(totals.stake)}，净盈亏 <span class="${profitClass(totals.profit)}">${profitText(totals.profit)}</span>。与本次看完整靴后的模拟分开统计。</p>${rounds.filter(r=>r.tickets.length).map(r=>`<p>第 ${r.number} 口：${r.tickets.map(t=>`${BET_NAMES[t.type]} ${money(t.stake)} / ${statusLabel[t.status]} / ${profitText(t.profit)}`).join('；')}</p>`).join('')}${session.pending.length?`<p>旧版尚未开牌的待投注：${session.pending.map(b=>BET_NAMES[b.type]+' '+money(b.stake)).join('；')}，未纳入已结算金额。</p>`:''}</details>`;
 }
-function rulesHtml(rates,open){return `<details id="bac-rules" ${open?'open':''}><summary>模拟规则与净赔率设置</summary><p>每靴 8 副共 416 张牌，随机洗牌后连续发牌，不放回；不烧牌、不设截牌。一次展示 70 口，若整靴纸牌不足 70 口则重新洗整靴。</p><p>8、9 点例牌停止补牌，其余按<a href="${RULE_SOURCE}" target="_blank" rel="noopener noreferrer">庄闲补牌表</a>发牌。对子按首两张牌的牌面相同判定。幸运 6＝庄家以 6 点胜；幸运 7＝闲家三张牌合计 7 点胜。</p><p>以下为可调整的模拟净赔率。赢时返还本金加盈利；默认庄赢扣 5% 佣金，庄闲遇和退回本金，附加项独立结算，金额四舍五入至分。同一口保留首次记录投注时的赔率。</p><form id="bac-rates" class="bac-rates">${Object.entries(rates).map(([k,v])=>`<label>${({L6two:'幸运6（两张）',L6three:'幸运6（三张）'})[k]||BET_NAMES[k]}<input name="${k}" type="number" min="0" max="1000" step="0.01" value="${v}" required></label>`).join('')}<button class="button secondary">保存后续新记录赔率</button><span id="bac-rate-message" role="status"></span></form><p class="note">虚拟金额研究，资料保存在本浏览器，保留最近 20 靴。已看完整结果后的模拟不能作为事前预测命中率；下三路不代表下一口的胜率。</p></details>`;}
+function rulesHtml(rates,open){return `<details id="bac-rules" ${open?'open':''}><summary>模拟规则与净赔率设置</summary><p>每靴 8 副共 416 张牌，随机洗牌后连续发牌，不放回；不烧牌、不设截牌。每靴准备 70 口，可选逐口显示或整靴回看；若整靴纸牌不足 70 口则重新洗整靴。</p><p>8、9 点例牌停止补牌，其余按<a href="${RULE_SOURCE}" target="_blank" rel="noopener noreferrer">庄闲补牌表</a>发牌。对子按首两张牌的牌面相同判定。幸运 6＝庄家以 6 点胜；幸运 7＝闲家三张牌合计 7 点胜。</p><p>以下为可调整的模拟净赔率。赢时返还本金加盈利；默认庄赢扣 5% 佣金，庄闲遇和退回本金，附加项独立结算，金额四舍五入至分。同一口保留首次记录投注时的赔率。</p><form id="bac-rates" class="bac-rates">${Object.entries(rates).map(([k,v])=>`<label>${({L6two:'幸运6（两张）',L6three:'幸运6（三张）'})[k]||BET_NAMES[k]}<input name="${k}" type="number" min="0" max="1000" step="0.01" value="${v}" required></label>`).join('')}<button class="button secondary">保存后续新记录赔率</button><span id="bac-rate-message" role="status"></span></form><p class="note">虚拟金额研究，资料保存在本浏览器，保留最近 20 靴。已看完整结果后的模拟不能作为事前预测命中率；下三路不代表下一口的胜率。</p></details>`;}
 export function renderBaccarat(){
  let session,notice='',amount='100',type='B',ended=false,rateOpen=false,fullRoadsOpen=true,archives=[],fresh=false;
- try{const raw=localStorage.getItem(STORAGE_KEY);fresh=!raw;session=raw?restoreStudySession(raw):newStudySession();}catch{session=newStudySession();notice='之前的本机记录未能读取；当前新靴暂未保存。';}
- try{const raw=JSON.parse(localStorage.getItem(ARCHIVE_KEY)||'[]');if(!Array.isArray(raw))throw Error();archives=raw.slice(-20).map(s=>restoreStudySession(JSON.stringify(s)));}catch{notice='历史靴记录未能读取，当前靴仍可研究。';}
+ try{const raw=localStorage.getItem(STORAGE_KEY);fresh=!raw;session=raw?restoreBaccarat(raw):newStudySession();}catch{session=newStudySession();notice='之前的本机记录未能读取；当前新靴暂未保存。';}
+ try{const raw=JSON.parse(localStorage.getItem(ARCHIVE_KEY)||'[]');if(!Array.isArray(raw))throw Error();archives=raw.slice(-20).map(s=>restoreBaccarat(JSON.stringify(s)));}catch{notice='历史靴记录未能读取，当前靴仍可研究。';}
  let hands=dealShoe(session.deck);
  function save(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(session));return true;}catch{notice='本机空间或权限不足，本次仅在当前页面保留。';return false;}}
  function archive(){
   const next=[...archives.filter(s=>s.id!==session.id),JSON.parse(JSON.stringify(session))].slice(-20);
   try{localStorage.setItem(ARCHIVE_KEY,JSON.stringify(next));archives=next;return true;}catch{notice='上一靴暂时无法保存，已保留当前靴；清理浏览器空间后再试。';return false;}
  }
+ function newShoe(){
+  if(!archive()){main.querySelector('#bac-notice').textContent=notice;return;}
+  const view=session.view;session=newStudySession();session.view=view;hands=dealShoe(session.deck);notice='已重新洗牌，上一靴已保存。';save();paint();
+ }
+ function openShoe(id){
+  const previous=archives.find(s=>s.id===id);
+  if(!previous||!archive()){main.querySelector('#bac-notice').textContent=notice;return;}
+  session=restoreBaccarat(JSON.stringify(previous));hands=dealShoe(session.deck);notice='已恢复历史靴及模拟进度。';save();paint();
+ }
  function choose(number,scroll=false){session.study.selected=Math.max(1,Math.min(hands.length,number));save();paint();if(scroll)main.querySelector('.bac-console').scrollIntoView?.({block:'start',behavior:'smooth'});}
  function paint(){
   if(ended)return;
+  if(session.view!=='study'){
+   paintReplay({main,session,hands,notice,amount,type,rateOpen,archives,ui:{roadGrid,lowerRoads,probeHtml,cardsHtml,rulesHtml},
+    onSave:save,onPaint:paint,onNotice:value=>notice=value,onDraft:(a,t)=>{amount=a;type=t;},
+    onStudy:()=>{session.view='study';save();paint();},onNew:newShoe,onShoe:openShoe,onRateOpen:value=>rateOpen=value});
+   return;
+  }
   const n=session.study.selected,hand=hands[n-1],entry=session.study.entries.find(e=>e.hand===n),rounds=studyRounds(session,hands),totals=ledgerTotals(rounds),context=priorContext(hands,n),counts={B:0,P:0,T:0};
   hands.forEach(h=>counts[h.result]++);
   main.innerHTML=pageHeading('百家乐 · 70 口路单研究','洗牌即开整靴 · 自选买入位置 · 对照盈亏与判断理由','<button class="button secondary" data-bac="new">重新洗牌 · 开出70口</button>')+
   `<p id="bac-notice" class="note" role="status">${esc(notice)}</p><div class="bac-scoreboard"><div><small>本靴已开</small><strong>${hands.length} <small>/ ${hands.length}</small></strong></div>${['B','P','T'].map(k=>`<div class="result-${k}"><small>${BET_NAMES[k]}</small><strong>${counts[k]}</strong></div>`).join('')}<div><small>模拟投入</small><strong>${money(totals.stake)}</strong></div><div class="${profitClass(totals.profit)}"><small>模拟净盈亏</small><strong>${profitText(totals.profit)}</strong></div></div>`+
+  '<div class=bac-mode-switch><button class="button secondary" data-bac-mode=replay>逐口模拟</button><button class=button aria-pressed=true>整靴回看</button><button class="button secondary" data-replay-after>从所选第 '+n+' 口后开始模拟</button></div>'+
   fullShoeHtml(hands,n,rounds)+`<section class="bac-console" aria-label="所选口投注与买入前路单">${ticketHtml(session,hands,entry)}<div class="bac-current-roads"><h2>第 ${n} 口买入前 · 大路与下三路</h2><p class="note">${n===1?'开靴第一口，尚无前序路形。':`只用第 1 至 ${n-1} 口生成，不含所选口及其后结果。`}</p><div class="bac-big-road"><h3>大路</h3>${roadGrid(bigRoad(context.prior).cells,'大路')}</div><div class="bac-lower-grid">${lowerRoads(context.prior)}</div>${probeHtml(context.prior)}</div></section>`+
   cardsHtml(hand)+reviewHtml(hand,context,entry)+statisticsHtml(rounds,hands,totals)+legacyHtml(session,hands)+
   `<details class="bac-archives"><summary>历史靴研究（${archives.filter(s=>s.id!==session.id).length} 靴）</summary><div class="bac-archive-list">${archives.filter(s=>s.id!==session.id).reverse().map(s=>{const t=ledgerTotals(studyRounds(s,dealShoe(s.deck)));return `<button class="button secondary" data-shoe="${esc(s.id)}">${esc(new Date(s.createdAt).toLocaleString('zh-CN'))} · ${t.rounds} 口模拟 · ${profitText(t.profit)}</button>`;}).join('')||'<p class="note">重新洗牌时自动保存上一靴，可回来看排列和研究记录。</p>'}</div></details>`+rulesHtml(session.rates,rateOpen);
@@ -68,6 +87,8 @@ export function renderBaccarat(){
   bind();
  }
  function bind(){
+  main.querySelector('[data-bac-mode=replay]').onclick=()=>{session.view='replay';save();paint();};
+  main.querySelector('[data-replay-after]').onclick=()=>{startReplay(session,session.study.selected);session.view='replay';save();paint();};
   main.querySelectorAll('[data-hand]').forEach(b=>b.onclick=()=>choose(Number(b.dataset.hand),true));
   main.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>choose(session.study.selected+Number(b.dataset.step)));
   main.querySelector('#bac-hand-select').onchange=e=>choose(Number(e.target.value));
@@ -81,12 +102,12 @@ export function renderBaccarat(){
   }
   main.querySelector('#bac-bet-form').onsubmit=e=>{e.preventDefault();try{recordStudyBet(session,session.study.selected,{type,stake:amountCents(amount)});notice='第 '+session.study.selected+' 口模拟投注已记录，盈亏和复盘已更新。';save();paint();}catch(err){main.querySelector('#bac-notice').textContent=err.message;}};
   main.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{const e=studyEntry(session,session.study.selected);e.bets=e.bets.filter(t=>t.type!==b.dataset.remove);notice='已移除此项模拟投注，统计已重新计算。';save();paint();});
-  main.querySelector('[data-bac="new"]').onclick=()=>{if(!archive()){main.querySelector('#bac-notice').textContent=notice;return;}session=newStudySession();hands=dealShoe(session.deck);notice='已重新洗牌并开出全部 70 口，上一靴已保存到历史靴研究。';save();paint();};
-  main.querySelectorAll('[data-shoe]').forEach(b=>b.onclick=()=>{const previous=archives.find(s=>s.id===b.dataset.shoe);if(!previous||!archive()){main.querySelector('#bac-notice').textContent=notice;return;}session=restoreStudySession(JSON.stringify(previous));hands=dealShoe(session.deck);notice='已打开历史靴，排列及研究记录保持原样。';save();paint();});
+  main.querySelector('[data-bac=new]').onclick=newShoe;
+  main.querySelectorAll('[data-shoe]').forEach(b=>b.onclick=()=>openShoe(b.dataset.shoe));
   main.querySelector('#bac-rules').ontoggle=e=>rateOpen=e.target.open;
   main.querySelector('.bac-full-roads').ontoggle=e=>fullRoadsOpen=e.target.open;
   main.querySelector('#bac-rates').onsubmit=e=>{e.preventDefault();const next=Object.fromEntries([...new FormData(e.target)].map(([k,v])=>[k,v.trim()===''?NaN:Number(v)]));if(!validRates(next)){main.querySelector('#bac-rate-message').textContent='请输入 0 至 1,000 的净赔率。';return;}session.rates=next;notice='新赔率用于尚未记录投注的口数，已有记录保持原赔率。';save();paint();};
  }
- const storage=e=>{if(e.key!==STORAGE_KEY||!e.newValue)return;try{session=restoreStudySession(e.newValue);hands=dealShoe(session.deck);notice='已读取另一页面保存的研究记录。';paint();}catch{}};
- window.addEventListener('storage',storage);if(fresh)save();paint();return()=>{ended=true;window.removeEventListener('storage',storage);};
+ const storage=e=>{if(e.key!==STORAGE_KEY||!e.newValue)return;try{session=restoreBaccarat(e.newValue);hands=dealShoe(session.deck);notice='已读取另一页面保存的研究记录。';paint();}catch{}};
+ window.addEventListener('storage',storage);ensureReplay(session);if(fresh)save();paint();return()=>{ended=true;window.removeEventListener('storage',storage);};
 }

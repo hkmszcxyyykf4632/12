@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "path": "baccarat-replay.mjs",
+      "bytes": 4214,
+      "sha256": "0bc654c8cd761735312fee8722e4a9212b6be5e48255d18e0aea3d84ef350ff5",
+      "previousSha256": null
+    },
+    {
+      "path": "baccarat-replay-ui.mjs",
+      "bytes": 11321,
+      "sha256": "93a24a1a185c0f6a998e8667df4c286ff22568e3af371c7eef4059a583ff200a",
+      "previousSha256": null
+    },
+    {
+      "path": "baccarat.css",
+      "bytes": 10411,
+      "sha256": "39d8fbb4db0476e3c0658780ade8454b12e3e0f2469cbd9d96dfef712ccf02c9",
+      "previousSha256": "c6599a2a3cec671013c5bd4ad1430baea43aeb6468709af2f3e3c00aad7334a4"
+    },
+    {
+      "path": "match-centre-research.mjs",
+      "bytes": 5623,
+      "sha256": "f61ad44c2b673e229bfe81e1c079e9c0c97588c4148f25668f6ff3047136cce4",
+      "previousSha256": "5859a59b9e72ee2fac7d6f525056f92875d9b693340da72d965469932be932b7"
+    },
+    {
+      "path": "baccarat-page.mjs",
+      "bytes": 21691,
+      "sha256": "5b38e44c4f60148a5c1a984cb6c9adb337b21ac768eaf6d36db10c6ba78a47b9",
+      "previousSha256": "c606cd35ba09702fd64a24d570fc915177f94164c072fe82e549d669cb05f689"
+    }
+  ]
+}

@@ -14,8 +14,8 @@ export function researchMatches(value,match,leagueId){
 }
 
 export function mountMatchResearch(target,match){
-  const controller=new AbortController();let value=null,tab='intent',busy=false,detailBusy=false,forecast=null;
-  target.innerHTML=`<div class="section-head"><h2>${match.finished?'本场分析与赛后验证':'本场赛前分析'}</h2><button class="button secondary compact" data-research-refresh>更新分析资料</button></div><p class="note">先看保存的预测，再展开本场依据；各入口使用同一份记录。</p><details class="analysis-disclosure" data-research-evidence><summary>阵容、赔率与比赛背景</summary><div class="tabs" role="group" aria-label="本场分析分类">${[['intent','战意与赛后验证'],['odds','赔率变化提醒'],['detail','阵容 · 天气 · 近况']].map(([k,t])=>`<button data-research-tab="${k}" aria-pressed="${k===tab}">${t}</button>`).join('')}</div><p data-research-status role="status">正在读取本场分析…</p><div data-research-content></div></details>`;
+  const controller=new AbortController();let value=null,tab='intent',busy=false,detailBusy=false,forecast=null,forecastLoading=false,forecastError='',loadError='';
+  target.innerHTML=`<div class="section-head"><h2>${match.finished?'本场分析与赛后验证':'本场赛前分析'}</h2><button class="button secondary compact" data-research-refresh>更新分析资料</button></div><p class="note">先看保存的预测，再展开本场依据；各入口使用同一份记录。</p><p data-research-status role="status">正在读取本场分析…</p><details class="analysis-disclosure" data-research-evidence><summary>阵容、赔率与比赛背景</summary><div class="tabs" role="group" aria-label="本场分析分类">${[['intent','战意与赛后验证'],['odds','赔率变化提醒'],['detail','阵容 · 天气 · 近况']].map(([k,t])=>`<button data-research-tab="${k}" aria-pressed="${k===tab}">${t}</button>`).join('')}</div><div data-research-content></div></details>`;
   const status=target.querySelector('[data-research-status]'),content=target.querySelector('[data-research-content]');
   const forecastPanel=document.createElement('div');target.insertBefore(forecastPanel,target.firstChild);
   function paint(){
@@ -23,7 +23,8 @@ export function mountMatchResearch(target,match){
     const current=findMatch(match.id)||match;
     const row={...value?.match,...current,quotes:[...(value?.match?.quotes||[]),...quotesForMatch(markets,current)]};
     const opened=forecastPanel.querySelector('details[data-forecast-full]')?.open||false;
-    forecastPanel.innerHTML=value?.match?`<div class="forecast-brief">${forecastSummaryHtml({...value.match,league:league.id},forecast)}</div><details class="analysis-disclosure" data-forecast-full ${opened?'open':''}><summary>${current.finished?'两版预测与详细复盘':'初步与临场预测详情'}</summary>${forecastsHtml({...value.match,league:league.id},forecast)}</details>`:'';
+    const loading=forecastLoading&&!forecast;
+    forecastPanel.innerHTML=loading?'<div class="empty" role="status">已匹配本场比赛，正在读取保存的预测…</div>':forecastError&&!forecast?`<div class="empty" role="status">${esc(forecastError)}</div>`:value?.match?`<div class="forecast-brief">${forecastSummaryHtml({...value.match,league:league.id},forecast)}</div><details class="analysis-disclosure" data-forecast-full ${opened?'open':''}><summary>${current.finished?'两版预测与详细复盘':'初步与临场预测详情'}</summary>${forecastsHtml({...value.match,league:league.id},forecast)}</details>${forecastError?`<p role=\"status\">${esc(forecastError)}</p>`:''}`:`<div class=\"empty\" role=\"status\">${esc(loadError||value?.message||'正在匹配本场比赛并读取赛前预测…')}</div>`;
     target.querySelectorAll('[data-research-tab]').forEach(b=>{b.classList.toggle('active',b.dataset.researchTab===tab);b.setAttribute('aria-pressed',String(b.dataset.researchTab===tab));});
     content.innerHTML=tab==='intent'?motivationHtml(row):tab==='odds'?alertsHtml(row,handicapAlerts(row,{data,markets})):value?.supplement?matchResearchHtml(value.supplement):'<div class="empty">'+(detailBusy?'正在核对本场首发、近况与天气…':'打开后读取本场阵容、天气和近期战绩。')+'</div>';
   }
@@ -36,9 +37,15 @@ export function mountMatchResearch(target,match){
       if(controller.signal.aborted)return;
       if(!researchMatches(next,match,league.id))throw Error('分析与本场身份不一致，未载入这份资料。');
       value={...next,supplement:next.supplement||value?.supplement};
-      if(next.match?.id){try{forecast=await api(`/api/daily-football/${encodeURIComponent(next.match.id)}/forecast`,{signal:controller.signal,timeout:10000});}catch{forecast=null;}}
+      loadError='';
+      if(next.match?.id){
+        forecastLoading=true;forecastError='';paint();
+        try{forecast=await api(`/api/daily-football/${encodeURIComponent(next.match.id)}/forecast`,{signal:controller.signal,timeout:15000});}
+        catch{forecastError=forecast?'预测连接暂时中断，仍显示上次成功读取的记录。':'保存的预测暂时无法读取，请点击“更新分析资料”重试。';}
+        finally{forecastLoading=false;}
+      }
       status.textContent=[next.paused?'同步已暂停，显示已保存资料。':'',next.message||'',next.match?.updatedAt?'资料时间 '+new Date(next.match.updatedAt).toLocaleString('zh-CN',{hour12:false}):''].filter(Boolean).join(' ');
-    }catch(error){if(!controller.signal.aborted)status.textContent=error.message;}
+    }catch(error){if(!controller.signal.aborted){loadError=error.message;status.textContent=error.message;}}
     finally{if(detail)detailBusy=false;else busy=false;paint();}
   }
   target.querySelectorAll('[data-research-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.researchTab;paint();if(tab==='detail'&&!value?.supplement)load(true);});

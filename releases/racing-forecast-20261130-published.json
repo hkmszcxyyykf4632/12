@@ -1,0 +1,167 @@
+{
+  "releaseRevision": "01299deeb5694aca823f52ebde92e806bb3829b8",
+  "deployment": {
+    "observedIn": "Tencent command result",
+    "startedAtHK": "2026-11-30T23:47:02+08:00",
+    "endedAtHK": "2026-11-30T23:47:19+08:00",
+    "status": "published",
+    "files": 8,
+    "backup": "/var/backups/footballknow/racing-forecast-20261130T154717Z"
+  },
+  "generation": {
+    "command": "sync_racing.py forecasts --date 2026-12-02 --limit 12",
+    "cards": 9,
+    "generated": 9,
+    "existing": 0,
+    "attempted": 9,
+    "failed": [],
+    "paused": false
+  },
+  "publicCoverageAt": "2026-11-30T16:05:24.191356+00:00",
+  "meeting": {
+    "id": "2026-12-02-HV",
+    "date": "2026-12-02",
+    "course": "跑马地",
+    "races": [
+      {
+        "raceId": "2026-12-02-HV-1",
+        "status": "published",
+        "message": "赛前预测已封存。",
+        "issuedAt": "2026-11-30T15:59:05.354997+00:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "overdue": false,
+        "lastFailureAt": null,
+        "lastFailureCode": null
+      },
+      {
+        "raceId": "2026-12-02-HV-2",
+        "status": "published",
+        "message": "赛前预测已封存。",
+        "issuedAt": "2026-11-30T15:59:05.767596+00:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "overdue": false,
+        "lastFailureAt": null,
+        "lastFailureCode": null
+      },
+      {
+        "raceId": "2026-12-02-HV-3",
+        "status": "published",
+        "message": "赛前预测已封存。",
+        "issuedAt": "2026-11-30T15:59:06.014710+00:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "overdue": false,
+        "lastFailureAt": null,
+        "lastFailureCode": null
+      },
+      {
+        "raceId": "2026-12-02-HV-4",
+        "status": "published",
+        "message": "赛前预测已封存。",
+        "issuedAt": "2026-11-30T15:59:06.360333+00:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "overdue": false,
+        "lastFailureAt": null,
+        "lastFailureCode": null
+      },
+      {
+        "raceId": "2026-12-02-HV-5",
+        "status": "published",
+        "message": "赛前预测已封存。",
+        "issuedAt": "2026-11-30T15:59:06.645686+00:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "overdue": false,
+        "lastFailureAt": null,
+        "lastFailureCode": null
+      },
+      {
+        "raceId": "2026-12-02-HV-6",
+        "status": "published",
+        "message": "赛前预测已封存。",
+        "issuedAt": "2026-11-30T15:59:06.932337+00:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "overdue": false,
+        "lastFailureAt": null,
+        "lastFailureCode": null
+      },
+      {
+        "raceId": "2026-12-02-HV-7",
+        "status": "published",
+        "message": "赛前预测已封存。",
+        "issuedAt": "2026-11-30T15:59:07.160373+00:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "overdue": false,
+        "lastFailureAt": null,
+        "lastFailureCode": null
+      },
+      {
+        "raceId": "2026-12-02-HV-8",
+        "status": "published",
+        "message": "赛前预测已封存。",
+        "issuedAt": "2026-11-30T15:59:07.411983+00:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "overdue": false,
+        "lastFailureAt": null,
+        "lastFailureCode": null
+      },
+      {
+        "raceId": "2026-12-02-HV-9",
+        "status": "published",
+        "message": "赛前预测已封存。",
+        "issuedAt": "2026-11-30T15:59:07.700667+00:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "overdue": false,
+        "lastFailureAt": null,
+        "lastFailureCode": null
+      }
+    ],
+    "total": 9,
+    "published": 9,
+    "pending": 0,
+    "blocked": 0,
+    "missed": 0,
+    "cancelled": 0,
+    "overdue": 0
+  },
+  "unattendedWorkerAfterGeneration": {
+    "racing-forecasts": {
+      "intervalSeconds": 300,
+      "group": "racing",
+      "running": false,
+      "lastAttempt": "2026-11-30T16:05:23.917091+00:00",
+      "lastSuccess": "2026-11-30T16:05:24.920811+00:00",
+      "nextAttempt": "2026-11-30T16:10:23.917091+00:00",
+      "lastDurationMs": 1004,
+      "runs": 1065,
+      "failures": 294,
+      "consecutiveFailures": 0,
+      "ok": true,
+      "message": "d\": 0, \"missed\": 11, \"overdue\": 11}, {\"meetingId\": \"2026-11-25-HV\", \"total\": 9, \"published\": 7, \"missed\": 2, \"overdue\": 2}, {\"meetingId\": \"2026-11-22-ST\", \"total\": 11, \"published\": 11, \"missed\": 0, \"overdue\": 0}, {\"meetingId\": \"2026-11-18-HV\", \"total\": 9, \"published\": 8, \"missed\": 1, \"overdue\": 1}]}"
+    },
+    "football-forecasts": {
+      "intervalSeconds": 60,
+      "group": "lineups",
+      "running": false,
+      "lastAttempt": "2026-11-30T16:05:44.946564+00:00",
+      "lastSuccess": "2026-11-30T16:05:45.949909+00:00",
+      "nextAttempt": "2026-11-30T16:06:44.946564+00:00",
+      "lastDurationMs": 1003,
+      "runs": 18,
+      "failures": 0,
+      "consecutiveFailures": 0,
+      "ok": true,
+      "message": "{'checked': 0, 'generated': 0, 'queued': 0}"
+    }
+  },
+  "historicalMissesRetained": {
+    "2026-11-29-ST": 11,
+    "2026-11-25-HV": 2
+  },
+  "next96HoursFootballAudit": {
+    "checkedAt": "2026-12-01T00:17:39+08:00",
+    "source": "/api/football-forecasts?compact=true",
+    "matches": 15,
+    "initialSaved": 15,
+    "finalSaved": 0,
+    "note": "No matches in these 15 were within the two-hour final-lineup window at this audit."
+  }
+}
