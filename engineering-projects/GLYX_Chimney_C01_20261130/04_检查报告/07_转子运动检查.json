@@ -1,0 +1,12 @@
+{
+  "test": "360 degree rotation plus radial/axial displaced cases",
+  "poses": 288,
+  "pair_checks": 576,
+  "max_boolean_volume_mm3": 0,
+  "failure_threshold_mm3": 0.1,
+  "failures": [],
+  "rotor_swept_radius_mm": 38.77789444409973,
+  "minimum_housing_radius_mm": 49.961451812036145,
+  "radial_gap_with_1mm_offset_mm": 10.183557367936416,
+  "physical_starting_torque_verified": false
+}

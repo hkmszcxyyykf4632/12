@@ -1,0 +1,18 @@
+{
+  "method": "Separating half-space certificate for the complete triangle meshes. Roof underside plane z = 247 + 0.45y, units mm. Every body vertex is on/below; every roof seat vertex on/above within 0.0001 mm numerical tolerance. Triangles and their enclosed volume remain in the respective half-space.",
+  "vertices": {
+    "BODY": {
+      "min_signed_distance_mm": -262.1774342054215,
+      "max_signed_distance_mm": 1.857573833427385e-05,
+      "vertex_count": 1260
+    },
+    "ROOF_SEAT": {
+      "min_signed_distance_mm": -6.223619719895701e-06,
+      "max_signed_distance_mm": 8.00002004994377,
+      "vertex_count": 412
+    }
+  },
+  "tolerance_mm": 0.0001,
+  "separated_within_tolerance": true,
+  "interpretation": "EXACT reports an inconsistent volume at coincident faces; MANIFOLD gives subthreshold contact volume. The independent plane check resolves this pair as intended contact, not penetrating solids."
+}

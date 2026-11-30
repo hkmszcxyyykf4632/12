@@ -1,0 +1,23 @@
+[
+  {
+    "test": "rear cap turn from locked to entry",
+    "poses": 13,
+    "pair_checks": 26,
+    "max_boolean_volume_mm3": 0.008208618199205375,
+    "failures": []
+  },
+  {
+    "test": "rear cap withdraw after unlock",
+    "poses": 27,
+    "pair_checks": 54,
+    "max_boolean_volume_mm3": 0.0008047383053053636,
+    "failures": []
+  },
+  {
+    "test": "rotor withdraw after rear cap removed",
+    "poses": 37,
+    "pair_checks": 37,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  }
+]

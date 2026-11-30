@@ -1,0 +1,156 @@
+[
+  {
+    "test": "KEY_FRONT_1 turn",
+    "poses": 21,
+    "pair_checks": 63,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_FRONT_1 withdraw",
+    "poses": 11,
+    "pair_checks": 33,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_FRONT_2 turn",
+    "poses": 21,
+    "pair_checks": 63,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_FRONT_2 withdraw",
+    "poses": 11,
+    "pair_checks": 33,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_FRONT_3 turn",
+    "poses": 21,
+    "pair_checks": 63,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_FRONT_3 withdraw",
+    "poses": 11,
+    "pair_checks": 33,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_FRONT_4 turn",
+    "poses": 21,
+    "pair_checks": 63,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_FRONT_4 withdraw",
+    "poses": 11,
+    "pair_checks": 33,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_ROOF_1 turn",
+    "poses": 21,
+    "pair_checks": 63,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_ROOF_1 withdraw",
+    "poses": 11,
+    "pair_checks": 33,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_ROOF_2 turn",
+    "poses": 21,
+    "pair_checks": 63,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_ROOF_2 withdraw",
+    "poses": 11,
+    "pair_checks": 33,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_ROOF_3 turn",
+    "poses": 21,
+    "pair_checks": 63,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_ROOF_3 withdraw",
+    "poses": 11,
+    "pair_checks": 33,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_ROOF_4 turn",
+    "poses": 21,
+    "pair_checks": 63,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_ROOF_4 withdraw",
+    "poses": 11,
+    "pair_checks": 33,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_REAR_1 turn",
+    "poses": 21,
+    "pair_checks": 42,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_REAR_1 withdraw",
+    "poses": 11,
+    "pair_checks": 22,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_REAR_2 turn",
+    "poses": 21,
+    "pair_checks": 42,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "KEY_REAR_2 withdraw",
+    "poses": 11,
+    "pair_checks": 22,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "roof assembly remove after four roof keys removed",
+    "poses": 13,
+    "pair_checks": 234,
+    "max_boolean_volume_mm3": 0.0003821006024438134,
+    "failures": []
+  },
+  {
+    "test": "front assembly remove after four front keys removed",
+    "poses": 13,
+    "pair_checks": 78,
+    "max_boolean_volume_mm3": 0.024207688079360544,
+    "failures": []
+  }
+]

@@ -1,0 +1,279 @@
+{
+  "missing_html_files_or_anchors": [],
+  "images": [
+    {
+      "file": "01_底座_开始.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "02_厚壁外壳与底部进气.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "03_连续承托的前窗与玻璃压框.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "04_固定光触媒内芯与连续上升风道.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "05_斜顶采光窗与前窗搭接.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "06_厚壁排风接口与可拆锁键.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "07_可拆无电转子与后端旋锁.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "08_修正接口干涉与实体连接.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "09_底脚加固与屋顶斜面贴合.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "10_补足内芯抽出通道与薄片限位.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "11_装配检修开口与网格闭合复核.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "12_一体壁体重建与连续连接.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "13_后盖轴套实体整理.png",
+      "png_header": true,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "14_完整总装前视.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "15_后部接口与无电转子.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "16_剖面展示底部进气至室外排风.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "17_增加一体斜底导流层.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "18_斜底导流层剖面.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "19_导流层端面加厚复核.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "20_最终风道剖面.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "21_分件爆炸总览.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "22_无转子通畅接口对照.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "23_光路采样与遮挡位置.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "24_STL实体导出前的重合面清理.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "25_排风孔上缘加厚与后端整体下移2毫米.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "26_接口下移后的斜底避让复核.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "27_最终总装_完成检查并导出STL.png",
+      "png_header": true,
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "stl_manifest_hashes": [
+    {
+      "part": "BODY",
+      "matches": true
+    },
+    {
+      "part": "FRONT_SEAT",
+      "matches": true
+    },
+    {
+      "part": "FRONT_RETAINER",
+      "matches": true
+    },
+    {
+      "part": "ROOF_SEAT",
+      "matches": true
+    },
+    {
+      "part": "ROOF_RETAINER",
+      "matches": true
+    },
+    {
+      "part": "CORE",
+      "matches": true
+    },
+    {
+      "part": "PAPER_RETAINER",
+      "matches": true
+    },
+    {
+      "part": "KEY_FRONT_1",
+      "matches": true
+    },
+    {
+      "part": "KEY_REAR_1",
+      "matches": true
+    },
+    {
+      "part": "EXHAUST_CASSETTE",
+      "matches": true
+    },
+    {
+      "part": "ROTOR",
+      "matches": true
+    },
+    {
+      "part": "REAR_CAP",
+      "matches": true
+    },
+    {
+      "part": "OPEN_ADAPTER",
+      "matches": true
+    }
+  ],
+  "main_blend_bytes": 481611,
+  "blend_header_hex": "28b52ffda0410601003dda02",
+  "assembly_scene_count": 5,
+  "final_geometry_summary": {
+    "version": "GLYX Chimney C01 final after stage 27",
+    "scope": "digital concept model, not physical performance certification",
+    "envelope_mm": [
+      197.9999989271164,
+      277.99999713897705,
+      298.9795207977295
+    ],
+    "assembly_objects": 23,
+    "printable_assembly_pieces_rotor_variant": 20,
+    "printable_assembly_pieces_open_variant": 18,
+    "possible_static_pairs": 253,
+    "candidate_static_pairs": 52,
+    "raw_solver_flags": 1,
+    "resolved_coplanar_solver_flags": 1,
+    "unresolved_static_collisions": [],
+    "motion_poses": 777,
+    "motion_pair_checks": 2099,
+    "motion_failures": [],
+    "thickness_rays": 20630,
+    "resolved_end_face_ray_flags": 1,
+    "unresolved_wall_screen_flags": [],
+    "nominal_printed_min_wall_mm": 3,
+    "main_wall_mm": 4,
+    "rear_port_center_z_mm": 222,
+    "rear_port_top_z_mm": 281,
+    "rear_roof_inner_z_mm": 285.7,
+    "rear_port_top_vertical_ligament_mm": 4.7,
+    "stl_files": 14,
+    "stl_readback_all_closed": true,
+    "physical_validation_completed": false,
+    "not_verified": [
+      "slicing and support removal",
+      "strength and warping",
+      "airtightness and latch retention",
+      "rotor self-start",
+      "natural air volume and reverse flow",
+      "UV irradiance and photocatalytic formaldehyde removal"
+    ]
+  },
+  "native_blend_readback": {
+    "readable_by_blender": true,
+    "saved_scenes": [
+      "Scene",
+      "05_光路检查_45度正面",
+      "04_分件爆炸总览",
+      "03_剖面_风道说明",
+      "02_无转子通畅对照",
+      "01_完整总装_可拆转子"
+    ],
+    "saved_object_count": 157,
+    "saved_text_blocks": [
+      "C01_先读使用说明"
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "unit": "mm",
+  "stl_unique_part_files": 13,
+  "rotor_variant_printed_piece_count": 20,
+  "open_variant_printed_piece_count": 18,
+  "plate_is_alternative_to_separate_keys": true,
+  "parts": [
+    {
+      "id": "BODY",
+      "name_zh": "一体外壳_含斜底导流",
+      "quantity": 1,
+      "variant": "通用",
+      "file": "02_STL/分件_按需选用/01_BODY_一体外壳_含斜底导流.stl",
+      "print_bounds_mm": [
+        198.0,
+        287.5,
+        178.0
+      ],
+      "triangles": 2552,
+      "sha256": "bfaad44bbc4db950093d1bcdffb82f183571bcbb8c01874227e6bc3e58014403",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "FRONT_SEAT",
+      "name_zh": "前窗承托框",
+      "quantity": 1,
+      "variant": "通用",
+      "file": "02_STL/分件_按需选用/02_FRONT_SEAT_前窗承托框.stl",
+      "print_bounds_mm": [
+        198.0,
+        179.39999389648438,
+        8.0
+      ],
+      "triangles": 804,
+      "sha256": "cae1084e22a73d05230cc09eba8ad71c4772d65c5146f21fc05647212fce5a5a",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "FRONT_RETAINER",
+      "name_zh": "前窗压框",
+      "quantity": 1,
+      "variant": "通用",
+      "file": "02_STL/分件_按需选用/03_FRONT_RETAINER_前窗压框.stl",
+      "print_bounds_mm": [
+        198.0,
+        180.0,
+        4.0
+      ],
+      "triangles": 784,
+      "sha256": "6a886df7a5c38244c2c00f056dc0cf596fe2a4f3c4b858a2dff59d28a2e9af0c",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "ROOF_SEAT",
+      "name_zh": "斜顶承托框",
+      "quantity": 1,
+      "variant": "通用",
+      "file": "02_STL/分件_按需选用/04_ROOF_SEAT_斜顶承托框.stl",
+      "print_bounds_mm": [
+        198.0,
+        200.14720153808594,
+        8.0
+      ],
+      "triangles": 830,
+      "sha256": "0e67f25ceeb313377fe5928c33dd376c10e18088d0b9a54350bd456d723d357c",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "ROOF_RETAINER",
+      "name_zh": "斜顶压框",
+      "quantity": 1,
+      "variant": "通用",
+      "file": "02_STL/分件_按需选用/05_ROOF_RETAINER_斜顶压框.stl",
+      "print_bounds_mm": [
+        198.0,
+        192.89950561523438,
+        4.0
+      ],
+      "triangles": 798,
+      "sha256": "6937b9d36664a8bda6816a248b1fec1d8d10e545532201d4b0e367a8ac45fb8b",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "CORE",
+      "name_zh": "固定光触媒内芯",
+      "quantity": 1,
+      "variant": "通用",
+      "file": "02_STL/分件_按需选用/06_CORE_固定光触媒内芯.stl",
+      "print_bounds_mm": [
+        188.0,
+        186.0,
+        13.300000190734863
+      ],
+      "triangles": 96,
+      "sha256": "eddab97d595a286e163287dad496be61192aa6adc5e4e434df1f6c8769784862",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "PAPER_RETAINER",
+      "name_zh": "薄片限位框",
+      "quantity": 1,
+      "variant": "通用",
+      "file": "02_STL/分件_按需选用/07_PAPER_RETAINER_薄片限位框.stl",
+      "print_bounds_mm": [
+        178.0,
+        180.0,
+        5.300000190734863
+      ],
+      "triangles": 252,
+      "sha256": "0da872efe1e13358355990391af5546c03f80608d09f64df529476f07aba4b87",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "KEY_FRONT_1",
+      "name_zh": "窗框锁键_共8个",
+      "quantity": 8,
+      "variant": "通用",
+      "file": "02_STL/分件_按需选用/08_KEY_FRONT_1_窗框锁键_共8个.stl",
+      "print_bounds_mm": [
+        14.0,
+        14.0,
+        32.0
+      ],
+      "triangles": 692,
+      "sha256": "9800558aa65eff3fb28d15ad3ccebfdbb8ed00f101dbc808763a2ed428ab401f",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "KEY_REAR_1",
+      "name_zh": "排风锁键_共2个",
+      "quantity": 2,
+      "variant": "通用",
+      "file": "02_STL/分件_按需选用/09_KEY_REAR_1_排风锁键_共2个.stl",
+      "print_bounds_mm": [
+        14.0,
+        14.0,
+        24.0
+      ],
+      "triangles": 692,
+      "sha256": "d50203058598c6d36cb3f3e43b494cd382e9ebd668159099c6479e11b2bfb4b8",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "EXHAUST_CASSETTE",
+      "name_zh": "转子接口壳_含固定轴",
+      "quantity": 1,
+      "variant": "转子演示模块",
+      "file": "02_STL/分件_按需选用/10_EXHAUST_CASSETTE_转子接口壳_含固定轴.stl",
+      "print_bounds_mm": [
+        180.0,
+        124.0,
+        83.0
+      ],
+      "triangles": 3078,
+      "sha256": "cddb8f156e0fc226d0444253669b0a829cb09734e27e0a08d2487d5969494c78",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "ROTOR",
+      "name_zh": "气流观察转子",
+      "quantity": 1,
+      "variant": "转子演示模块",
+      "file": "02_STL/分件_按需选用/11_ROTOR_气流观察转子.stl",
+      "print_bounds_mm": [
+        76.0,
+        76.0,
+        14.0
+      ],
+      "triangles": 976,
+      "sha256": "bfd7dc4ee24bac0fe46023fbd00f1033610b92ed974a8a3f35051f7315428031",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "REAR_CAP",
+      "name_zh": "旋锁后盖_含轴套",
+      "quantity": 1,
+      "variant": "转子演示模块",
+      "file": "02_STL/分件_按需选用/12_REAR_CAP_旋锁后盖_含轴套.stl",
+      "print_bounds_mm": [
+        115.96029663085938,
+        115.96029663085938,
+        36.0
+      ],
+      "triangles": 2182,
+      "sha256": "0e7eafba6646621ca7c4a6a5f65a26bb3be996640653c56305fc5f571359ed04",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    },
+    {
+      "id": "OPEN_ADAPTER",
+      "name_zh": "无转子通畅替换接口",
+      "quantity": 1,
+      "variant": "通畅对照_替换整个转子模块",
+      "file": "02_STL/分件_按需选用/13_OPEN_ADAPTER_无转子通畅替换接口.stl",
+      "print_bounds_mm": [
+        180.0,
+        124.0,
+        83.0
+      ],
+      "triangles": 1666,
+      "sha256": "c5ac21db75fd19c986bac1fa7fc34fe2f3e49e2cdb6cb48fd6a1802856f12fa1",
+      "units": "mm",
+      "material": "硬材料，具体牌号待确认",
+      "support": "切片检查；不承诺免支撑"
+    }
+  ],
+  "nonprinted": [
+    {
+      "item": "原规格玻璃",
+      "quantity": 2,
+      "size_mm": [
+        150,
+        170,
+        3
+      ]
+    },
+    {
+      "item": "已固定的光触媒薄片",
+      "quantity": 1,
+      "size_mm": [
+        140,
+        170,
+        0.3
+      ],
+      "note": "现有资料设计值，实物厚度与涂层牢度待核对"
+    }
+  ],
+  "duct_interface": {
+    "body_port_ID_mm": 118,
+    "adapter_OD_mm": 116,
+    "flow_bore_ID_mm": 100,
+    "installed_window_duct_not_included": true
+  }
+}

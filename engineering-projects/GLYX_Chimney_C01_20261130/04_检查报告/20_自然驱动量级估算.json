@@ -1,0 +1,37 @@
+{
+  "formula": "delta_p = rho*g*h*delta_T/T, simplified short-column estimate only",
+  "assumptions": {
+    "rho_kg_m3": 1.18,
+    "g_m_s2": 9.81,
+    "effective_height_m": 0.196,
+    "reference_K": 298.15,
+    "temperature_difference_is_assumed_not_measured": true
+  },
+  "cases": [
+    {
+      "assumed_delta_T_K": 0,
+      "estimated_pressure_Pa": 0.0
+    },
+    {
+      "assumed_delta_T_K": 5,
+      "estimated_pressure_Pa": 0.038048914975683384
+    },
+    {
+      "assumed_delta_T_K": 10,
+      "estimated_pressure_Pa": 0.07609782995136677
+    },
+    {
+      "assumed_delta_T_K": 20,
+      "estimated_pressure_Pa": 0.15219565990273354
+    }
+  ],
+  "wind_dynamic_pressure_reference_Pa_at_1m_s": 0.59,
+  "rotor_mass_assuming_1_2g_cm3_kg": 0.012841385118961338,
+  "illustrative_plain_bearing_friction_torque_Nm": [
+    5.038959520680429e-05,
+    0.00015116878562041288
+  ],
+  "pressure_torque_scale_at_10K_Nm": 1.3940500424167381e-05,
+  "torque_numbers_are_not_test_results": true,
+  "note": "The pressure torque figure is only a dimensional scale, not a validated rotor model or rigorous torque bound. Actual startup can fail. Wind, ducts, building pressure and makeup-air losses are excluded. No predicted flow rate is provided."
+}

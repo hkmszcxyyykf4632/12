@@ -1,0 +1,30 @@
+[
+  {
+    "test": "rear cap turn from locked to entry",
+    "poses": 13,
+    "pair_checks": 26,
+    "max_boolean_volume_mm3": 0.0064084958721650764,
+    "failures": []
+  },
+  {
+    "test": "rear cap withdraw after unlock",
+    "poses": 27,
+    "pair_checks": 54,
+    "max_boolean_volume_mm3": 2.546585164964199e-11,
+    "failures": []
+  },
+  {
+    "test": "rotor withdraw after rear cap removed",
+    "poses": 37,
+    "pair_checks": 37,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  },
+  {
+    "test": "core, carrier and sheet vertical extraction with roof removed",
+    "poses": 66,
+    "pair_checks": 198,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  }
+]

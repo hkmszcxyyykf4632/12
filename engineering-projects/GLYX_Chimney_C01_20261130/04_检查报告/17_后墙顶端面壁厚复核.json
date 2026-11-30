@@ -1,0 +1,106 @@
+{
+  "raw_flag_retained": true,
+  "explanation": "The 2.4369 mm path starts on the sloped exposed end face at the top of the 4 mm rear wall and exits the outer wall sideways. This is an end-face ray length, not thickness between the parallel rear wall faces. Original screening flag retained; transverse probes are documented below.",
+  "end_face": [
+    {
+      "centroid_mm": [
+        -25.00000223517418,
+        89.00000900030136,
+        287.0500087738037
+      ],
+      "normal": [
+        0.0,
+        -0.41036033630371094,
+        0.9119234681129456
+      ],
+      "vertices_mm": [
+        [
+          98.9999994635582,
+          90.00000357627869,
+          287.4999940395355
+        ],
+        [
+          -98.9999994635582,
+          90.00000357627869,
+          287.4999940395355
+        ],
+        [
+          -75.00000298023224,
+          86.99999749660492,
+          286.1500084400177
+        ]
+      ],
+      "hit_mm": [
+        -25.00000223517418,
+        90.00000357627869,
+        284.8277688026428
+      ],
+      "normal_path_mm": 2.4368762589246034
+    }
+  ],
+  "rear_wall_transverse_probes": [
+    {
+      "x_mm": -50,
+      "z_mm": 284,
+      "entry_y_mm": 90.00000357627869,
+      "exit_y_mm": 86.0000029206276,
+      "wall_mm": 4.000000677071455
+    },
+    {
+      "x_mm": -50,
+      "z_mm": 284.5,
+      "entry_y_mm": 90.00000357627869,
+      "exit_y_mm": 86.0000029206276,
+      "wall_mm": 4.000000677071455
+    },
+    {
+      "x_mm": -50,
+      "z_mm": 285,
+      "entry_y_mm": 90.00000357627869,
+      "exit_y_mm": 86.0000029206276,
+      "wall_mm": 4.000000677071455
+    },
+    {
+      "x_mm": 0,
+      "z_mm": 284,
+      "entry_y_mm": 90.00000357627869,
+      "exit_y_mm": 86.0000029206276,
+      "wall_mm": 4.000000677071455
+    },
+    {
+      "x_mm": 0,
+      "z_mm": 284.5,
+      "entry_y_mm": 90.00000357627869,
+      "exit_y_mm": 86.0000029206276,
+      "wall_mm": 4.000000677071455
+    },
+    {
+      "x_mm": 0,
+      "z_mm": 285,
+      "entry_y_mm": 90.00000357627869,
+      "exit_y_mm": 86.0000029206276,
+      "wall_mm": 4.000000677071455
+    },
+    {
+      "x_mm": 50,
+      "z_mm": 284,
+      "entry_y_mm": 90.00000357627869,
+      "exit_y_mm": 86.0000029206276,
+      "wall_mm": 4.000000677071455
+    },
+    {
+      "x_mm": 50,
+      "z_mm": 284.5,
+      "entry_y_mm": 90.00000357627869,
+      "exit_y_mm": 86.0000029206276,
+      "wall_mm": 4.000000677071455
+    },
+    {
+      "x_mm": 50,
+      "z_mm": 285,
+      "entry_y_mm": 90.00000357627869,
+      "exit_y_mm": 86.0000029206276,
+      "wall_mm": 4.000000677071455
+    }
+  ]
+}

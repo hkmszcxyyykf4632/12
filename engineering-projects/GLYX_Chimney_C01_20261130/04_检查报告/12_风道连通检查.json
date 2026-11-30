@@ -1,0 +1,85 @@
+{
+  "method": "piecewise centreline intersection plus nearest-surface samples every <=2mm; continuity/clearance check only, not airflow CFD",
+  "path_mm": [
+    [
+      0,
+      -56,
+      -5
+    ],
+    [
+      0,
+      -56,
+      12
+    ],
+    [
+      0,
+      -56,
+      34
+    ],
+    [
+      0,
+      -56,
+      120
+    ],
+    [
+      0,
+      -56,
+      200
+    ],
+    [
+      0,
+      -54,
+      212
+    ],
+    [
+      0,
+      -35,
+      222
+    ],
+    [
+      0,
+      -10,
+      234
+    ],
+    [
+      16,
+      40,
+      246
+    ],
+    [
+      16,
+      86,
+      246
+    ],
+    [
+      16,
+      112,
+      246
+    ],
+    [
+      16,
+      140,
+      246
+    ],
+    [
+      16,
+      180,
+      246
+    ]
+  ],
+  "centreline_hits": [],
+  "sample_count": 249,
+  "minimum_sampled_surface_distance_mm": 8.29458050429821,
+  "limiting_location": {
+    "part": "ROTOR",
+    "point_mm": [
+      16.0,
+      128.0,
+      246.0
+    ]
+  },
+  "bottom_inlet_area_mm2": 8400,
+  "open_adapter_bore_mm": 100,
+  "core_to_roof_gap_at_front_mm": 17.11500000000001,
+  "separate_room_makeup_air_required": true
+}

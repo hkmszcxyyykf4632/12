@@ -1,0 +1,40 @@
+{
+  "version": "GLYX Chimney C01 final after stage 27",
+  "scope": "digital concept model, not physical performance certification",
+  "envelope_mm": [
+    197.9999989271164,
+    277.99999713897705,
+    298.9795207977295
+  ],
+  "assembly_objects": 23,
+  "printable_assembly_pieces_rotor_variant": 20,
+  "printable_assembly_pieces_open_variant": 18,
+  "possible_static_pairs": 253,
+  "candidate_static_pairs": 52,
+  "raw_solver_flags": 1,
+  "resolved_coplanar_solver_flags": 1,
+  "unresolved_static_collisions": [],
+  "motion_poses": 777,
+  "motion_pair_checks": 2099,
+  "motion_failures": [],
+  "thickness_rays": 20630,
+  "resolved_end_face_ray_flags": 1,
+  "unresolved_wall_screen_flags": [],
+  "nominal_printed_min_wall_mm": 3,
+  "main_wall_mm": 4,
+  "rear_port_center_z_mm": 222,
+  "rear_port_top_z_mm": 281,
+  "rear_roof_inner_z_mm": 285.7,
+  "rear_port_top_vertical_ligament_mm": 4.7,
+  "stl_files": 14,
+  "stl_readback_all_closed": true,
+  "physical_validation_completed": false,
+  "not_verified": [
+    "slicing and support removal",
+    "strength and warping",
+    "airtightness and latch retention",
+    "rotor self-start",
+    "natural air volume and reverse flow",
+    "UV irradiance and photocatalytic formaldehyde removal"
+  ]
+}

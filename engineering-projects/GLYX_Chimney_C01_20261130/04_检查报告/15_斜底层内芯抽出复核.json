@@ -1,0 +1,9 @@
+[
+  {
+    "test": "final core extraction with integral sloped flow floor",
+    "poses": 66,
+    "pair_checks": 198,
+    "max_boolean_volume_mm3": 0,
+    "failures": []
+  }
+]

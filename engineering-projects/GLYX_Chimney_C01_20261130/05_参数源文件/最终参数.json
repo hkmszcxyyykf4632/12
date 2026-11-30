@@ -1,0 +1,137 @@
+{
+  "unit": "mm",
+  "frames_metre_units": {
+    "C01_Mf": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        7.549790126404332e-08,
+        -1.0,
+        -0.08799999952316284
+      ],
+      [
+        0.0,
+        1.0,
+        7.549790126404332e-08,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "C01_Mr": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.911921501159668,
+        -0.41036468744277954,
+        0.0
+      ],
+      [
+        0.0,
+        0.41036468744277954,
+        0.911921501159668,
+        0.24699999392032623
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "C01_Mb": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -4.371138828673793e-08,
+        1.0,
+        0.09000000357627869
+      ],
+      [
+        0.0,
+        -1.0,
+        -4.371138828673793e-08,
+        0.22200000286102295
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "assembly_envelope_mm": [
+    197.9999989271164,
+    277.99999713897705,
+    298.9795207977295
+  ],
+  "main_wall_mm": 4,
+  "min_printed_feature_mm": 3,
+  "roof_slope_dz_dy": 0.45,
+  "roof_angle_deg": 24.22774531795417,
+  "roof_plane": "z=247+0.45*y",
+  "glass_mm": [
+    150,
+    170,
+    3
+  ],
+  "glass_pocket_mm": [
+    152,
+    172,
+    5
+  ],
+  "sheet_nominal_mm": [
+    140,
+    170,
+    0.3
+  ],
+  "intake_mm": [
+    150,
+    56
+  ],
+  "rear_outlet_center_mm": [
+    0,
+    88,
+    222
+  ],
+  "body_port_diameter_mm": 118,
+  "connector_outer_diameter_mm": 116,
+  "bore_diameter_mm": 100,
+  "shaft_mm": 8,
+  "rotor_bore_mm": 10,
+  "key_shaft_mm": 6,
+  "key_hole_mm": 8,
+  "key_lug_mm": [
+    12,
+    4,
+    3
+  ],
+  "key_entry_mm": [
+    14,
+    6
+  ],
+  "fitting_nominal_side_gap_mm": 1,
+  "bearing_and_seating_contacts_intentional": true,
+  "back_flow_floor_thickness_normal_mm": 4,
+  "back_flow_floor_reference_z_mm": 208.546296
+}

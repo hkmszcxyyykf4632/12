@@ -1,0 +1,128 @@
+[
+  {
+    "file": "02_STL/分件_按需选用/01_BODY_一体外壳_含斜底导流.stl",
+    "triangles": 2552,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 882291.0442713728
+  },
+  {
+    "file": "02_STL/分件_按需选用/02_FRONT_SEAT_前窗承托框.stl",
+    "triangles": 804,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 83330.2419585985
+  },
+  {
+    "file": "02_STL/分件_按需选用/03_FRONT_RETAINER_前窗压框.stl",
+    "triangles": 784,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 46636.32989856607
+  },
+  {
+    "file": "02_STL/分件_按需选用/04_ROOF_SEAT_斜顶承托框.stl",
+    "triangles": 830,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 110732.72910712162
+  },
+  {
+    "file": "02_STL/分件_按需选用/05_ROOF_RETAINER_斜顶压框.stl",
+    "triangles": 798,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 56139.903441148526
+  },
+  {
+    "file": "02_STL/分件_按需选用/06_CORE_固定光触媒内芯.stl",
+    "triangles": 96,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 131798.41667137053
+  },
+  {
+    "file": "02_STL/分件_按需选用/07_PAPER_RETAINER_薄片限位框.stl",
+    "triangles": 252,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 43789.405353272916
+  },
+  {
+    "file": "02_STL/分件_按需选用/08_KEY_FRONT_1_窗框锁键_共8个.stl",
+    "triangles": 692,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 1543.0510256445646
+  },
+  {
+    "file": "02_STL/分件_按需选用/09_KEY_REAR_1_排风锁键_共2个.stl",
+    "triangles": 692,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 1317.0882115022587
+  },
+  {
+    "file": "02_STL/分件_按需选用/10_EXHAUST_CASSETTE_转子接口壳_含固定轴.stl",
+    "triangles": 3078,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 240755.41903773972
+  },
+  {
+    "file": "02_STL/分件_按需选用/11_ROTOR_气流观察转子.stl",
+    "triangles": 976,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 10701.154265801115
+  },
+  {
+    "file": "02_STL/分件_按需选用/12_REAR_CAP_旋锁后盖_含轴套.stl",
+    "triangles": 2182,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 38935.87617797661
+  },
+  {
+    "file": "02_STL/分件_按需选用/13_OPEN_ADAPTER_无转子通畅替换接口.stl",
+    "triangles": 1666,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 235810.8232416718
+  },
+  {
+    "file": "02_STL/小件拼盘_不要重复打印/99_锁键拼盘_8长2短_整盘一次.stl",
+    "triangles": 6920,
+    "byte_length_valid": true,
+    "collapsed_triangles_at_0_0001mm": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "volume_mm3": 14978.595947787448
+  }
+]
