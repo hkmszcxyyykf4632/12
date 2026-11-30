@@ -1,0 +1,99 @@
+{
+  "status": "published-and-verified",
+  "revision": "62e188fbad8727e56fd84079bc7c96fb1520d9c5",
+  "target": "https://inwesting.shop/#/baccarat",
+  "commandStartedAt": "2026-12-01T00:25:06+08:00",
+  "commandCompletedAt": "2026-12-01T00:25:09+08:00",
+  "exitCode": 0,
+  "backup": "/var/backups/footballknow/baccarat-replay-20261130T162509Z",
+  "servicesRestarted": false,
+  "databaseChanged": false,
+  "publicFilesVerifiedAt": "2026-11-30T16:27:20.578217+00:00",
+  "publicFiles": [
+    {
+      "path": "baccarat-replay.mjs",
+      "status": 200,
+      "bytes": 4214,
+      "sha256": "0bc654c8cd761735312fee8722e4a9212b6be5e48255d18e0aea3d84ef350ff5",
+      "matched": true
+    },
+    {
+      "path": "baccarat-replay-ui.mjs",
+      "status": 200,
+      "bytes": 11321,
+      "sha256": "93a24a1a185c0f6a998e8667df4c286ff22568e3af371c7eef4059a583ff200a",
+      "matched": true
+    },
+    {
+      "path": "baccarat.css",
+      "status": 200,
+      "bytes": 10411,
+      "sha256": "39d8fbb4db0476e3c0658780ade8454b12e3e0f2469cbd9d96dfef712ccf02c9",
+      "matched": true
+    },
+    {
+      "path": "match-centre-research.mjs",
+      "status": 200,
+      "bytes": 5623,
+      "sha256": "f61ad44c2b673e229bfe81e1c079e9c0c97588c4148f25668f6ff3047136cce4",
+      "matched": true
+    },
+    {
+      "path": "baccarat-page.mjs",
+      "status": 200,
+      "bytes": 21691,
+      "sha256": "5b38e44c4f60148a5c1a984cb6c9adb337b21ac768eaf6d36db10c6ba78a47b9",
+      "matched": true
+    }
+  ],
+  "tests": {
+    "passed": 217,
+    "log": "baccarat-replay-20261201-tests.txt"
+  },
+  "browserVerification": {
+    "initialCachedTab": "Reload loaded the new interface",
+    "prefix": 26,
+    "nextHandBeforeSkip": 27,
+    "countsBeforeSkip": {
+      "banker": 15,
+      "player": 9,
+      "tie": 2
+    },
+    "roadMarkersBeforeSkip": [
+      24,
+      21,
+      20,
+      19
+    ],
+    "skippedHand": 27,
+    "observedSkippedResult": "banker",
+    "nextHandAfterSkip": 28,
+    "countsAfterSkip": {
+      "banker": 16,
+      "player": 9,
+      "tie": 2
+    },
+    "roadMarkersAfterSkip": [
+      25,
+      22,
+      21,
+      20
+    ],
+    "betHands": 0,
+    "skippedHands": 1,
+    "stake": 0,
+    "returnIncludingStake": 0,
+    "profit": 0,
+    "refreshRestoredCursor": 28,
+    "scriptErrors": [],
+    "teamAnalysis": "Manchester City vs Leeds initial prediction and visible data timestamp loaded with evidence section folded; no script errors",
+    "mobileLocalViewportWidth": 390,
+    "mobileDocumentScrollWidth": 375,
+    "lowerRoadsStacked": true
+  },
+  "limits": [
+    "Simulation and records are local to the browser",
+    "Team fix covers loading and error visibility, not completion of all missing team data",
+    "Historical missed predictions were not backdated"
+  ]
+}

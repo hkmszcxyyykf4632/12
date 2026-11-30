@@ -13,3 +13,9 @@
 本地浏览器实际检查：390px手机宽度，无页面横向溢出；三条下路纵向分开。选26口、跳过27口、28口闲100模拟结算为返还200/净利100，统计为1口投注、1口跳过；刷新后停在29口待开。浏览器无脚本错误。随机牌靴结果仅为这次界面测试记录，不代表预测表现。
 
 发布仅覆盖5个静态文件；逐一核对Git保存内容的长度和SHA256、生产旧版本；发布前备份，HTTP校验失败回滚。无服务器服务重启，无预测数据库改动。
+
+## Production publication
+
+Published 2026-12-01 00:25:09 +08:00 from commit `62e188fbad8727e56fd84079bc7c96fb1520d9c5`. Tencent command exited 0. Backup: `/var/backups/footballknow/baccarat-replay-20261130T162509Z`. All five public HTTPS files match the pinned manifest. No service restart or database change.
+
+Public browser: selected prefix 26, skipped hand 27, observed next hand 28 and zero stake/return/profit. Reload retained cursor and skip record; no script errors. A refreshed Manchester City analysis page displayed its saved initial prediction and visible data timestamp with evidence collapsed. Full local settlement and mobile results are recorded above.
