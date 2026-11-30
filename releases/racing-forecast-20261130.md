@@ -26,3 +26,9 @@ The pre-race generate path still called text_ai.request_json / DeepSeek, althoug
 The guarded publisher and checksum manifest accompany this change. They only replace eight named application files, require the previous file checksums, back up source and the racing/recommendation databases, and roll source back if import or HTTP checks fail. The publisher refreshes coverage only; it never generates retrospective predictions. Run a read-only preflight against the actual investment server before applying. No culture-site files, DNS, credentials, saved predictions or financial records are in this release.
 
 At preparation time the Tencent Cloud console was at its sign-in page. Local verification and GitHub publication must not be described as a completed production deployment until the console is authenticated and the live checks pass.
+
+## Live follow-up — November 30, 18:29 Hong Kong time
+
+A fresh read-only check of all 20 public race-analysis endpoints for the previous week confirmed that November 25 Happy Valley had 7 saved pre-race reports out of 9 races (races 1 and 2 missing), and November 29 Sha Tin had 0 out of 11. All 20 endpoint requests succeeded; these counts are not inferred from an unavailable page. The machine-readable record is `racing-forecast-20261130-followup.json`.
+
+The public coverage endpoint still returned HTTP 404. The repair commit `ce737d002490da1cee2b1c767eec44e91a151320` was confirmed at the remote repository, but no production deployment receipt exists for it. Publication remains pending completion of the previously requested Tencent Cloud sign-in handoff. This follow-up neither creates historical forecasts nor changes their original timestamps or accuracy statistics. The exact production error that prevented each missed race remains to be checked in server logs after access resumes.

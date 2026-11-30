@@ -1,0 +1,146 @@
+{
+  "checkedAt": "2026-11-30T10:29:41.866815+00:00",
+  "races": [
+    {
+      "raceId": "2026-11-25-HV-1",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-25-HV-2",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-25-HV-3",
+      "preSaved": true,
+      "issuedAt": "2026-11-25T11:36:37.260207+00:00",
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-25-HV-4",
+      "preSaved": true,
+      "issuedAt": "2026-11-25T11:40:55.731943+00:00",
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-25-HV-5",
+      "preSaved": true,
+      "issuedAt": "2026-11-25T11:40:55.888138+00:00",
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-25-HV-6",
+      "preSaved": true,
+      "issuedAt": "2026-11-25T11:43:43.431643+00:00",
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-25-HV-7",
+      "preSaved": true,
+      "issuedAt": "2026-11-24T13:43:43.227400+00:00",
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-25-HV-8",
+      "preSaved": true,
+      "issuedAt": "2026-11-25T11:43:43.566336+00:00",
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-25-HV-9",
+      "preSaved": true,
+      "issuedAt": "2026-11-25T11:43:43.718036+00:00",
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-29-ST-1",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-29-ST-2",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-29-ST-3",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-29-ST-4",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-29-ST-5",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-29-ST-6",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-29-ST-7",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-29-ST-8",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-29-ST-9",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-29-ST-10",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    },
+    {
+      "raceId": "2026-11-29-ST-11",
+      "preSaved": false,
+      "issuedAt": null,
+      "postSaved": true,
+      "publication": null
+    }
+  ],
+  "coverageEndpointError": "HTTP Error 404: Not Found"
+}
