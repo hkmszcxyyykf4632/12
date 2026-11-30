@@ -2,8 +2,8 @@
   "files": [
     {
       "path": "football/racing_analysis.py",
-      "bytes": 27208,
-      "sha256": "a9fa20329216fd6a4d508f1d4f9153421cec68a4c5a5d99d718f3604d17131bf",
+      "bytes": 26754,
+      "sha256": "fc48088be1012f1b370764a45022519b143c4056d089fe86f2b47938204e7fb7",
       "previousSha256": "d8073747100c3022b9fba3ca3f77017486e80de1e430e2bf1579a81e516da5b5"
     },
     {
@@ -14,38 +14,38 @@
     },
     {
       "path": "public/racing-day.mjs",
-      "bytes": 11049,
-      "sha256": "96af976bd865ed593c6abfa9f5d363f6ba624375584b801df95051d9c964445d",
+      "bytes": 10993,
+      "sha256": "944ba1699ed23bbf988e7302cce7ec64a39c321f00e1f0a01dd0c0cea4aa07f1",
       "previousSha256": "5e82ede7b8bce9cb71a2a5089243374fcd0cf9191e88491e0151ce01882d2bc0"
     },
     {
       "path": "public/racing-page.mjs",
-      "bytes": 13533,
-      "sha256": "04770a91ffa92ee6c039b003e8506f818737e360a7178f13b39bc36afc393c41",
+      "bytes": 13442,
+      "sha256": "21f88cead97f337619718c59c20840bac26c89ed5c950204d698b50a0ea38005",
       "previousSha256": "b605f06b094b7aa3e1c86fda05709e81e817841415f9f7fa4b87b4ae34824eba"
     },
     {
       "path": "public/racing-ui.mjs",
-      "bytes": 3486,
-      "sha256": "d4d591d41b44867356a713b78f477c8366aefb65255fb1c0870306a7e2647e44",
+      "bytes": 3451,
+      "sha256": "d1f36aeb9e6fcaaff8af6bc4d6b8ad01c4194a55780d56a14d447f4c64ac93e2",
       "previousSha256": "d1d7375fee22eafbf1f1eb0598d067b82e3ad29ac2c3a52e478830b16e732a20"
     },
     {
       "path": "public/racing-pace.mjs",
-      "bytes": 9914,
-      "sha256": "17aa79b61369e60d435b46b2751232859d8e6a8673ffa5e1657df92463abd48b",
+      "bytes": 9844,
+      "sha256": "c2c3afafdddc8d347f3a0b0a4a3bc20825a6dab52213ba2fd1b222f32e903d22",
       "previousSha256": "448f780e43ab43c36d0b73dbd6f52e9c3595c0b470e34f3e8e76035002ff1624"
     },
     {
       "path": "sync_racing.py",
-      "bytes": 1232,
-      "sha256": "f2fd974ff9ee35ff5944ec1ee9c6b3114127ffa4f9b07f720b6b61aeb0a388b4",
+      "bytes": 1209,
+      "sha256": "96a90c25236c1b23a7e28c4ba99723b314c31769dbf01039be0fafbd699b2f95",
       "previousSha256": "859795d5abbebf5f2cd7f32600d4553cb805922b0a6162db592e843487146557"
     },
     {
       "path": "server.py",
-      "bytes": 22536,
-      "sha256": "7bf069e12ca59d0cc56118efde09b010315377d229f124fc43ffc5e1c7e34a47",
+      "bytes": 21968,
+      "sha256": "1fdb9a4f3f47ec0cb05885778ac1e36c736ac93c1b055d41774b201e61530409",
       "previousSha256": "e0875f9fc4503e996d22e0ce4fa6eac64ca4b65e892d744b67733913e0aa04be"
     }
   ]
