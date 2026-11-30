@@ -1,0 +1,23 @@
+[
+  {
+    "test": "顶环向上拆出_先取四个顶锁键",
+    "poses": 21,
+    "pair_checks": 23,
+    "maximum_intersection_mm3": 1.7053025658242404e-12,
+    "failures": []
+  },
+  {
+    "test": "转子整组向上拆出_先取顶环",
+    "poses": 41,
+    "pair_checks": 24,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "光触媒内芯向上抽出_先取顶环和转子",
+    "poses": 61,
+    "pair_checks": 210,
+    "maximum_intersection_mm3": 2.2737367544323206e-13,
+    "failures": []
+  }
+]

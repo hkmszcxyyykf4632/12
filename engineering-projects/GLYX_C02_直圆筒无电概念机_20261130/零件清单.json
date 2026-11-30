@@ -1,0 +1,193 @@
+{
+  "version": "C02 圆筒",
+  "units": "mm",
+  "main_envelope_mm": [
+    200,
+    200,
+    298
+  ],
+  "printed_piece_count_with_rotor": 19,
+  "printed_piece_count_without_rotor": 16,
+  "unique_stl_part_types": 11,
+  "additional_key_plate": 1,
+  "plate_replaces_individual_keys_not_extra": true,
+  "parts": [
+    {
+      "id": "BODY",
+      "name_zh": "一体圆筒主壳",
+      "quantity": 1,
+      "variant": "基础",
+      "print_bounds_mm": [
+        200.0,
+        200.0,
+        286.0
+      ],
+      "file": "02_STL/分件/01_BODY_一体圆筒主壳_需1件.stl",
+      "sha256": "755bf1a31b210e9496265ba76d1dd92a6816a94389342d96dba06290072dc55e",
+      "support": "直立；窗洞上缘需支撑，禁止跨140mm裸桥接"
+    },
+    {
+      "id": "WINDOW_FRONT",
+      "name_zh": "玻璃压框",
+      "quantity": 2,
+      "variant": "基础",
+      "print_bounds_mm": [
+        154.0,
+        204.0,
+        4.0
+      ],
+      "file": "02_STL/分件/02_WINDOW_FRONT_玻璃压框_需2件.stl",
+      "sha256": "ed14a5b77e453ab58558fcb006050c03a369e0734338d947fd80457fcab7c317",
+      "support": "平放，贴床面保持平整"
+    },
+    {
+      "id": "WINDOW_KEY_FRONT_1",
+      "name_zh": "玻璃长旋锁键",
+      "quantity": 4,
+      "variant": "基础",
+      "print_bounds_mm": [
+        16.0,
+        52.599998474121094,
+        16.0
+      ],
+      "file": "02_STL/分件/03_WINDOW_KEY_FRONT_1_玻璃长旋锁键_需4件.stl",
+      "sha256": "2ed7afe1733cfb04cbfd82307efb5e5475309ce127e9b394ef3ff1dcd76f30f2",
+      "support": "横放；检查圆杆与把手下方支撑"
+    },
+    {
+      "id": "CORE",
+      "name_zh": "光触媒承载内芯",
+      "quantity": 1,
+      "variant": "基础",
+      "print_bounds_mm": [
+        152.0,
+        204.0,
+        6.0
+      ],
+      "file": "02_STL/分件/04_CORE_光触媒承载内芯_需1件.stl",
+      "sha256": "4b217e6502948a41d5e4d2e124903e03a9ccc62e426d0b54564c5277941f329f",
+      "support": "平放，薄片槽朝上"
+    },
+    {
+      "id": "SHEET_FRAME",
+      "name_zh": "薄片硬压框",
+      "quantity": 1,
+      "variant": "基础",
+      "print_bounds_mm": [
+        152.0,
+        204.0,
+        4.0
+      ],
+      "file": "02_STL/分件/05_SHEET_FRAME_薄片硬压框_需1件.stl",
+      "sha256": "8d903f0db52d1758ecc1aca5ef0698bff847664000955112be5e5b6066b79e93",
+      "support": "平放"
+    },
+    {
+      "id": "CORE_KEY_1",
+      "name_zh": "内芯短旋锁键",
+      "quantity": 2,
+      "variant": "基础",
+      "print_bounds_mm": [
+        16.0,
+        21.600000381469727,
+        16.0
+      ],
+      "file": "02_STL/分件/06_CORE_KEY_1_内芯短旋锁键_需2件.stl",
+      "sha256": "050ed83190cc07d4e309da03180648d96d652f9f80ef7151db3fc2ec419f857b",
+      "support": "横放；检查圆杆下方支撑"
+    },
+    {
+      "id": "TOP_RING",
+      "name_zh": "圆形检修顶环",
+      "quantity": 1,
+      "variant": "基础",
+      "print_bounds_mm": [
+        200.0,
+        200.0,
+        20.0
+      ],
+      "file": "02_STL/分件/07_TOP_RING_圆形检修顶环_需1件.stl",
+      "sha256": "61f2b1f6ab169577fab65847cab5cfe32177caac7e05b4918d117fd27984f41e",
+      "support": "轴线竖直；内外台阶下方检查支撑"
+    },
+    {
+      "id": "TOP_KEY_1",
+      "name_zh": "顶环旋锁键",
+      "quantity": 4,
+      "variant": "基础",
+      "print_bounds_mm": [
+        12.0,
+        29.600000381469727,
+        12.0
+      ],
+      "file": "02_STL/分件/08_TOP_KEY_1_顶环旋锁键_需4件.stl",
+      "sha256": "d54c066dae88e1c7fb6fcc05137a90a1967a6d5008ce6c2d9f3fa0b7bd900b21",
+      "support": "横放；检查支撑"
+    },
+    {
+      "id": "ROTOR_HOUSING",
+      "name_zh": "转子轴座及外环",
+      "quantity": 1,
+      "variant": "可拆观察模块",
+      "print_bounds_mm": [
+        152.24000549316406,
+        152.24000549316406,
+        34.0
+      ],
+      "file": "02_STL/分件/09_ROTOR_HOUSING_转子轴座及外环_需1件.stl",
+      "sha256": "cf7ea89ee5ca2fc07de915b95dfcb3478bc40d52a10faab744e68cf92802aa45",
+      "support": "轴线竖直；三辐臂及轴座下方需要支撑"
+    },
+    {
+      "id": "ROTOR",
+      "name_zh": "被动观察转子",
+      "quantity": 1,
+      "variant": "可拆观察模块",
+      "print_bounds_mm": [
+        76.0,
+        76.0,
+        14.0
+      ],
+      "file": "02_STL/分件/10_ROTOR_被动观察转子_需1件.stl",
+      "sha256": "a03ce090406989d308afad75ae66c6332e450ce0a744aa04405353f042670ef9",
+      "support": "轴线竖直；叶片下方需要支撑"
+    },
+    {
+      "id": "ROTOR_CAP",
+      "name_zh": "转子旋锁上盖",
+      "quantity": 1,
+      "variant": "可拆观察模块",
+      "print_bounds_mm": [
+        151.97970581054688,
+        151.97970581054688,
+        12.0
+      ],
+      "file": "02_STL/分件/11_ROTOR_CAP_转子旋锁上盖_需1件.stl",
+      "sha256": "616d5b079a345a92d8c5413fa93b4785ef00c7f1fabedf1e42d90028a728f0a6",
+      "support": "建议在切片中翻面复核支撑"
+    }
+  ],
+  "nonprinted": [
+    {
+      "name": "已有玻璃",
+      "quantity": 2,
+      "nominal_mm": [
+        150,
+        170,
+        3
+      ]
+    },
+    {
+      "name": "固定涂层光触媒薄片",
+      "quantity": 1,
+      "nominal_mm": [
+        140,
+        170,
+        0.3
+      ],
+      "note": "实物厚度、固定牢度、UV响应需核对"
+    }
+  ],
+  "duct": "顶端同轴出口；外接窗管及房间补风通道不包含在本次主机模型，不能视为安装完成。",
+  "materials": "仅硬材料；黑色材料牌号未确定。窗边耐温、紫外老化与玻璃装配需要实物验证。"
+}

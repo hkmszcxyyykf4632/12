@@ -1,0 +1,110 @@
+[
+  {
+    "file": "02_STL/分件/01_BODY_一体圆筒主壳_需1件.stl",
+    "triangles": 13842,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 1162514.5891794537
+  },
+  {
+    "file": "02_STL/分件/02_WINDOW_FRONT_玻璃压框_需2件.stl",
+    "triangles": 580,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 35334.05614097918
+  },
+  {
+    "file": "02_STL/分件/03_WINDOW_KEY_FRONT_1_玻璃长旋锁键_需4件.stl",
+    "triangles": 812,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 2208.0235194664374
+  },
+  {
+    "file": "02_STL/分件/04_CORE_光触媒承载内芯_需1件.stl",
+    "triangles": 626,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 48458.26373171809
+  },
+  {
+    "file": "02_STL/分件/05_SHEET_FRAME_薄片硬压框_需1件.stl",
+    "triangles": 612,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 36470.0501459043
+  },
+  {
+    "file": "02_STL/分件/06_CORE_KEY_1_内芯短旋锁键_需2件.stl",
+    "triangles": 812,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 1332.1429502786289
+  },
+  {
+    "file": "02_STL/分件/07_TOP_RING_圆形检修顶环_需1件.stl",
+    "triangles": 5638,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 176550.83090433787
+  },
+  {
+    "file": "02_STL/分件/08_TOP_KEY_1_顶环旋锁键_需4件.stl",
+    "triangles": 812,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 1208.108026085459
+  },
+  {
+    "file": "02_STL/分件/09_ROTOR_HOUSING_转子轴座及外环_需1件.stl",
+    "triangles": 2684,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 106603.54859358173
+  },
+  {
+    "file": "02_STL/分件/10_ROTOR_被动观察转子_需1件.stl",
+    "triangles": 1168,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 10702.524348169562
+  },
+  {
+    "file": "02_STL/分件/11_ROTOR_CAP_转子旋锁上盖_需1件.stl",
+    "triangles": 2484,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 38710.665799487
+  },
+  {
+    "file": "02_STL/小件拼盘_二选一/12_十枚锁键拼盘_4长2短4顶锁.stl",
+    "triangles": 8120,
+    "length_valid": true,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "non_two_face_edges": 0,
+    "signed_volume_mm3": 16328.81265361274
+  }
+]

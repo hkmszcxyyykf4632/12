@@ -1,0 +1,23 @@
+[
+  {
+    "test": "转子360度及径向轴向游隙位置",
+    "poses": 252,
+    "pair_checks": 504,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "转子盖旋锁解锁",
+    "poses": 13,
+    "pair_checks": 26,
+    "maximum_intersection_mm3": 8.412825991399586e-11,
+    "failures": []
+  },
+  {
+    "test": "转子盖轴向抽出",
+    "poses": 28,
+    "pair_checks": 7,
+    "maximum_intersection_mm3": 1.837463514675619e-11,
+    "failures": []
+  }
+]

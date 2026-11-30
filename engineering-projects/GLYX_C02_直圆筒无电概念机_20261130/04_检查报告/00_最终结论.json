@@ -1,0 +1,30 @@
+{
+  "version": "C02 最终直圆筒",
+  "envelope_mm": [
+    200,
+    200,
+    298
+  ],
+  "static_possible_pairs": 231,
+  "static_intersection_tests": 48,
+  "static_collisions_over_0_1_mm3": [],
+  "motion_cases": 20,
+  "motion_poses": 1006,
+  "motion_pair_checks": 1424,
+  "motion_failures": [],
+  "stl_files": 12,
+  "stl_all_closed": true,
+  "wall_scope": "结构名义截面按至少3mm设计；主体圆壁4mm。局部毫米坐标筛查中除主壳开口棱边26条短射线外，其余打印件未出现2.95mm以下筛查项；开口边缘已按位置/相邻面复核，仍需切片核查，不能等同全模型逐点壁厚认证。",
+  "flow_scope": "已检查一条几何连通路线，未进行CFD。",
+  "not_validated": [
+    "实物打印尺寸和强度",
+    "水密或气密",
+    "材料耐温和UV老化",
+    "实际风量及倒灌",
+    "转子自行起转",
+    "实际UV照度与光谱",
+    "甲醛去除率",
+    "窗管安装和室内补风路径"
+  ],
+  "light_result": "不能保证高太阳高度角时均匀照射。"
+}

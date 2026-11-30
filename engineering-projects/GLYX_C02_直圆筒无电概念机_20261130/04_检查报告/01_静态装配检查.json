@@ -1,0 +1,943 @@
+{
+  "parts": [
+    {
+      "part": "WINDOW_KEY_FRONT_1",
+      "printable": true,
+      "vertices": 408,
+      "faces": 210,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 2208.019613607409,
+      "bounds_mm": [
+        [
+          -8.00000037997961,
+          -99.59999471902847,
+          36.000002175569534
+        ],
+        [
+          8.00000037997961,
+          -46.99999466538429,
+          52.000004798173904
+        ]
+      ],
+      "size_mm": [
+        16.00000075995922,
+        52.60000005364418,
+        16.00000262260437
+      ]
+    },
+    {
+      "part": "WINDOW_KEY_FRONT_2",
+      "printable": true,
+      "vertices": 408,
+      "faces": 210,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 2208.019613607409,
+      "bounds_mm": [
+        [
+          -8.00000037997961,
+          -99.59997981786728,
+          223.9999920129776
+        ],
+        [
+          8.00000037997961,
+          -46.9999797642231,
+          239.99999463558197
+        ]
+      ],
+      "size_mm": [
+        16.00000075995922,
+        52.60000005364418,
+        16.00000262260437
+      ]
+    },
+    {
+      "part": "GLASS_FRONT",
+      "printable": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 76500.00450946398,
+      "bounds_mm": [
+        [
+          -75.00000298023224,
+          -59.00000035762787,
+          53.000010550022125
+        ],
+        [
+          75.00000298023224,
+          -56.0000017285347,
+          223.00001978874207
+        ]
+      ],
+      "size_mm": [
+        150.00000596046448,
+        2.99999862909317,
+        170.00000923871994
+      ]
+    },
+    {
+      "part": "WINDOW_KEY_BACK_1",
+      "printable": true,
+      "vertices": 408,
+      "faces": 210,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 2208.019613607409,
+      "bounds_mm": [
+        [
+          -7.99999013543129,
+          46.99999466538429,
+          36.000002175569534
+        ],
+        [
+          8.000011555850506,
+          99.59999471902847,
+          52.000004798173904
+        ]
+      ],
+      "size_mm": [
+        16.000001691281796,
+        52.60000005364418,
+        16.00000262260437
+      ]
+    },
+    {
+      "part": "WINDOW_KEY_BACK_2",
+      "printable": true,
+      "vertices": 408,
+      "faces": 210,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 2208.019613607409,
+      "bounds_mm": [
+        [
+          -7.99999013543129,
+          46.9999797642231,
+          223.9999920129776
+        ],
+        [
+          8.000011555850506,
+          99.59997981786728,
+          239.99999463558197
+        ]
+      ],
+      "size_mm": [
+        16.000001691281796,
+        52.60000005364418,
+        16.00000262260437
+      ]
+    },
+    {
+      "part": "GLASS_BACK",
+      "printable": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 76500.00450946398,
+      "bounds_mm": [
+        [
+          -75.00000298023224,
+          56.0000017285347,
+          53.000010550022125
+        ],
+        [
+          75.00000298023224,
+          59.00000035762787,
+          223.00001978874207
+        ]
+      ],
+      "size_mm": [
+        150.00000596046448,
+        2.99999862909317,
+        170.00000923871994
+      ]
+    },
+    {
+      "part": "CORE",
+      "printable": true,
+      "vertices": 309,
+      "faces": 158,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 48458.29433620199,
+      "bounds_mm": [
+        [
+          -76.00000500679016,
+          0.0,
+          36.00000590085983
+        ],
+        [
+          76.00000500679016,
+          6.0000005178153515,
+          240.00000953674316
+        ]
+      ],
+      "size_mm": [
+        152.00001001358032,
+        6.0000005178153515,
+        204.00000363588333
+      ]
+    },
+    {
+      "part": "SHEET_FRAME",
+      "printable": true,
+      "vertices": 302,
+      "faces": 152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 36470.06518233935,
+      "bounds_mm": [
+        [
+          -76.00000500679016,
+          -4.000000189989805,
+          36.00000590085983
+        ],
+        [
+          76.00000500679016,
+          0.0,
+          240.00000953674316
+        ]
+      ],
+      "size_mm": [
+        152.00001001358032,
+        4.000000189989805,
+        204.00000363588333
+      ]
+    },
+    {
+      "part": "CORE_KEY_1",
+      "printable": true,
+      "vertices": 408,
+      "faces": 210,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 1332.1406531558403,
+      "bounds_mm": [
+        [
+          -8.00000037997961,
+          -11.599997989833355,
+          35.999998450279236
+        ],
+        [
+          8.00000037997961,
+          10.000004433095455,
+          52.000001072883606
+        ]
+      ],
+      "size_mm": [
+        16.00000075995922,
+        21.60000242292881,
+        16.00000262260437
+      ]
+    },
+    {
+      "part": "CORE_KEY_2",
+      "printable": true,
+      "vertices": 408,
+      "faces": 210,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 1332.1406531558403,
+      "bounds_mm": [
+        [
+          -8.00000037997961,
+          -11.599984019994736,
+          223.9999920129776
+        ],
+        [
+          8.00000037997961,
+          10.000018402934074,
+          239.99999463558197
+        ]
+      ],
+      "size_mm": [
+        16.00000075995922,
+        21.60000242292881,
+        16.00000262260437
+      ]
+    },
+    {
+      "part": "CATALYST_SHEET",
+      "printable": false,
+      "vertices": 8,
+      "faces": 6,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 7140.000444632027,
+      "bounds_mm": [
+        [
+          -70.00000029802322,
+          1.0000000474974513,
+          53.000010550022125
+        ],
+        [
+          70.00000029802322,
+          1.3000000035390258,
+          223.00001978874207
+        ]
+      ],
+      "size_mm": [
+        140.00000059604645,
+        0.2999999560415745,
+        170.00000923871994
+      ]
+    },
+    {
+      "part": "BODY",
+      "printable": true,
+      "vertices": 6813,
+      "faces": 3407,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 1162519.654181528,
+      "bounds_mm": [
+        [
+          -100.00000149011612,
+          -100.00000149011612,
+          0.0
+        ],
+        [
+          100.00000149011612,
+          100.00000149011612,
+          286.00001335144043
+        ]
+      ],
+      "size_mm": [
+        200.00000298023224,
+        200.00000298023224,
+        286.00001335144043
+      ]
+    },
+    {
+      "part": "WINDOW_FRONT",
+      "printable": true,
+      "vertices": 286,
+      "faces": 149,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 35334.06426026882,
+      "bounds_mm": [
+        [
+          -77.00000703334808,
+          -55.000003427267075,
+          36.00000590085983
+        ],
+        [
+          77.00000703334808,
+          -51.00000277161598,
+          240.00000953674316
+        ]
+      ],
+      "size_mm": [
+        154.00001406669617,
+        4.0000006556510925,
+        204.00000363588333
+      ]
+    },
+    {
+      "part": "WINDOW_BACK",
+      "printable": true,
+      "vertices": 286,
+      "faces": 149,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 35334.06426026877,
+      "bounds_mm": [
+        [
+          -77.00000703334808,
+          51.00000277161598,
+          36.00000590085983
+        ],
+        [
+          77.00000703334808,
+          55.000003427267075,
+          240.00000953674316
+        ]
+      ],
+      "size_mm": [
+        154.00001406669617,
+        4.0000006556510925,
+        204.00000363588333
+      ]
+    },
+    {
+      "part": "TOP_RING",
+      "printable": true,
+      "vertices": 2813,
+      "faces": 1455,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 176550.8811240551,
+      "bounds_mm": [
+        [
+          -100.00000149011612,
+          -100.00000149011612,
+          278.00002694129944
+        ],
+        [
+          100.00000149011612,
+          100.00000149011612,
+          298.0000078678131
+        ]
+      ],
+      "size_mm": [
+        200.00000298023224,
+        200.00000298023224,
+        19.999980926513672
+      ]
+    },
+    {
+      "part": "TOP_KEY_1",
+      "printable": true,
+      "vertices": 408,
+      "faces": 210,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 1208.1077654616865,
+      "bounds_mm": [
+        [
+          56.22539669275284,
+          56.22539669275284,
+          268.0000066757202
+        ],
+        [
+          68.22539865970612,
+          68.22539865970612,
+          297.60000109672546
+        ]
+      ],
+      "size_mm": [
+        12.000001966953278,
+        12.000001966953278,
+        29.59999442100525
+      ]
+    },
+    {
+      "part": "TOP_KEY_2",
+      "printable": true,
+      "vertices": 408,
+      "faces": 210,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 1208.1077654616865,
+      "bounds_mm": [
+        [
+          -68.22539865970612,
+          56.22539669275284,
+          268.0000066757202
+        ],
+        [
+          -56.22539669275284,
+          68.22539865970612,
+          297.60000109672546
+        ]
+      ],
+      "size_mm": [
+        12.000001966953278,
+        12.000001966953278,
+        29.59999442100525
+      ]
+    },
+    {
+      "part": "TOP_KEY_3",
+      "printable": true,
+      "vertices": 408,
+      "faces": 210,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 1208.1077654616865,
+      "bounds_mm": [
+        [
+          -68.22539865970612,
+          -68.22539865970612,
+          268.0000066757202
+        ],
+        [
+          -56.22539669275284,
+          -56.22539669275284,
+          297.60000109672546
+        ]
+      ],
+      "size_mm": [
+        12.000001966953278,
+        12.000001966953278,
+        29.59999442100525
+      ]
+    },
+    {
+      "part": "TOP_KEY_4",
+      "printable": true,
+      "vertices": 408,
+      "faces": 210,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 1208.107549435184,
+      "bounds_mm": [
+        [
+          56.22539669275284,
+          -68.22539865970612,
+          268.0000066757202
+        ],
+        [
+          68.22539865970612,
+          -56.22539669275284,
+          297.60000109672546
+        ]
+      ],
+      "size_mm": [
+        12.000001966953278,
+        12.000001966953278,
+        29.59999442100525
+      ]
+    },
+    {
+      "part": "ROTOR_HOUSING",
+      "printable": true,
+      "vertices": 1340,
+      "faces": 652,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 106603.60538567073,
+      "bounds_mm": [
+        [
+          -76.11999660730362,
+          -76.11999660730362,
+          258.0000162124634
+        ],
+        [
+          76.11999660730362,
+          76.11999660730362,
+          292.00002551078796
+        ]
+      ],
+      "size_mm": [
+        152.23999321460724,
+        152.23999321460724,
+        34.000009298324585
+      ]
+    },
+    {
+      "part": "ROTOR",
+      "printable": true,
+      "vertices": 584,
+      "faces": 296,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 10702.464298320223,
+      "bounds_mm": [
+        [
+          -38.00000250339508,
+          -38.00000250339508,
+          271.0000276565552
+        ],
+        [
+          38.00000250339508,
+          38.00000250339508,
+          285.0000262260437
+        ]
+      ],
+      "size_mm": [
+        76.00000500679016,
+        76.00000500679016,
+        13.999998569488525
+      ]
+    },
+    {
+      "part": "ROTOR_CAP",
+      "printable": true,
+      "vertices": 1236,
+      "faces": 623,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 38710.694734989396,
+      "bounds_mm": [
+        [
+          -75.98982751369476,
+          -75.98982751369476,
+          282.00000524520874
+        ],
+        [
+          75.98982751369476,
+          75.98982751369476,
+          294.0000295639038
+        ]
+      ],
+      "size_mm": [
+        151.97965502738953,
+        151.97965502738953,
+        12.000024318695068
+      ]
+    }
+  ],
+  "possible_pairs": 231,
+  "tested_pairs": [
+    {
+      "parts": [
+        "WINDOW_KEY_FRONT_1",
+        "BODY"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "WINDOW_KEY_FRONT_1",
+        "WINDOW_FRONT"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "WINDOW_KEY_FRONT_2",
+        "BODY"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "WINDOW_KEY_FRONT_2",
+        "WINDOW_FRONT"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "GLASS_FRONT",
+        "BODY"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "WINDOW_KEY_BACK_1",
+        "BODY"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "WINDOW_KEY_BACK_1",
+        "WINDOW_BACK"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "WINDOW_KEY_BACK_2",
+        "BODY"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "WINDOW_KEY_BACK_2",
+        "WINDOW_BACK"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "GLASS_BACK",
+        "BODY"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "CORE",
+        "CORE_KEY_1"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "CORE",
+        "CORE_KEY_2"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "CORE",
+        "CATALYST_SHEET"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "CORE",
+        "BODY"
+      ],
+      "volume_mm3": 2.842170943040401e-14
+    },
+    {
+      "parts": [
+        "SHEET_FRAME",
+        "CORE_KEY_1"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "SHEET_FRAME",
+        "CORE_KEY_2"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "SHEET_FRAME",
+        "BODY"
+      ],
+      "volume_mm3": 2.2737367544323206e-13
+    },
+    {
+      "parts": [
+        "CORE_KEY_1",
+        "BODY"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "CORE_KEY_2",
+        "BODY"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "CATALYST_SHEET",
+        "BODY"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "BODY",
+        "WINDOW_FRONT"
+      ],
+      "volume_mm3": 2.1827872842550278e-11
+    },
+    {
+      "parts": [
+        "BODY",
+        "WINDOW_BACK"
+      ],
+      "volume_mm3": 2.1827872842550278e-11
+    },
+    {
+      "parts": [
+        "BODY",
+        "TOP_RING"
+      ],
+      "volume_mm3": 4.756657290272415e-10
+    },
+    {
+      "parts": [
+        "BODY",
+        "TOP_KEY_1"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "BODY",
+        "TOP_KEY_2"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "BODY",
+        "TOP_KEY_3"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "BODY",
+        "TOP_KEY_4"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "BODY",
+        "ROTOR_HOUSING"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "BODY",
+        "ROTOR"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "BODY",
+        "ROTOR_CAP"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_RING",
+        "TOP_KEY_1"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_RING",
+        "TOP_KEY_2"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_RING",
+        "TOP_KEY_3"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_RING",
+        "TOP_KEY_4"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_RING",
+        "ROTOR_HOUSING"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_RING",
+        "ROTOR"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_RING",
+        "ROTOR_CAP"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_KEY_1",
+        "ROTOR_HOUSING"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_KEY_1",
+        "ROTOR_CAP"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_KEY_2",
+        "ROTOR_HOUSING"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_KEY_2",
+        "ROTOR_CAP"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_KEY_3",
+        "ROTOR_HOUSING"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_KEY_3",
+        "ROTOR_CAP"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_KEY_4",
+        "ROTOR_HOUSING"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "TOP_KEY_4",
+        "ROTOR_CAP"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "ROTOR_HOUSING",
+        "ROTOR"
+      ],
+      "volume_mm3": 0.0
+    },
+    {
+      "parts": [
+        "ROTOR_HOUSING",
+        "ROTOR_CAP"
+      ],
+      "volume_mm3": 3.637978807091713e-11
+    },
+    {
+      "parts": [
+        "ROTOR",
+        "ROTOR_CAP"
+      ],
+      "volume_mm3": 0.0
+    }
+  ],
+  "collision_flags": [],
+  "envelope_mm": [
+    200.00000298023224,
+    200.00000298023224,
+    298.0000078678131
+  ]
+}

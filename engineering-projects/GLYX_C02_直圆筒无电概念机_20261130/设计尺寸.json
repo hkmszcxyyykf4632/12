@@ -1,0 +1,52 @@
+{
+  "unit": "mm",
+  "outer_diameter": 200,
+  "assembly_height": 298,
+  "body_height": 286,
+  "body_radial_wall": 4,
+  "nominal_min_printed_section": 3,
+  "top_free_bore_diameter": 156,
+  "inlet_slots": {
+    "count": 48,
+    "width": 8,
+    "height": 16,
+    "bottom_z": 4
+  },
+  "glass": [
+    150,
+    170,
+    3
+  ],
+  "glass_qty": 2,
+  "glass_front_y": -57.5,
+  "glass_back_y": 57.5,
+  "glass_centre_z": 138,
+  "window_retainer": [
+    154,
+    204,
+    4
+  ],
+  "retainer_recess": [
+    160,
+    206,
+    8
+  ],
+  "photocatalyst_sheet_nominal": [
+    140,
+    170,
+    0.3
+  ],
+  "photocatalyst_clear_aperture": [
+    134,
+    162
+  ],
+  "sheet_side_capture_min": 2,
+  "nominal_pin_shaft_diameter": 6,
+  "nominal_pin_bore_diameter": 8,
+  "rotor_shaft_diameter": 8,
+  "rotor_bore_diameter": 10,
+  "rotor_blade_thickness": 3.2,
+  "rotor_housing_OD": 152.24,
+  "nominal_fit_per_side": 1,
+  "exceptions": "接触承托面不留空隙；压框横向退让3mm，由D6/D8锁键定位；转子筒与顶环径向约1.88mm。不能把1mm装配间隙称为打印机精度。"
+}

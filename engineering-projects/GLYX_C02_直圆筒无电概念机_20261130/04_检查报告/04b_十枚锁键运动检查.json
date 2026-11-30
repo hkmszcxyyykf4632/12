@@ -1,0 +1,72 @@
+[
+  {
+    "test": "WINDOW_KEY_FRONT_1解锁和抽出",
+    "poses": 37,
+    "pair_checks": 48,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "WINDOW_KEY_FRONT_2解锁和抽出",
+    "poses": 37,
+    "pair_checks": 48,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "WINDOW_KEY_BACK_1解锁和抽出",
+    "poses": 37,
+    "pair_checks": 48,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "WINDOW_KEY_BACK_2解锁和抽出",
+    "poses": 37,
+    "pair_checks": 48,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "CORE_KEY_1解锁和抽出",
+    "poses": 19,
+    "pair_checks": 24,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "CORE_KEY_2解锁和抽出",
+    "poses": 19,
+    "pair_checks": 24,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "TOP_KEY_1解锁和抽出",
+    "poses": 27,
+    "pair_checks": 36,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "TOP_KEY_2解锁和抽出",
+    "poses": 27,
+    "pair_checks": 36,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "TOP_KEY_3解锁和抽出",
+    "poses": 27,
+    "pair_checks": 36,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "TOP_KEY_4解锁和抽出",
+    "poses": 27,
+    "pair_checks": 36,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  }
+]

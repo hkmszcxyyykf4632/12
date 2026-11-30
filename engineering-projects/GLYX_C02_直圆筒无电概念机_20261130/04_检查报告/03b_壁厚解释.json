@@ -1,0 +1,13 @@
+{
+  "method": "三角面内向射线筛查；开口棱边短射线不等于承载壁厚，不能据此证明每一点厚度。",
+  "body_design_mm": {
+    "cylindrical_wall": 4,
+    "nominal_retaining_faces": 4,
+    "window_reveal_side": 7,
+    "inlet_inner_web_approx": 4.56
+  },
+  "body_edge_flags": "保留原始短射线记录；与邻接开口侧面相交，不是相对壁面。须在切片中复核窗口边缘与实际挤出路径。",
+  "rotor_housing_outer_radius_mm": 76.12,
+  "minimum_design_section_mm": 3,
+  "not_verified": "未做实体测厚、力学试验或打印机切片验证"
+}

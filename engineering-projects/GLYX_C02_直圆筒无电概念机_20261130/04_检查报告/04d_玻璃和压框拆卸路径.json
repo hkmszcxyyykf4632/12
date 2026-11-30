@@ -1,0 +1,30 @@
+[
+  {
+    "test": "FRONT压框内移再向上取出_先拆内芯和本侧锁键",
+    "poses": 72,
+    "pair_checks": 61,
+    "maximum_intersection_mm3": 2.3646862246096134e-11,
+    "failures": []
+  },
+  {
+    "test": "FRONT玻璃内移再向上取出_先取本侧压框",
+    "poses": 76,
+    "pair_checks": 62,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "BACK压框内移再向上取出_先拆内芯和本侧锁键",
+    "poses": 72,
+    "pair_checks": 61,
+    "maximum_intersection_mm3": 1.1459633242338896e-10,
+    "failures": []
+  },
+  {
+    "test": "BACK玻璃内移再向上取出_先取本侧压框",
+    "poses": 76,
+    "pair_checks": 62,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  }
+]
