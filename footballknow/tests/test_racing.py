@@ -1,6 +1,5 @@
 import copy
 from datetime import datetime, timedelta, timezone
-from types import SimpleNamespace
 
 import pytest
 
@@ -59,22 +58,14 @@ def test_forecasts_are_immutable_and_post_race_reviews_do_not_inflate_score(tmp_
     monkeypatch.setattr(analysis, 'STATE', tmp_path)
     monkeypatch.setattr(evidence_reviews, 'STATE', tmp_path)
     monkeypatch.setattr(analysis, 'get_race', lambda ident: value)
-    monkeypatch.setattr(analysis, 'settings', lambda: SimpleNamespace(model='test-model'))
     def cached(path):
         return value if path.parent.name == 'races' else {'profile': {'父系': 'Known'}, 'records': []}
     monkeypatch.setattr(analysis, 'load', cached)
     calls = []
-    def reply(rules, context, tokens):
+    def reply(context):
         calls.append(context['phase'])
         return content(context['phase'])
-    monkeypatch.setattr(analysis, 'request_json', reply)
-    def review_reply(rules, context, tokens):
-        calls.append('post')
-        return {'summary': ['原首选已核对正式赛果；过程证据不足，不能归因。'],
-                'claimAudits': [{'claimId': c['id'], 'verdict': 'unresolved', 'explanation': '现有赛果不足以验证原判断依据。',
-                                 'evidenceIds': []} for c in context['claims']],
-                'drivers': [], 'lessons': [], 'marketReview': []}
-    monkeypatch.setattr(evidence_reviews, 'request_json', review_reply)
+    monkeypatch.setattr(analysis, 'build_report', reply)
     first = analysis.generate(value['id'], 'pre')['reports']['pre']
     assert analysis.generate(value['id'], 'pre')['reports']['pre'] == first
     assert calls == ['pre']
@@ -84,9 +75,9 @@ def test_forecasts_are_immutable_and_post_race_reviews_do_not_inflate_score(tmp_
     assert final['reports']['pre'] == first
     assert final['evaluation']['published'] == final['evaluation']['wins'] == final['evaluation']['evaluated'] == 1
     assert set(final['reports']) == {'pre', 'post'}
-    assert final['reports']['post']['analysisStatus'] == 'ready' and calls == ['pre', 'post']
+    assert final['reports']['post']['analysisStatus'] == 'ready' and calls == ['pre']
     assert analysis.generate(value['id'], 'post')['reports']['pre'] == first
-    assert calls == ['pre', 'post']
+    assert calls == ['pre']
 
 
 def test_model_finishing_after_off_is_never_saved_as_a_prediction(tmp_path, monkeypatch):
@@ -97,7 +88,7 @@ def test_model_finishing_after_off_is_never_saved_as_a_prediction(tmp_path, monk
     def late_reply(*args):
         value['offTime'] = (datetime.now(timezone.utc) - timedelta(seconds=1)).isoformat()
         return content()
-    monkeypatch.setattr(analysis, 'request_json', late_reply)
+    monkeypatch.setattr(analysis, 'build_report', late_reply)
     with pytest.raises(ValueError, match='开赛'):
         analysis.generate(value['id'], 'pre')
     assert analysis.public_status(value['id'])['evaluation']['published'] == 0
@@ -114,21 +105,15 @@ def test_paused_horse_lookup_never_fetches_and_paths_are_bounded(tmp_path, monke
         racing.get_race('../private')
 
 
-def test_one_bounded_format_correction_then_revalidate(monkeypatch):
+def test_local_report_still_validates_shortlist(monkeypatch):
     value = race()
     bad = content()
     bad['shortlist'] = ['HK_2023_J463'] * 4
-    calls = []
-    def reply(rules, context, tokens):
-        calls.append(context)
-        return bad if len(calls) == 1 else content()
-    monkeypatch.setattr(analysis, 'request_json', reply)
-    result = analysis.model_report({'phase': 'pre'}, value, 'pre')
-    assert result['shortlist'] == ['HK_2023_J463']
-    assert len(calls) == 2 and calls[1]['previousResponse'] == bad
-    monkeypatch.setattr(analysis, 'request_json', lambda *args: bad)
+    monkeypatch.setattr(analysis, 'build_report', lambda context: bad)
     with pytest.raises(ValueError):
         analysis.model_report({'phase': 'pre'}, value, 'pre')
+    monkeypatch.setattr(analysis, 'build_report', lambda context: content())
+    assert analysis.model_report({'phase': 'pre'}, value, 'pre')['shortlist'] == ['HK_2023_J463']
 
 
 def test_public_analysis_rejects_internal_fields_and_unfinished_corrections():

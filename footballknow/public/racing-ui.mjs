@@ -22,3 +22,14 @@ export function groupRunners(races,kind){
   }
   return [...groups.values()].sort((a,b)=>b.wins-a.wins||b.top3-a.top3||b.runs.length-a.runs.length||a.name.localeCompare(b.name,'zh-HK'));
 }
+
+export function forecastCoverageHtml(meeting,updatedAt){
+  if(!meeting)return '';
+  const count=n=>Number.isInteger(n)&&n>=0?n:0;
+  const pending=count(meeting.pending),blocked=count(meeting.blocked),missed=count(meeting.missed);
+  const parts=[`赛前预测已发布 ${count(meeting.published)} / ${count(meeting.total)} 场`];
+  if(pending)parts.push(`待生成 ${pending} 场`);
+  if(blocked)parts.push(`生成受阻 ${blocked} 场`);
+  if(missed)parts.push(`漏发 ${missed} 场（不计命中率）`);
+  return `<p class="note ${blocked||missed?'attention':''}">${parts.join(' · ')}${updatedAt?`<small>核对于 ${esc(stamp(updatedAt))}</small>`:''}</p>`;
+}

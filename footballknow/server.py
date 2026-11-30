@@ -391,7 +391,7 @@ def create_racing_analysis(ident: str, phase: str, account: auth.Administrator =
     except LookupError as error:
         raise HTTPException(status_code=404, detail=str(error)) from None
     except ValidationError:
-        raise HTTPException(status_code=400, detail='AI 返回格式不完整，请重新生成。') from None
+        raise HTTPException(status_code=400, detail='分析资料格式不完整，请检查来源资料。') from None
     except ValueError as error:
         raise HTTPException(status_code=400, detail=str(error)) from None
     except (OSError, http.client.HTTPException):

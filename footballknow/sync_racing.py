@@ -11,7 +11,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('kind', nargs='?', default='meetings', choices=['meetings', 'catalogue', 'horses', 'directory', 'people', 'live', 'forecasts'])
     parser.add_argument('--date', help='Hong Kong race date (YYYY-MM-DD), forecasts only')
-    parser.add_argument('--limit', type=int, default=2, help='Maximum forecasts attempted per run')
+    parser.add_argument('--limit', type=int, default=12, help='Maximum local forecasts attempted per run')
     args = parser.parse_args()
     kind = args.kind
     if kind == 'forecasts':

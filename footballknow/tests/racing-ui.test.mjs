@@ -47,3 +47,22 @@ test('race fact amendments retain the pick and original narrative with dated quo
   assert.equal(view.querySelector('img'),null);
   assert.equal(report.pick,'a');
 });
+
+
+test('forecast coverage exposes missing races separately from accuracy',async()=>{
+  const {forecastCoverageHtml}=await import('../public/racing-ui.mjs');
+  const view=new JSDOM(forecastCoverageHtml({published:0,total:11,missed:11},'2026-11-30T00:00:00Z')).window.document;
+  assert.match(view.body.textContent,/已发布 0 \/ 11 场/);
+  assert.match(view.body.textContent,/漏发 11 场（不计命中率）/);
+  assert.ok(view.querySelector('.attention'));
+  assert.equal(forecastCoverageHtml(null), '');
+});
+
+test('blocked forecasts display the saved failure instead of a generic waiting message',async()=>{
+  const {evaluationHtml}=await import('../public/racing-page.mjs');
+  const html=evaluationHtml({reports:{},evaluation:{evaluated:0,wins:0,top3:0,pending:0,void:0},
+    publication:{status:'blocked',message:'赛前有效赛绩不足：3/12 匹 <img src=x>'}}, {status:'scheduled',entries:[]});
+  const doc=new JSDOM(html).window.document;
+  assert.match(doc.querySelector('.empty').textContent,/3\/12/);
+  assert.equal(doc.querySelector('img'),null);
+});

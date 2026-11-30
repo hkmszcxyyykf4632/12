@@ -36,7 +36,7 @@ export function mountPaceSimulation(target,race){
   }
   function predictionHtml(){
     const report=prediction?.reports?.pre;
-    if(!report)return '<p class="note">尚无本场已发布的赛前首选。'+(snapshot?.status==='pregame'?'下方生成赛前预测时，DeepSeek 会同时收到这份步速与跑法资料。':'本场开赛后不补写赛前首选。')+'</p>';
+    if(!report)return '<p class="note">尚无本场已发布的赛前首选。'+(snapshot?.status==='pregame'?'赛前预测由本地统计规则生成，步速与跑法情景另作参考，不代表胜率。':'本场开赛后不补写赛前首选。')+'</p>';
     const shortlist=[...new Set([report.pick,...(report.shortlist||[])])].filter(Boolean);
     return `<p class="note">对照已发布赛前预测 · ${stamp(report.issuedAt)}。切换步速不会更改原首选。</p>${shortlist.map(id=>{const r=snapshot.runners.find(x=>x.id===id);return r?`<p><strong>${id===report.pick?'首选':'关注'} ${esc(r.number)}号 ${esc(r.name)}</strong> · ${esc(r.style)}<br>${esc(paceEffect(r,scenario))}</p>`:'';}).join('')}`;
   }

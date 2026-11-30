@@ -6,7 +6,6 @@ import sqlite3
 import sys
 import time
 import copy
-from types import SimpleNamespace
 
 import pytest
 
@@ -29,7 +28,6 @@ def cards(tmp_path, monkeypatch):
     monkeypatch.setattr(analysis, 'STATE', tmp_path / 'state')
     monkeypatch.setattr(analysis, 'FOLDER', tmp_path / 'racing')
     monkeypatch.setattr(analysis, 'read_control', lambda: {'enabled': True})
-    monkeypatch.setattr(analysis, 'settings', lambda: SimpleNamespace(model='test-model'))
     monkeypatch.setattr(analysis, 'get_race', lambda ident: analysis.load(analysis.FOLDER / 'races' / (ident + '.json')))
     monkeypatch.setattr(analysis, 'assessment', lambda ident: {'runners': []})
     monkeypatch.setattr(analysis, 'simulation', lambda ident: {'status': 'insufficient'})
@@ -46,13 +44,13 @@ def cards(tmp_path, monkeypatch):
         rows.append(race)
     calls = []
 
-    def response(rules, context, tokens):
+    def response(context):
         calls.append(context)
         horse = context['race']['entries'][0]['id']
         return {'summary': ['依据已提供的排位与档案作条件判断。', '没有即时赔率，暂不能比较赔率优势。'],
                 'pick': horse, 'shortlist': [horse], 'details': [{'title': '资料范围', 'text': '仅使用已提供的来源，缺项保持未知。'}]}
 
-    monkeypatch.setattr(analysis, 'request_json', response)
+    monkeypatch.setattr(analysis, 'build_report', response)
     return rows, calls
 
 
@@ -72,14 +70,14 @@ def test_automatic_batch_publishes_public_reports_without_admin_and_never_regene
 
 def test_batch_uses_hong_kong_dates_and_bounded_fair_retry(cards, monkeypatch):
     rows, calls = cards
-    original = analysis.request_json
+    original = analysis.build_report
 
-    def response(rules, context, tokens):
+    def response(context):
         if context['race']['id'] == rows[0]['id']:
             raise ValueError('来源档案缺项')
-        return original(rules, context, tokens)
+        return original(context)
 
-    monkeypatch.setattr(analysis, 'request_json', response)
+    monkeypatch.setattr(analysis, 'build_report', response)
     first = analysis.sync_forecasts(limit=2)
     assert first['attempted'] == 2 and first['generated'] == 1
     assert first['failed'] == [{'raceId': rows[0]['id'], 'message': '来源档案缺项'}]
@@ -96,14 +94,14 @@ def test_global_pause_blocks_batch_and_mid_request_publication(cards, monkeypatc
     with pytest.raises(ValueError, match='暂停'):
         analysis.generate(rows[0]['id'], 'pre')
     monkeypatch.setattr(analysis, 'read_control', lambda: {'enabled': True})
-    original = analysis.request_json
+    original = analysis.build_report
 
-    def pause(rules, context, tokens):
-        value = original(rules, context, tokens)
+    def pause(context):
+        value = original(context)
         monkeypatch.setattr(analysis, 'read_control', lambda: {'enabled': False})
         return value
 
-    monkeypatch.setattr(analysis, 'request_json', pause)
+    monkeypatch.setattr(analysis, 'build_report', pause)
     result = analysis.sync_forecasts(limit=3)
     assert result['generated'] == 0 and result['attempted'] == 1 and result['paused']
     assert '未发布' in result['failed'][0]['message']
@@ -255,14 +253,14 @@ def test_future_generation_passes_only_verified_market_input_and_saves_snapshot(
     race = quoted_card(cards)
     race['entries'][0]['winOdds'] = 99
     publish(analysis.FOLDER / 'races' / (race['id'] + '.json'), race)
-    original = analysis.request_json
+    original = analysis.build_report
 
-    def response(rules, context, tokens):
-        value = original(rules, context, tokens)
+    def response(context):
+        value = original(context)
         value['summary'][1] = '已有保存的独赢报价；没有完整赔率走势，不能推断资金流。'
         return value
 
-    monkeypatch.setattr(analysis, 'request_json', response)
+    monkeypatch.setattr(analysis, 'build_report', response)
     report = analysis.generate(race['id'], 'pre')['reports']['pre']
     assert calls[0]['marketSnapshot']['status'] == 'available'
     assert calls[0]['race']['pools'] == report['marketSnapshot']['pools']
@@ -270,25 +268,15 @@ def test_future_generation_passes_only_verified_market_input_and_saves_snapshot(
 
 
 @pytest.mark.parametrize('claim', ['暂无赛前独赢赔率', '暫無賽前獨贏賠率', '没有独赢赔率', '沒有獨贏賠率'])
-def test_false_missing_odds_claim_gets_one_bounded_model_correction(cards, monkeypatch, claim):
+def test_false_missing_odds_claim_is_rejected_before_publication(cards, monkeypatch, claim):
     race = quoted_card(cards)
-    replies = []
-
-    def response(rules, context, tokens):
-        replies.append(context)
-        return {'summary': ['首选以已提供资料为依据。', claim if len(replies) == 1 else '已有独赢保存报价，没有完整赔率走势。'],
-                'pick': race['entries'][0]['id'], 'shortlist': [race['entries'][0]['id']],
-                'details': [{'title': '资料', 'text': '保留来源报价，不推断资金流。'}]}
-
-    monkeypatch.setattr(analysis, 'request_json', response)
+    bad = {'summary': ['首选以已提供资料为依据。', claim],
+           'pick': race['entries'][0]['id'], 'shortlist': [race['entries'][0]['id']],
+           'details': [{'title': '资料', 'text': '保留来源报价，不推断资金流。'}]}
+    monkeypatch.setattr(analysis, 'build_report', lambda context: bad)
     context = {'phase': 'pre', 'marketSnapshot': analysis.market_snapshot(race, AT)}
-    result = analysis.model_report(context, race, 'pre')
-    assert len(replies) == 2 and '已有经身份及时间核对' in replies[1]['validationIssue']
-    assert '已有独赢' in result['summary'][1]
-    bad = copy.deepcopy(result)
-    bad['details'][0]['text'] = claim
     with pytest.raises(ValueError, match='独赢报价'):
-        analysis.validate_factual_claims(bad, context)
+        analysis.model_report(context, race, 'pre')
 
 
 def test_new_forecast_cannot_claim_no_saved_forecast_but_post_review_can(cards):
@@ -397,3 +385,70 @@ def test_reviewed_content_still_rejects_unavailable_runner_and_missing_attributi
     with pytest.raises(ValueError, match='名单'):
         analysis.generate(rows[0]['id'], 'pre', prepared_content=prepared, prepared_by='Codex reviewed')
     assert calls == []
+
+
+def test_future_forecast_works_without_any_external_ai(cards, monkeypatch):
+    rows, _ = cards
+    race = rows[0]
+    horse = race['entries'][0]
+    publish(analysis.FOLDER / 'horses' / (horse['id'] + '.json'), {
+        'profile': {'age': 4}, 'source': race['source'],
+        'records': [{'date': '2026-11-01', 'place': 2, 'course': '沙田',
+                     'surface': '草地', 'distance': 1200, 'raceIndex': 'test-1'}]})
+    def forbidden(*args, **kwargs):
+        raise AssertionError('Automatic racing forecast still calls external AI')
+    from football import text_ai, racing_local_forecast
+    monkeypatch.setattr(text_ai, 'request_json', forbidden)
+    monkeypatch.setattr(text_ai, 'settings', forbidden)
+    monkeypatch.setattr(analysis, 'build_report', racing_local_forecast.build_report)
+    report = analysis.generate(race['id'], 'pre')['reports']['pre']
+    assert report['model'] == 'local-racing-1'
+    assert report['pick'] == horse['id']
+    assert report['issuedAt'] == AT.isoformat()
+
+
+def test_empty_batch_does_not_hide_previous_meeting_without_forecasts(cards, monkeypatch):
+    rows, calls = cards
+    for race in rows:
+        race['status'] = 'finished'
+        publish(analysis.FOLDER / 'races' / (race['id'] + '.json'), race)
+    later = AT + timedelta(days=2)
+    result = analysis.sync_forecasts(at=later)
+    assert result['cards'] == result['generated'] == 0 and calls == []
+    status = analysis.load(analysis.FOLDER / 'forecast-status.json')
+    meeting = status['meetings'][0]
+    assert meeting['total'] == meeting['missed'] == meeting['overdue'] == 3
+    assert meeting['published'] == 0
+    assert all(r['status'] == 'missed' and not r['issuedAt'] for r in meeting['races'])
+    assert result['coverage'][0]['missed'] == 3
+    with analysis.connect() as db:
+        assert db.execute("SELECT count(*) FROM reports").fetchone()[0] == 0
+
+
+def test_failed_race_keeps_safe_reason_and_recovers_to_published(cards, monkeypatch):
+    rows, _ = cards
+    original = analysis.build_report
+    monkeypatch.setattr(analysis, 'build_report', lambda context: (_ for _ in ()).throw(ValueError('赛前有效赛绩不足：0/1 匹，暂不推荐。')))
+    analysis.sync_forecasts(limit=1)
+    failed = analysis.public_status(rows[0]['id'])['publication']
+    assert failed['status'] == 'blocked' and '0/1' in failed['message']
+    assert failed['lastFailureAt'] == AT.isoformat() and failed['overdue']
+    assert failed['deadline'] == '2026-11-21T18:00:00+08:00'
+    monkeypatch.setattr(analysis, 'build_report', original)
+    analysis.sync_forecasts(limit=3)
+    recovered = analysis.public_status(rows[0]['id'])['publication']
+    assert recovered['status'] == 'published' and recovered['issuedAt'] and not recovered['overdue']
+    assert recovered['lastFailureAt'] == failed['lastFailureAt']
+    assert analysis.load(analysis.FOLDER / 'forecast-status.json')['meetings'][0]['published'] == 3
+    analysis.record_forecast_failure(rows[1]['id'], OSError('secret-token-must-not-be-public'))
+    assert 'secret-token' not in json.dumps(analysis.load(analysis.STATE / 'racing-forecast-failures.json'))
+
+
+def test_cancelled_races_and_before_deadline_are_not_counted_as_missed(cards):
+    rows, _ = cards
+    cancelled = {**rows[0], 'status': 'cancelled'}
+    assert analysis.forecast_state(cancelled, at=AT)['status'] == 'cancelled'
+    assert analysis.forecast_state(cancelled, issued_at=AT.isoformat(), at=AT)['status'] == 'cancelled'
+    assert not analysis.forecast_state(cancelled, at=AT)['overdue']
+    pending = analysis.forecast_state(rows[1], at=AT - timedelta(hours=8))
+    assert pending['status'] == 'pending' and not pending['overdue']
