@@ -1,0 +1,86 @@
+[
+  {
+    "test": "取出屋顶罩压环_先拔出罩锁键",
+    "poses": 31,
+    "pair_checks": 56,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "玻璃罩向上取出_先取压环",
+    "poses": 21,
+    "pair_checks": 0,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "上导向架向上抽出_先取罩",
+    "poses": 21,
+    "pair_checks": 12,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "玻璃柱向上抽出_先取上导向架",
+    "poses": 37,
+    "pair_checks": 58,
+    "maximum_intersection_mm3": 2.1827872842550278e-11,
+    "failures": []
+  },
+  {
+    "test": "上筒解锁并上提_先拆玻璃和锁键",
+    "poses": 41,
+    "pair_checks": 36,
+    "maximum_intersection_mm3": 3.456079866737127e-11,
+    "failures": []
+  },
+  {
+    "test": "光触媒总成上提_先取上筒",
+    "poses": 31,
+    "pair_checks": 213,
+    "maximum_intersection_mm3": 8.220979452744359e-12,
+    "failures": []
+  },
+  {
+    "test": "下玻璃托座上提_先取光触媒总成",
+    "poses": 37,
+    "pair_checks": 32,
+    "maximum_intersection_mm3": 2.035704937952687e-12,
+    "failures": []
+  },
+  {
+    "test": "中筒解锁上提_仅未固定屋顶时拆",
+    "poses": 31,
+    "pair_checks": 16,
+    "maximum_intersection_mm3": 1.546140993013978e-11,
+    "failures": []
+  },
+  {
+    "test": "取下光触媒压框1_总成已取出且卸锁键",
+    "poses": 13,
+    "pair_checks": 13,
+    "maximum_intersection_mm3": 1.4097167877480388e-11,
+    "failures": []
+  },
+  {
+    "test": "取下光触媒压框2_总成已取出且卸锁键",
+    "poses": 13,
+    "pair_checks": 13,
+    "maximum_intersection_mm3": 6.357831906633749e-05,
+    "failures": []
+  },
+  {
+    "test": "取下光触媒压框3_总成已取出且卸锁键",
+    "poses": 13,
+    "pair_checks": 13,
+    "maximum_intersection_mm3": 9.147762830252759e-05,
+    "failures": []
+  },
+  {
+    "test": "取下光触媒压框4_总成已取出且卸锁键",
+    "poses": 13,
+    "pair_checks": 13,
+    "maximum_intersection_mm3": 1.8189894035458565e-12,
+    "failures": []
+  }
+]

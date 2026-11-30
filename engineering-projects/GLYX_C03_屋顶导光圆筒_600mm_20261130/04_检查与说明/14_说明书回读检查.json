@@ -1,0 +1,30 @@
+{
+  "pages": 13,
+  "text_lengths": [
+    303,
+    338,
+    377,
+    639,
+    603,
+    412,
+    619,
+    401,
+    479,
+    666,
+    569,
+    545,
+    619
+  ],
+  "overflow_glyphs": [],
+  "required_text": {
+    "光里有息": true,
+    "521": true,
+    "280": true,
+    "不能保证": true,
+    "11种": true
+  },
+  "all_images_exist": true,
+  "pdf_newer_than_all_images": true,
+  "pdf_complete_eof": true,
+  "visual_review": "已逐页查看13页缩略图，标题、表格、真实模型插图及页脚未发现裁切或重叠。"
+}

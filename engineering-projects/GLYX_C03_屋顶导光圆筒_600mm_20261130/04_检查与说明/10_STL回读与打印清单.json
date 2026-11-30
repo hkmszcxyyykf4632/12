@@ -1,0 +1,337 @@
+{
+  "unique_printed_parts": 11,
+  "total_printed_pieces": 22,
+  "plate_alternative": [
+    {
+      "part": "CATALYST_KEY_1_1",
+      "offset_mm": [
+        8,
+        8,
+        0
+      ]
+    },
+    {
+      "part": "CATALYST_KEY_1_1",
+      "offset_mm": [
+        35,
+        8,
+        0
+      ]
+    },
+    {
+      "part": "CATALYST_KEY_1_1",
+      "offset_mm": [
+        62,
+        8,
+        0
+      ]
+    },
+    {
+      "part": "CATALYST_KEY_1_1",
+      "offset_mm": [
+        89,
+        8,
+        0
+      ]
+    },
+    {
+      "part": "CATALYST_KEY_1_1",
+      "offset_mm": [
+        8,
+        35,
+        0
+      ]
+    },
+    {
+      "part": "CATALYST_KEY_1_1",
+      "offset_mm": [
+        35,
+        35,
+        0
+      ]
+    },
+    {
+      "part": "CATALYST_KEY_1_1",
+      "offset_mm": [
+        62,
+        35,
+        0
+      ]
+    },
+    {
+      "part": "CATALYST_KEY_1_1",
+      "offset_mm": [
+        89,
+        35,
+        0
+      ]
+    },
+    {
+      "part": "LOWER_JOINT_KEY",
+      "offset_mm": [
+        8,
+        62,
+        0
+      ]
+    },
+    {
+      "part": "LOWER_JOINT_KEY",
+      "offset_mm": [
+        35,
+        62,
+        0
+      ]
+    },
+    {
+      "part": "DOME_LOCK_KEY",
+      "offset_mm": [
+        62,
+        62,
+        0
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "LOWER_TUBE",
+      "name": "下直筒",
+      "material_candidate": "ASA",
+      "qty": 1,
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/01_LOWER_TUBE_下直筒_ASA_1件.stl",
+      "print_oriented_size_mm": [
+        208.0,
+        208.0,
+        180.0
+      ],
+      "material_scope": "仅原型打印候选，未认证户外屋顶使用"
+    },
+    {
+      "id": "MIDDLE_FLANGE",
+      "name": "中筒及定位法兰",
+      "material_candidate": "ASA",
+      "qty": 1,
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/02_MIDDLE_FLANGE_中筒及定位法兰_ASA_1件.stl",
+      "print_oriented_size_mm": [
+        280.0,
+        280.0,
+        199.99989318847656
+      ],
+      "material_scope": "仅原型打印候选，未认证户外屋顶使用"
+    },
+    {
+      "id": "UPPER_VENT_TUBE",
+      "name": "上筒及侧排雨罩",
+      "material_candidate": "ASA",
+      "qty": 1,
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/03_UPPER_VENT_TUBE_上筒及侧排雨罩_ASA_1件.stl",
+      "print_oriented_size_mm": [
+        250.0,
+        207.4145965576172,
+        210.0
+      ],
+      "material_scope": "仅原型打印候选，未认证户外屋顶使用"
+    },
+    {
+      "id": "DOME_RETAINER",
+      "name": "玻璃罩旋锁压环",
+      "material_candidate": "PA12",
+      "qty": 1,
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/04_DOME_RETAINER_玻璃罩旋锁压环_PA12_1件.stl",
+      "print_oriented_size_mm": [
+        220.0,
+        220.0,
+        23.999900817871094
+      ],
+      "material_scope": "仅原型打印候选，未认证户外屋顶使用"
+    },
+    {
+      "id": "ROD_BOTTOM_CUP",
+      "name": "玻璃柱下托座",
+      "material_candidate": "PA12",
+      "qty": 1,
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/05_ROD_BOTTOM_CUP_玻璃柱下托座_PA12_1件.stl",
+      "print_oriented_size_mm": [
+        158.0,
+        158.0,
+        19.0
+      ],
+      "material_scope": "仅原型打印候选，未认证户外屋顶使用"
+    },
+    {
+      "id": "ROD_TOP_KEEPER",
+      "name": "玻璃柱上导向架",
+      "material_candidate": "PA12",
+      "qty": 1,
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/06_ROD_TOP_KEEPER_玻璃柱上导向架_PA12_1件.stl",
+      "print_oriented_size_mm": [
+        182.0,
+        182.0,
+        19.000200271606445
+      ],
+      "material_scope": "仅原型打印候选，未认证户外屋顶使用"
+    },
+    {
+      "id": "CATALYST_CAGE",
+      "name": "光触媒整体载架",
+      "material_candidate": "ASA",
+      "qty": 1,
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/07_CATALYST_CAGE_光触媒整体载架_ASA_1件.stl",
+      "print_oriented_size_mm": [
+        164.0,
+        164.0,
+        200.0
+      ],
+      "material_scope": "仅原型打印候选，未认证户外屋顶使用"
+    },
+    {
+      "id": "CATALYST_PRESS_1",
+      "name": "光触媒硬质压框",
+      "material_candidate": "ASA",
+      "qty": 4,
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/08_CATALYST_PRESS_1_光触媒硬质压框_ASA_4件.stl",
+      "print_oriented_size_mm": [
+        47.0,
+        200.0,
+        4.0
+      ],
+      "material_scope": "仅原型打印候选，未认证户外屋顶使用"
+    },
+    {
+      "id": "CATALYST_KEY_1_1",
+      "name": "光触媒短锁键",
+      "material_candidate": "PA12",
+      "qty": 8,
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/09_CATALYST_KEY_1_1_光触媒短锁键_PA12_8件.stl",
+      "print_oriented_size_mm": [
+        16.0,
+        16.0,
+        26.600000381469727
+      ],
+      "material_scope": "仅原型打印候选，未认证户外屋顶使用"
+    },
+    {
+      "id": "LOWER_JOINT_KEY",
+      "name": "两筒接头防转键",
+      "material_candidate": "PA12",
+      "qty": 2,
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/10_LOWER_JOINT_KEY_两筒接头防转键_PA12_2件.stl",
+      "print_oriented_size_mm": [
+        16.0,
+        16.0,
+        30.600000381469727
+      ],
+      "material_scope": "仅原型打印候选，未认证户外屋顶使用"
+    },
+    {
+      "id": "DOME_LOCK_KEY",
+      "name": "顶罩防转键",
+      "material_candidate": "PA12",
+      "qty": 1,
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/11_DOME_LOCK_KEY_顶罩防转键_PA12_1件.stl",
+      "print_oriented_size_mm": [
+        16.0,
+        16.0,
+        30.600000381469727
+      ],
+      "material_scope": "仅原型打印候选，未认证户外屋顶使用"
+    }
+  ],
+  "stl_readback": [
+    {
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/01_LOWER_TUBE_下直筒_ASA_1件.stl",
+      "triangles": 6072,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 600737.6227050589
+    },
+    {
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/02_MIDDLE_FLANGE_中筒及定位法兰_ASA_1件.stl",
+      "triangles": 18222,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 1024400.9966159542
+    },
+    {
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/03_UPPER_VENT_TUBE_上筒及侧排雨罩_ASA_1件.stl",
+      "triangles": 20062,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 789672.049145878
+    },
+    {
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/04_DOME_RETAINER_玻璃罩旋锁压环_PA12_1件.stl",
+      "triangles": 6254,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 146675.63105373594
+    },
+    {
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/05_ROD_BOTTOM_CUP_玻璃柱下托座_PA12_1件.stl",
+      "triangles": 3508,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 43674.78751940533
+    },
+    {
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/06_ROD_TOP_KEEPER_玻璃柱上导向架_PA12_1件.stl",
+      "triangles": 4604,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 38223.67812561985
+    },
+    {
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/07_CATALYST_CAGE_光触媒整体载架_ASA_1件.stl",
+      "triangles": 5660,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 216422.01363034538
+    },
+    {
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/08_CATALYST_PRESS_1_光触媒硬质压框_ASA_4件.stl",
+      "triangles": 472,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 17846.107600598272
+    },
+    {
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/09_CATALYST_KEY_1_1_光触媒短锁键_PA12_8件.stl",
+      "triangles": 1984,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 1846.4895468323773
+    },
+    {
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/10_LOWER_JOINT_KEY_两筒接头防转键_PA12_2件.stl",
+      "triangles": 1976,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 1959.506077352366
+    },
+    {
+      "file": "02_STL_仅原型试制/单件_按文件名数量打印/11_DOME_LOCK_KEY_顶罩防转键_PA12_1件.stl",
+      "triangles": 1980,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 1959.507942880367
+    },
+    {
+      "file": "02_STL_仅原型试制/可选组盘/11枚锁键同盘_替代对应单件数量_PA12.stl",
+      "triangles": 21804,
+      "length_valid": true,
+      "degenerate": 0,
+      "non_two_face_edges": 0,
+      "volume_mm3": 20650.597918302607
+    }
+  ]
+}

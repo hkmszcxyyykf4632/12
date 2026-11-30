@@ -1,0 +1,362 @@
+{
+  "version": "C03 600mm roof concept",
+  "freeze_date": "2026-11-30",
+  "prototype_only": true,
+  "files": [
+    {
+      "path": "01_Blender/GLYX_C03_600mm屋顶导光圆筒.blend",
+      "bytes": 16415104,
+      "sha256": "1c10714d4a1cccf0262e405612eed594679001a7812d9d2e39dca0af4ba70e3d"
+    },
+    {
+      "path": "02_STL_仅原型试制/单件_按文件名数量打印/01_LOWER_TUBE_下直筒_ASA_1件.stl",
+      "bytes": 303684,
+      "sha256": "f7d464cb1d1b2c426fee2f61276c8a0a9c8b4c9fcbb074e3d75c932d152747d6"
+    },
+    {
+      "path": "02_STL_仅原型试制/单件_按文件名数量打印/02_MIDDLE_FLANGE_中筒及定位法兰_ASA_1件.stl",
+      "bytes": 911184,
+      "sha256": "f568ffeb75015111d045e3aed0d9986ff819572805557465ec855299eff55772"
+    },
+    {
+      "path": "02_STL_仅原型试制/单件_按文件名数量打印/03_UPPER_VENT_TUBE_上筒及侧排雨罩_ASA_1件.stl",
+      "bytes": 1003184,
+      "sha256": "460ee88c370e779e013a9e3a1fae47b4dd0e7fa5b161c52d3250300a692ac224"
+    },
+    {
+      "path": "02_STL_仅原型试制/单件_按文件名数量打印/04_DOME_RETAINER_玻璃罩旋锁压环_PA12_1件.stl",
+      "bytes": 312784,
+      "sha256": "955e2b4a601684b35817ebece42e8913663bc5ea32b2069902b3d9cc3221627b"
+    },
+    {
+      "path": "02_STL_仅原型试制/单件_按文件名数量打印/05_ROD_BOTTOM_CUP_玻璃柱下托座_PA12_1件.stl",
+      "bytes": 175484,
+      "sha256": "f230a0232e10b9593ecc867fb6736b076631ddb86a3654822665e9e11c46ede4"
+    },
+    {
+      "path": "02_STL_仅原型试制/单件_按文件名数量打印/06_ROD_TOP_KEEPER_玻璃柱上导向架_PA12_1件.stl",
+      "bytes": 230284,
+      "sha256": "227b480e6fe47b1e557893373d6a2fba50f8b14b6aa2b9d0941f591cf0b4bc96"
+    },
+    {
+      "path": "02_STL_仅原型试制/单件_按文件名数量打印/07_CATALYST_CAGE_光触媒整体载架_ASA_1件.stl",
+      "bytes": 283084,
+      "sha256": "51d0489ce8a90d2ca80642cc1832834626b552669cd3bf8ca0c68e31836ad13b"
+    },
+    {
+      "path": "02_STL_仅原型试制/单件_按文件名数量打印/08_CATALYST_PRESS_1_光触媒硬质压框_ASA_4件.stl",
+      "bytes": 23684,
+      "sha256": "439a84bff1261133d123425fae47565c53b26d55fb8b4e1e7975aedf0f5d68ea"
+    },
+    {
+      "path": "02_STL_仅原型试制/单件_按文件名数量打印/09_CATALYST_KEY_1_1_光触媒短锁键_PA12_8件.stl",
+      "bytes": 99284,
+      "sha256": "af94640cba23bd1f1598a41949723ba8eba79a7bde9a4098cba5796a0309f4ad"
+    },
+    {
+      "path": "02_STL_仅原型试制/单件_按文件名数量打印/10_LOWER_JOINT_KEY_两筒接头防转键_PA12_2件.stl",
+      "bytes": 98884,
+      "sha256": "b0d7e21b3de4fa1a778d95a30a752628f552859aefc7acf51c2e6c53e22b2ffb"
+    },
+    {
+      "path": "02_STL_仅原型试制/单件_按文件名数量打印/11_DOME_LOCK_KEY_顶罩防转键_PA12_1件.stl",
+      "bytes": 99084,
+      "sha256": "02427ad4b84a186d056d5ff1b0975acaeb7bd88d0c256d511429579cdf172d3e"
+    },
+    {
+      "path": "02_STL_仅原型试制/可选组盘/11枚锁键同盘_替代对应单件数量_PA12.stl",
+      "bytes": 1090284,
+      "sha256": "a1a7546d5d5677f69642e9d5c0088f9b0c411d811e61d0b23120af6dea5f71c9"
+    },
+    {
+      "path": "03_步骤截图/01_600毫米分段圆筒与穿顶定位法兰.png",
+      "bytes": 1810167,
+      "sha256": "27268b0c2ea00fdb70f9a579aa58ff046f5062ee3d4c0c6cc0dcaad6fb04faa1"
+    },
+    {
+      "path": "03_步骤截图/02_顶部弧面玻璃罩与左右下排式侧口.png",
+      "bytes": 1831928,
+      "sha256": "0e73bd4c600e4477d91f8799cc08b815510098075e46426beebc6d4ae756116c"
+    },
+    {
+      "path": "03_步骤截图/03_中央玻璃导光柱与四面光触媒_隐藏外壳.png",
+      "bytes": 1764434,
+      "sha256": "0c56cebab5bbd0babb20f9fc7c48cd104a25741c483a863a1d33dcf0ad5535c8"
+    },
+    {
+      "path": "03_步骤截图/04_弧面玻璃罩与内部导光总装.png",
+      "bytes": 1831651,
+      "sha256": "67cf6c746aed4801d66115dac5be3f4f63d0df1d2575dd5b2b979c2876c6854f"
+    },
+    {
+      "path": "03_步骤截图/05_硬质旋锁与防转键安装完成.png",
+      "bytes": 1839227,
+      "sha256": "51a86e3723d102e13340fa525d0b65b59c7893a03f7bbff66ef07bddc567bde6"
+    },
+    {
+      "path": "03_步骤截图/06_平混凝土屋顶穿入关系_厚度仅示意.png",
+      "bytes": 2262549,
+      "sha256": "5041543a4cea61969b82f4969b84da4426d6fd08bc19d0f89aae0459b4f8d11d"
+    },
+    {
+      "path": "03_步骤截图/07_修正玻璃托座可拆装路径.png",
+      "bytes": 1839457,
+      "sha256": "1ed77f3d4d11d2b468ace769c374ff78dba6072aa6ed30299132f7f99e8a9411"
+    },
+    {
+      "path": "03_步骤截图/08_最终外形_直径200法兰280总高600.png",
+      "bytes": 2044756,
+      "sha256": "32ca2888446229528f327898b145dd4dfe718f1b97fdc662329617ea69d94662"
+    },
+    {
+      "path": "03_步骤截图/09_结构剖视_前半外壳与前片移开.png",
+      "bytes": 2540340,
+      "sha256": "df08b4e3ec9c6ed3a045ef791b3e0456eb1400175939534554076dfc41a64fd1"
+    },
+    {
+      "path": "03_步骤截图/10_进气上升与两侧向下排气_方向示意.png",
+      "bytes": 2646521,
+      "sha256": "f9ca56120a11cd54aee03027d4426e5e7ad580ddb7ed095f5fd05f873b924365"
+    },
+    {
+      "path": "03_步骤截图/11_分解总装_玻璃件不打印.png",
+      "bytes": 3002008,
+      "sha256": "a0466470863e3309231a306dbb036076d201f4c2de049099732bb329c6cad508"
+    },
+    {
+      "path": "03_步骤截图/12_更新后的平混凝土屋顶安装示意.png",
+      "bytes": 2291747,
+      "sha256": "eff89a5960554235399c9f280aba5148244a4cc95066e56f36a3d67cb0011915"
+    },
+    {
+      "path": "03_步骤截图/13_十一枚锁键同盘_硬材料原型件.png",
+      "bytes": 1324212,
+      "sha256": "b52459664a50793132bd2e4383f74ff212abd7c90dfac65dbf243738b92cb6f4"
+    },
+    {
+      "path": "03_步骤截图/14_光路示意_均匀照射尚未验证.png",
+      "bytes": 2508372,
+      "sha256": "473e9b267def03c8e1c8b8b9582656238b993268aa62a6a6762b40197995dadb"
+    },
+    {
+      "path": "03_步骤截图/15_最终总装_分组可查看.png",
+      "bytes": 2045010,
+      "sha256": "4dc51a7eb18feddc5d885d2fa0c2f3451198ddd9c4e6f594cedc0a83aaae934f"
+    },
+    {
+      "path": "04_检查与说明/01_初次实体检查.json",
+      "bytes": 17787,
+      "sha256": "0760a7118ad080716b7c79a1d19c2be3a7a08d70f9f54032b92cb8d772a69a5e"
+    },
+    {
+      "path": "04_检查与说明/02_修正后实体检查.json",
+      "bytes": 17453,
+      "sha256": "43c9a748384795abee0f07ed3fb3d5864737a3d2e638434d2e304dd2f9130322"
+    },
+    {
+      "path": "04_检查与说明/03_十一枚锁键运动检查.json",
+      "bytes": 1769,
+      "sha256": "8a013c35fceddbc0be3c0c09fbe37177f12e56642c2b144073309f5097b50553"
+    },
+    {
+      "path": "04_检查与说明/04_主要拆装路径检查.json",
+      "bytes": 2215,
+      "sha256": "6c5804d45c464eca7062636e808cc4e6680cfb76c10e891252fc526f3a36d3e4"
+    },
+    {
+      "path": "04_检查与说明/05_局部法向厚度筛查.json",
+      "bytes": 534931,
+      "sha256": "8389501d26c624522136a39044db8f416703ca4ccf5e7945e6d8fcab2937618b"
+    },
+    {
+      "path": "04_检查与说明/06_最终实体检查.json",
+      "bytes": 17399,
+      "sha256": "6d80c337c462cc87e7770dfe8a13016b0c1e8ce5bd65088fd56cc7d4f0fe55cc"
+    },
+    {
+      "path": "04_检查与说明/07_最终壁厚筛查.json",
+      "bytes": 7141,
+      "sha256": "23331573c9761e6adad6f3f2786cc994aa70c8fa5bdea75164ab1c012582e5ee"
+    },
+    {
+      "path": "04_检查与说明/08_空气通路与压差估算.json",
+      "bytes": 1835,
+      "sha256": "10d083f3045630035af1efb61b4a9e723629655e9778eb652ecc7f6fa39136a2"
+    },
+    {
+      "path": "04_检查与说明/09_近轴与斜照光路筛查.json",
+      "bytes": 12847,
+      "sha256": "4802109f968ce2b34e2962adf9f2d00d7fda4039849bc3fe8c9f490467968667"
+    },
+    {
+      "path": "04_检查与说明/10_STL回读与打印清单.json",
+      "bytes": 9722,
+      "sha256": "61ab03e92f02e096be74895dde7d141f098b79b58d93adb453029cb04c8aa78f"
+    },
+    {
+      "path": "04_检查与说明/11_STL微面清理记录.json",
+      "bytes": 2123,
+      "sha256": "98ea39e7bf9a4c8ffe6413dca4296746cff876130340da68a6803427ad5766d3"
+    },
+    {
+      "path": "04_检查与说明/12_Blend原生回读.json",
+      "bytes": 578,
+      "sha256": "1d750f3ddce0e574a55ba9e8c9cdb4f532bc8fce2d9d28d2acb28e2a8201aa8b"
+    },
+    {
+      "path": "04_检查与说明/13_源文件语法检查.json",
+      "bytes": 36,
+      "sha256": "6d324050fa8edc9cc0e2861f416673a02847a1326acfd7d77171eee57d91d52e"
+    },
+    {
+      "path": "04_检查与说明/14_说明书回读检查.json",
+      "bytes": 562,
+      "sha256": "e50c8b63095f152454f0fc55233849da1fccdb2d6ebfd7df7fd0c0c4cc0d324c"
+    },
+    {
+      "path": "05_建模源文件/01_圆筒主体与工具.py",
+      "bytes": 7427,
+      "sha256": "5805abcd1f298e8e54f132611ce7b66ea43a576dd35da5d9dcf75c8bce8c2dae"
+    },
+    {
+      "path": "05_建模源文件/02_侧排口与玻璃罩.py",
+      "bytes": 1543,
+      "sha256": "754b9cebb7652d867a321a71059dd231264facb61369acd9f479dc56b7903ed5"
+    },
+    {
+      "path": "05_建模源文件/03_玻璃柱与光触媒载架.py",
+      "bytes": 3793,
+      "sha256": "deaa33ccc82af38a6adbc2aec7114e05dcf158e7b93b6e033d0b7b2a1ce792e1"
+    },
+    {
+      "path": "05_建模源文件/04_锁键与屋顶展示.py",
+      "bytes": 2924,
+      "sha256": "5a8aac3242c0cba712f22e99a2174f2ce1f1453da148f33aa1d26c1dab001ea5"
+    },
+    {
+      "path": "05_建模源文件/05_装配路径修正与初检.py",
+      "bytes": 2403,
+      "sha256": "f66ec74b3d1d1ab507c3a1d81f28d8e15c7322ab5ffd1e1bbf181443cf398edf"
+    },
+    {
+      "path": "05_建模源文件/06_锁键避让修正.py",
+      "bytes": 3033,
+      "sha256": "8cd1d5cf8d081df3f6389616419ae4ac628e0423c2b0bdb738e1f7785efcde16"
+    },
+    {
+      "path": "05_建模源文件/07_锁键运动验证.py",
+      "bytes": 2302,
+      "sha256": "0fb9682c62265ab445e2d3c58695ab539f6fbb4995c527ccbb3a0e0dc2acc73f"
+    },
+    {
+      "path": "05_建模源文件/08_拆装及壁厚验证.py",
+      "bytes": 3540,
+      "sha256": "f249d7c867130622dd285dbfc2012495ad015509bec8aa90c7208952ff72ef23"
+    },
+    {
+      "path": "05_建模源文件/09_压环壁厚及脱出路径修正.py",
+      "bytes": 1447,
+      "sha256": "5bc13c18c9579c65b994a3064da1edf3208f41f8e825c5351c52c94dcbf5c502"
+    },
+    {
+      "path": "05_建模源文件/10_最终几何与风道检查.py",
+      "bytes": 4147,
+      "sha256": "920b8d94a2e2bcd8afd77defd8a9819e44891e074b64d952dd578514858aacec"
+    },
+    {
+      "path": "05_建模源文件/11_几何光路核对.py",
+      "bytes": 3040,
+      "sha256": "c53ae6e3a84b6d99904659c0e6d1bcf4079a943c7851ad11fbb87f1782b64611"
+    },
+    {
+      "path": "05_建模源文件/12_锁键打印过渡修正.py",
+      "bytes": 1702,
+      "sha256": "d25470de1489cdfc55ca4d9533faed53c1cb337c8de158c009c359df583de529"
+    },
+    {
+      "path": "05_建模源文件/13_真实模型剖视及分解.py",
+      "bytes": 5168,
+      "sha256": "4d0b5e4f28aeefb7f71d3a183ef639e6317dcfdcad21d0f9762f98021093e40c"
+    },
+    {
+      "path": "05_建模源文件/14_STL与锁键组盘.py",
+      "bytes": 5375,
+      "sha256": "a61933243574939d300fab452a2b35ca01078216d70c2786ce2f0478896399dd"
+    },
+    {
+      "path": "05_建模源文件/15_STL最终回读及微面修复.py",
+      "bytes": 2661,
+      "sha256": "edf7b9294bc9cf87635d4e1a1bfd31678428bf5a6ff1bdd8a4fe9a6614f1b1a6"
+    },
+    {
+      "path": "05_建模源文件/16_光路示意与最终场景.py",
+      "bytes": 4311,
+      "sha256": "c18d1714c23e49802077f2dbded6782f7372a75c14cf3e0da5cad4eb0f254ba6"
+    },
+    {
+      "path": "05_建模源文件/common.py",
+      "bytes": 3501,
+      "sha256": "3f3c076200c1da5cf767a2ebf2bb1cde06407f181c80c1479ab65e43d37c6887"
+    },
+    {
+      "path": "05_建模源文件/STL导出工具.py",
+      "bytes": 2474,
+      "sha256": "bd2b1e75471a2a54508347a18a6514ead77bda49871ba7c1e7b460f5c483a785"
+    },
+    {
+      "path": "05_建模源文件/从记录重建总装.py",
+      "bytes": 2185,
+      "sha256": "e3f8fa9a93c5b2a112c9be3267933b7a86111e6fecb0a838175824e02f2e4e64"
+    },
+    {
+      "path": "05_建模源文件/制作图文说明.py",
+      "bytes": 23880,
+      "sha256": "c530728bf00a8dc8267c67d109e2d83bdb29f5f98ac176538f58ef13d21377fe"
+    },
+    {
+      "path": "05_建模源文件/最终装配几何.json.gz",
+      "bytes": 1011409,
+      "sha256": "b3e1327c82a5c473ae951f818feb044795c51132b2f7808336c4b84aa946b277"
+    },
+    {
+      "path": "05_建模源文件/检查工具.py",
+      "bytes": 1910,
+      "sha256": "9a298a5b3b03218e7499c125e4e87742801a75a0f8d325fc22072454f309ffb5"
+    },
+    {
+      "path": "05_建模源文件/运动检查工具.py",
+      "bytes": 1369,
+      "sha256": "60597eea79ba0c19193289de1ce88b15b86a260bd79dba6c7e71ae5ecb36b4de"
+    },
+    {
+      "path": "图文装配与检查说明.pdf",
+      "bytes": 11343954,
+      "sha256": "2d961f129d8e38703a3520bd3e6577c89d1e04948ab6403638995c30f3243373"
+    },
+    {
+      "path": "开始阅读.md",
+      "bytes": 2824,
+      "sha256": "9d16ed4b3fa60eaa911d63ea4940799e50a496c5cced5284d272868d4fbe70a6"
+    },
+    {
+      "path": "开始阅读_图文装配与检查.html",
+      "bytes": 22213,
+      "sha256": "db4c1e31b19687338d92bfa017457036e6c88d12e59580d9db3203e58ed0cf42"
+    },
+    {
+      "path": "打印与非打印件清单.csv",
+      "bytes": 2645,
+      "sha256": "6d2bf9a27204c5c0cae4ffdee1f60bc859107cb1b556730461db87ec6e7f2bd0"
+    },
+    {
+      "path": "设计参数.json",
+      "bytes": 955,
+      "sha256": "7c42eb1a3b80fae289805ff5d0b2bc49b13c4e38dc8ac7e2067e862a1bf00fcc"
+    },
+    {
+      "path": "说明内容.json",
+      "bytes": 27362,
+      "sha256": "7bfb72e0f31a480dbe36e5f18bfbcba74ddc2e0b4ad24335b015233c9722bcff"
+    }
+  ]
+}

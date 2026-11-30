@@ -1,0 +1,79 @@
+[
+  {
+    "test": "CATALYST_KEY_1_1转90度后拔出",
+    "poses": 18,
+    "pair_checks": 31,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "CATALYST_KEY_1_2转90度后拔出",
+    "poses": 18,
+    "pair_checks": 31,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "CATALYST_KEY_2_1转90度后拔出",
+    "poses": 18,
+    "pair_checks": 31,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "CATALYST_KEY_2_2转90度后拔出",
+    "poses": 18,
+    "pair_checks": 31,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "CATALYST_KEY_3_1转90度后拔出",
+    "poses": 18,
+    "pair_checks": 31,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "CATALYST_KEY_3_2转90度后拔出",
+    "poses": 18,
+    "pair_checks": 31,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "CATALYST_KEY_4_1转90度后拔出",
+    "poses": 18,
+    "pair_checks": 31,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "CATALYST_KEY_4_2转90度后拔出",
+    "poses": 18,
+    "pair_checks": 31,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "LOWER_JOINT_KEY转90度后拔出",
+    "poses": 25,
+    "pair_checks": 40,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "UPPER_JOINT_KEY转90度后拔出",
+    "poses": 25,
+    "pair_checks": 50,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  },
+  {
+    "test": "DOME_LOCK_KEY转90度后拔出",
+    "poses": 25,
+    "pair_checks": 29,
+    "maximum_intersection_mm3": 0.0,
+    "failures": []
+  }
+]

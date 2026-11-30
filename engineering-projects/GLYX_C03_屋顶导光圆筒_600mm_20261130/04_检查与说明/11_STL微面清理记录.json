@@ -1,0 +1,50 @@
+[
+  {
+    "file": "02_STL_仅原型试制/单件_按文件名数量打印/01_LOWER_TUBE_下直筒_ASA_1件.stl",
+    "removed_coincident_opposite_facets": 4
+  },
+  {
+    "file": "02_STL_仅原型试制/单件_按文件名数量打印/02_MIDDLE_FLANGE_中筒及定位法兰_ASA_1件.stl",
+    "removed_coincident_opposite_facets": 0
+  },
+  {
+    "file": "02_STL_仅原型试制/单件_按文件名数量打印/03_UPPER_VENT_TUBE_上筒及侧排雨罩_ASA_1件.stl",
+    "removed_coincident_opposite_facets": 6
+  },
+  {
+    "file": "02_STL_仅原型试制/单件_按文件名数量打印/04_DOME_RETAINER_玻璃罩旋锁压环_PA12_1件.stl",
+    "removed_coincident_opposite_facets": 0
+  },
+  {
+    "file": "02_STL_仅原型试制/单件_按文件名数量打印/05_ROD_BOTTOM_CUP_玻璃柱下托座_PA12_1件.stl",
+    "removed_coincident_opposite_facets": 0
+  },
+  {
+    "file": "02_STL_仅原型试制/单件_按文件名数量打印/06_ROD_TOP_KEEPER_玻璃柱上导向架_PA12_1件.stl",
+    "removed_coincident_opposite_facets": 0
+  },
+  {
+    "file": "02_STL_仅原型试制/单件_按文件名数量打印/07_CATALYST_CAGE_光触媒整体载架_ASA_1件.stl",
+    "removed_coincident_opposite_facets": 0
+  },
+  {
+    "file": "02_STL_仅原型试制/单件_按文件名数量打印/08_CATALYST_PRESS_1_光触媒硬质压框_ASA_4件.stl",
+    "removed_coincident_opposite_facets": 0
+  },
+  {
+    "file": "02_STL_仅原型试制/单件_按文件名数量打印/09_CATALYST_KEY_1_1_光触媒短锁键_PA12_8件.stl",
+    "removed_coincident_opposite_facets": 0
+  },
+  {
+    "file": "02_STL_仅原型试制/单件_按文件名数量打印/10_LOWER_JOINT_KEY_两筒接头防转键_PA12_2件.stl",
+    "removed_coincident_opposite_facets": 0
+  },
+  {
+    "file": "02_STL_仅原型试制/单件_按文件名数量打印/11_DOME_LOCK_KEY_顶罩防转键_PA12_1件.stl",
+    "removed_coincident_opposite_facets": 0
+  },
+  {
+    "file": "02_STL_仅原型试制/可选组盘/11枚锁键同盘_替代对应单件数量_PA12.stl",
+    "removed_coincident_opposite_facets": 0
+  }
+]

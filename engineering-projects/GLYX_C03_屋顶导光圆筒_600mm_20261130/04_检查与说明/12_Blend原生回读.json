@@ -1,0 +1,15 @@
+{
+  "path": "C:\\Users\\acer\\Documents\\Codex\\2026-09-08\\3d-3d-25cm-25cm-35cm-3d\\outputs\\GLYX_C03_屋顶导光圆筒_600mm_20261130\\01_Blender\\GLYX_C03_600mm屋顶导光圆筒.blend",
+  "active_scene": "C03_01_600mm屋顶圆筒总装",
+  "assembly_objects": 28,
+  "scenes": [
+    "C03_01_600mm屋顶圆筒总装",
+    "C03_02_屋顶剖面安装示意",
+    "C03_03_真实零件剖视",
+    "C03_04_分解总装与光学件",
+    "C03_05_十一枚锁键打印排版",
+    "C03_06_光路概念_非光学实测"
+  ],
+  "bytes": 16415104,
+  "Blender": "5.3.0"
+}
