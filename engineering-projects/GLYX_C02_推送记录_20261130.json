@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-30",
+  "repository": "https://github.com/hkmszcxyyykf4632/12",
+  "branch": "artifacts/glyx-cylinder-c02-20261130",
+  "verified_artifact_commit": "875db92dc9613c4c22874e3be9215fbd214a795a",
+  "verified_remote_commit": "875db92dc9613c4c22874e3be9215fbd214a795a",
+  "remote_matches_local": true,
+  "zip_sha256": "f579e39b347f3c18ad75a9389a538cda8dcff618451cdb632140e99992673a1e",
+  "archive_file_count": 71,
+  "note": "首次推送命令等待超时；随后通过远端分支读取确认提交已完整到达。记录覆盖模型、STL、图文说明与验证数据。"
+}
