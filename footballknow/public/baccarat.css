@@ -21,3 +21,10 @@
 
 .bac-bet-options{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}.bac-bet-options>summary{font-weight:650;color:var(--ink);min-height:36px;cursor:pointer}.bac-bet-options[open]>summary{margin-bottom:12px}.bac-replay-options{margin:18px 0}.bac-replay-options>summary{color:var(--muted);cursor:pointer;font-size:13px}.bac-replay-options>.bac-replay-start{margin:12px 0}.bac-replay-options>.button{margin-bottom:8px}
 @media(max-width:1000px){.bac-replay-console .bac-ticket{order:-2}}
+
+.bac-cumulative{margin:18px 0;padding:18px 20px;border:1px solid var(--line);border-top:3px solid #b89444;border-radius:12px;background:var(--surface)}.bac-cumulative-head{display:flex;justify-content:space-between;align-items:center;gap:16px}.bac-cumulative h2{font-size:16px;margin:0 0 6px}.bac-cumulative-head .note{margin:0;font-size:12px}.bac-cumulative-profit{font-size:30px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.bac-cumulative-amounts{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:13px;margin:12px 0;color:var(--muted)}.bac-cumulative-amounts b{color:var(--ink);font-variant-numeric:tabular-nums;margin-left:6px}.bac-cumulative>details>summary{font-size:13px;cursor:pointer;color:var(--muted)}.bac-cumulative table small{display:block;font-weight:400;color:var(--muted);margin-top:5px}.bac-cumulative table{font-size:13px}.bac-cumulative td,.bac-cumulative th{white-space:nowrap}.bac-cumulative details>.note{font-size:12px}
+@media(max-width:650px){.bac-cumulative{padding:14px 12px}.bac-cumulative-head{align-items:flex-start;gap:10px;flex-wrap:wrap}.bac-cumulative-profit{font-size:26px}.bac-cumulative-amounts{gap:8px 16px;font-size:12px}}
+
+.bac-cumulative-actions{margin:8px 0 12px}.bac-cumulative-actions .button{font-size:12px;padding:7px 12px;min-height:32px}
+
+.bac-reset-confirm{padding:12px;background:var(--surface-2);border:1px solid var(--line);border-radius:8px}.bac-reset-confirm p{margin:0 0 10px;font-size:13px;line-height:1.7}

@@ -86,3 +86,56 @@ test('a restored review opens as a blank road; manual opening follows the select
  assert.match(q('.bac-statistics').textContent,/1 口有投注 · 3 口跳过/);assert.equal(q('.bac-bet-options').open,false);
  stop();stop=renderBaccarat();assert.equal(saved().replay.active.cursor,4);assert.match(q('.bac-ticket h2').textContent,/第 5 口/);assert.deepEqual(saved().deck,original);stop();
 });
+
+test('seven-shoe cumulative panel survives switching, blank new shoes and reload without duplication',async()=>{
+ const {ensureReplay,queueReplayBet,revealReplay}=await import('../public/baccarat-replay.mjs');
+ const {CUMULATIVE_KEY}=await import('../public/baccarat-cumulative.mjs');
+ const shoes=[];
+ for(let i=0;i<7;i++){
+  seed({id:'shoe-'+i});const s=saved();ensureReplay(s);
+  queueReplayBet(s,{type:i%2?'B':'P',stake:10000});revealReplay(s);
+  queueReplayBet(s,{type:'B',stake:10000});revealReplay(s);revealReplay(s,true);
+  queueReplayBet(s,{type:'P',stake:50000});shoes.push(s);
+ }
+ localStorage.setItem(STORAGE_KEY,JSON.stringify(shoes[6]));
+ localStorage.setItem(STORAGE_KEY+'.archive',JSON.stringify(shoes));
+ let stop=renderBaccarat();
+ assert.equal(q('h1').textContent,'百家乐');assert.doesNotMatch(q('h1').parentElement.textContent,/自己开牌|先选一靴/);
+ assert.equal(q('[data-bac-total=shoes]').textContent,'7');assert.equal(q('[data-bac-total=stake]').textContent,'1,400.00');assert.equal(q('[data-bac-total=returned]').textContent,'2,165.00');assert.equal(q('[data-bac-total=profit]').textContent,'+765.00');
+ assert.equal(q('#bac-cumulative-details').open,false);q('#bac-cumulative-details').open=true;
+ click('[data-shoe="shoe-0"]');assert.equal(q('#bac-cumulative-details').open,true);assert.equal(q('[data-bac-total=profit]').textContent,'+765.00');
+ click('[data-bac=new]');assert.equal(q('[data-bac-total=shoes]').textContent,'7');assert.equal(saved().replay.active.cursor,0);
+ assert.equal(JSON.parse(localStorage.getItem(CUMULATIVE_KEY)).shoes.filter(s=>s.runs.length).length,7);
+ stop();stop=renderBaccarat();assert.equal(q('[data-bac-total=profit]').textContent,'+765.00');stop();
+});
+test('damaged or unwritable cumulative storage keeps its original data and blocks discarding the current shoe',async()=>{
+ const {CUMULATIVE_KEY}=await import('../public/baccarat-cumulative.mjs');
+ seed();localStorage.setItem(CUMULATIVE_KEY,'{damaged');let stop=renderBaccarat();const id=saved().id;
+ assert.equal(q('[data-bac-total=profit]'),null);assert.match(q('.bac-cumulative').textContent,/原记录已保留/);
+ click('[data-bac=new]');assert.equal(saved().id,id);assert.equal(localStorage.getItem(CUMULATIVE_KEY),'{damaged');stop();
+ seed();const proto=dom.window.Storage.prototype,original=proto.setItem;
+ try{
+  proto.setItem=function(key,value){if(key===CUMULATIVE_KEY)throw new Error('quota');return original.call(this,key,value);};
+  stop=renderBaccarat();click('[data-bac=new]');assert.equal(saved().id,'test');assert.match(q('#bac-notice').textContent,/当前靴已保留/);
+ }finally{stop?.();proto.setItem=original;}
+});
+test('another tab cumulative update refreshes the panel without writing its older local snapshots back',async()=>{
+ const {CUMULATIVE_KEY,mergeCumulative,newCumulative}=await import('../public/baccarat-cumulative.mjs');
+ seed();const stop=renderBaccarat(),s=saved();recordStudyBet(s,1,{type:'P',stake:10000});
+ const raw=JSON.stringify(mergeCumulative(newCumulative(),[s]));localStorage.setItem(CUMULATIVE_KEY,raw);
+ window.dispatchEvent(new dom.window.StorageEvent('storage',{key:CUMULATIVE_KEY,newValue:raw}));
+ assert.equal(q('[data-bac-total=profit]').textContent,'+100.00');assert.equal(localStorage.getItem(CUMULATIVE_KEY),raw);stop();
+});
+
+test('reset needs confirmation, retains fixed shoe and progress, then counts subsequent settlements from zero',async()=>{
+ const {CUMULATIVE_KEY}=await import('../public/baccarat-cumulative.mjs');
+ seed();const stop=renderBaccarat();
+ try{
+  click('.bac-bet-options > summary');set('#bac-type','P','change');q('#bac-replay-bet-form').dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true}));click('[data-replay-reveal]');
+  const before=saved(),ledger=localStorage.getItem(CUMULATIVE_KEY);assert.equal(q('[data-bac-total=profit]').textContent,'+100.00');
+  click('[data-bac-reset]');assert.equal(localStorage.getItem(CUMULATIVE_KEY),ledger);click('[data-bac-cancel-reset]');assert.equal(localStorage.getItem(CUMULATIVE_KEY),ledger);
+  click('[data-bac-reset]');click('[data-bac-confirm-reset]');assert.equal(q('[data-bac-total=profit]').textContent,'0.00');assert.equal(q('[data-bac-total=shoes]').textContent,'0');assert.deepEqual(saved(),before);
+  set('#bac-type','B','change');q('#bac-replay-bet-form').dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true}));click('[data-replay-reveal]');
+  assert.equal(q('[data-bac-total=profit]').textContent,'+95.00');assert.equal(q('[data-bac-total=stake]').textContent,'100.00');assert.equal(saved().replay.active.cursor,2);
+ }finally{stop();}
+});

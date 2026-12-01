@@ -1,0 +1,160 @@
+TAP version 13
+# Subtest: seven shoes reconcile settled stakes, returns and net; pending wagers and skipped hands add no money
+ok 1 - seven shoes reconcile settled stakes, returns and net; pending wagers and skipped hands add no money
+  ---
+  duration_ms: 15.0787
+  ...
+# Subtest: current snapshots and reopened runs replace prior summaries without double counting
+ok 2 - current snapshots and reopened runs replace prior summaries without double counting
+  ---
+  duration_ms: 1.9682
+  ...
+# Subtest: cumulative summaries survive the twenty-shoe and twenty-run full-record limits
+ok 3 - cumulative summaries survive the twenty-shoe and twenty-run full-record limits
+  ---
+  duration_ms: 39.2465
+  ...
+# Subtest: legacy and retrospective wagers are included once and retrospective edits recalculate
+ok 4 - legacy and retrospective wagers are included once and retrospective edits recalculate
+  ---
+  duration_ms: 0.8238
+  ...
+# Subtest: unused shoes and viewed prefixes do not count as simulated shoes
+ok 5 - unused shoes and viewed prefixes do not count as simulated shoes
+  ---
+  duration_ms: 0.4795
+  ...
+# Subtest: corrupt totals, duplicate identifiers and unsafe monetary sums cannot silently become zero
+ok 6 - corrupt totals, duplicate identifiers and unsafe monetary sums cannot silently become zero
+  ---
+  duration_ms: 1.0596
+  ...
+# Subtest: reset starts a new accounting period while old shoes and runs remain available
+ok 7 - reset starts a new accounting period while old shoes and runs remain available
+  ---
+  duration_ms: 2.1006
+  ...
+# Subtest: reset excludes historical retrospective stakes and counts only new additions and newly opened pending bets
+ok 8 - reset excludes historical retrospective stakes and counts only new additions and newly opened pending bets
+  ---
+  duration_ms: 1.1742
+  ...
+# Subtest: explicit whole-shoe review shows 70 hands; entries settle and retain reasoning on reload
+ok 9 - explicit whole-shoe review shows 70 hands; entries settle and retain reasoning on reload
+  ---
+  duration_ms: 450.7685
+  ...
+# Subtest: shuffle from whole-shoe review returns to a blank manual shoe and preserves previous results
+ok 10 - shuffle from whole-shoe review returns to a blank manual shoe and preserves previous results
+  ---
+  duration_ms: 185.0297
+  ...
+# Subtest: previous sequential wagers and pending drafts survive migration separately from retrospective statistics
+ok 11 - previous sequential wagers and pending drafts survive migration separately from retrospective statistics
+  ---
+  duration_ms: 134.8695
+  ...
+# Subtest: past context excludes the selected and future hands; notes are escaped and rate snapshots stay immutable
+ok 12 - past context excludes the selected and future hands; notes are escaped and rate snapshots stay immutable
+  ---
+  duration_ms: 87.6353
+  ...
+# Subtest: the first complete shoe is saved before any wager or selection
+ok 13 - the first complete shoe is saved before any wager or selection
+  ---
+  duration_ms: 81.0579
+  ...
+# Subtest: 26-hand prefix hides future results, skips 27 without a wager, settles 28, and survives reload
+ok 14 - 26-hand prefix hides future results, skips 27 without a wager, settles 28, and survives reload
+  ---
+  duration_ms: 121.3244
+  ...
+# Subtest: changing replay start preserves previous run and retrospective records; last hand stops cleanly
+ok 15 - changing replay start preserves previous run and retrospective records; last hand stops cleanly
+  ---
+  duration_ms: 263.506
+  ...
+# Subtest: a restored review opens as a blank road; manual opening follows the selected shoe and never reveals future hands
+ok 16 - a restored review opens as a blank road; manual opening follows the selected shoe and never reveals future hands
+  ---
+  duration_ms: 86.0454
+  ...
+# Subtest: seven-shoe cumulative panel survives switching, blank new shoes and reload without duplication
+ok 17 - seven-shoe cumulative panel survives switching, blank new shoes and reload without duplication
+  ---
+  duration_ms: 62.2683
+  ...
+# Subtest: damaged or unwritable cumulative storage keeps its original data and blocks discarding the current shoe
+ok 18 - damaged or unwritable cumulative storage keeps its original data and blocks discarding the current shoe
+  ---
+  duration_ms: 18.2786
+  ...
+# Subtest: another tab cumulative update refreshes the panel without writing its older local snapshots back
+ok 19 - another tab cumulative update refreshes the panel without writing its older local snapshots back
+  ---
+  duration_ms: 20.8745
+  ...
+# Subtest: reset needs confirmation, retains fixed shoe and progress, then counts subsequent settlements from zero
+ok 20 - reset needs confirmation, retains fixed shoe and progress, then counts subsequent settlements from zero
+  ---
+  duration_ms: 105.9149
+  ...
+# Subtest: prefix counts all hands including ties; skips never enter wager totals and payout rates stay fixed
+ok 21 - prefix counts all hands including ties; skips never enter wager totals and payout rates stay fixed
+  ---
+  duration_ms: 7.6949
+  ...
+# Subtest: invalid starts, damaged records and actions past 70 are rejected without changing the deck
+ok 22 - invalid starts, damaged records and actions past 70 are rejected without changing the deck
+  ---
+  duration_ms: 1.9466
+  ...
+# Subtest: a tie advances exactly one numbered hand even though the big road does not advance
+ok 23 - a tie advances exactly one numbered hand even though the big road does not advance
+  ---
+  duration_ms: 1.0518
+  ...
+# Subtest: 8 decks contain each suit/rank eight times and deals never replace a card
+ok 24 - 8 decks contain each suit/rank eight times and deals never replace a card
+  ---
+  duration_ms: 6.2766
+  ...
+# Subtest: third card table agrees with all 88 banker/player-third combinations
+ok 25 - third card table agrees with all 88 banker/player-third combinations
+  ---
+  duration_ms: 0.1268
+  ...
+# Subtest: naturals, rank pairs and Lucky 6/7 use dealt cards and final winner
+ok 26 - naturals, rank pairs and Lucky 6/7 use dealt cards and final winner
+  ---
+  duration_ms: 0.4237
+  ...
+# Subtest: settlement includes returned principal, commission, tie pushes and independent side bets
+ok 27 - settlement includes returned principal, commission, tie pushes and independent side bets
+  ---
+  duration_ms: 0.6793
+  ...
+# Subtest: big road ignores tie advancement, retains initial ties and turns at six rows without collisions
+ok 28 - big road ignores tie advancement, retains initial ties and turns at six rows without collisions
+  ---
+  duration_ms: 0.339
+  ...
+# Subtest: derived roads compare logical streak depths, including dragon tails, rather than banker/player colors
+ok 29 - derived roads compare logical streak depths, including dragon tails, rather than banker/player colors
+  ---
+  duration_ms: 0.4314
+  ...
+# Subtest: saved shoe preserves pending bets and historical rates and rejects corrupted cards
+ok 30 - saved shoe preserves pending bets and historical rates and rejects corrupted cards
+  ---
+  duration_ms: 4.2064
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2338.4718
