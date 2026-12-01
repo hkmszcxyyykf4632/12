@@ -1,0 +1,51 @@
+{
+  "revision": "94f746bf09927e9f112faadf2f4cf7cce4140b5a",
+  "publishedAt": "2026-12-01T10:55:57+08:00",
+  "serverCommandStartedAt": "2026-12-01T10:55:54+08:00",
+  "exitCode": 0,
+  "marker": "FENGYI_BACCARAT_CUMULATIVE_PUBLISHED",
+  "backup": "/var/backups/footballknow/baccarat-cumulative-20261201T025556Z",
+  "servicesRestarted": false,
+  "publicChecksAt": "2026-12-01T02:57:40.833099+00:00",
+  "publicFiles": [
+    {
+      "path": "baccarat-cumulative.mjs",
+      "status": 200,
+      "bytes": 6622,
+      "sha256": "f9ed400efc101c7a2694f6f0f8f22fdb4d649bb1a4e0da180c34ad7e7ad8b903"
+    },
+    {
+      "path": "baccarat-cumulative-ui.mjs",
+      "status": 200,
+      "bytes": 3073,
+      "sha256": "a749f1a52d097cc534c26bbe7a6efb52e6c303513a4d2f9762082a34c5183997"
+    },
+    {
+      "path": "baccarat-replay-ui.mjs",
+      "status": 200,
+      "bytes": 11584,
+      "sha256": "41ffa86846969b992664057e7cfdfc9363c3869fec13c7a1042afecfd965ca8d"
+    },
+    {
+      "path": "baccarat.css",
+      "status": 200,
+      "bytes": 12390,
+      "sha256": "c8afc5d3cd96e17bc1b70db417fef4e26a250f0248edf537c26019e98c367267"
+    },
+    {
+      "path": "baccarat-page.mjs",
+      "status": 200,
+      "bytes": 24354,
+      "sha256": "4aa121a785684af672690fc75b6e225296c65dac1b7cd228494ae55cc9c01001"
+    }
+  ],
+  "browserVerified": {
+    "url": "https://inwesting.shop/#/baccarat",
+    "heading": "百家乐",
+    "subtitle": "",
+    "cumulativePanel": true,
+    "resetButton": true,
+    "existingProgressPreserved": true,
+    "productionWagersOrResetPerformed": false
+  }
+}
