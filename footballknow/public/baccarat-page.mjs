@@ -52,12 +52,12 @@ export function renderBaccarat(){
  }
  function newShoe(){
   if(!archive()){main.querySelector('#bac-notice').textContent=notice;return;}
-  const view=session.view;session=newStudySession();session.view=view;hands=dealShoe(session.deck);notice='已重新洗牌，上一靴已保存。';save();paint();
+  session=newStudySession();session.view='replay';ensureReplay(session);hands=dealShoe(session.deck);notice='已随机选好一靴，路单从空白开始；每点一次开下一口，牌序保持不变。上一靴已保存。';save();paint();
  }
  function openShoe(id){
   const previous=archives.find(s=>s.id===id);
   if(!previous||!archive()){main.querySelector('#bac-notice').textContent=notice;return;}
-  session=restoreBaccarat(JSON.stringify(previous));hands=dealShoe(session.deck);notice='已恢复历史靴及模拟进度。';save();paint();
+  session=restoreBaccarat(JSON.stringify(previous));session.view='replay';hands=dealShoe(session.deck);notice='已恢复历史靴及模拟进度。';save();paint();
  }
  function choose(number,scroll=false){session.study.selected=Math.max(1,Math.min(hands.length,number));save();paint();if(scroll)main.querySelector('.bac-console').scrollIntoView?.({block:'start',behavior:'smooth'});}
  function paint(){
@@ -70,7 +70,7 @@ export function renderBaccarat(){
   }
   const n=session.study.selected,hand=hands[n-1],entry=session.study.entries.find(e=>e.hand===n),rounds=studyRounds(session,hands),totals=ledgerTotals(rounds),context=priorContext(hands,n),counts={B:0,P:0,T:0};
   hands.forEach(h=>counts[h.result]++);
-  main.innerHTML=pageHeading('百家乐 · 70 口路单研究','洗牌即开整靴 · 自选买入位置 · 对照盈亏与判断理由','<button class="button secondary" data-bac="new">重新洗牌 · 开出70口</button>')+
+  main.innerHTML=pageHeading('百家乐 · 70 口路单研究','整靴回看 · 自选买入位置 · 对照盈亏与判断理由','<button class="button secondary" data-bac="new">随机选一靴</button>')+
   `<p id="bac-notice" class="note" role="status">${esc(notice)}</p><div class="bac-scoreboard"><div><small>本靴已开</small><strong>${hands.length} <small>/ ${hands.length}</small></strong></div>${['B','P','T'].map(k=>`<div class="result-${k}"><small>${BET_NAMES[k]}</small><strong>${counts[k]}</strong></div>`).join('')}<div><small>模拟投入</small><strong>${money(totals.stake)}</strong></div><div class="${profitClass(totals.profit)}"><small>模拟净盈亏</small><strong>${profitText(totals.profit)}</strong></div></div>`+
   '<div class=bac-mode-switch><button class="button secondary" data-bac-mode=replay>逐口模拟</button><button class=button aria-pressed=true>整靴回看</button><button class="button secondary" data-replay-after>从所选第 '+n+' 口后开始模拟</button></div>'+
   fullShoeHtml(hands,n,rounds)+`<section class="bac-console" aria-label="所选口投注与买入前路单">${ticketHtml(session,hands,entry)}<div class="bac-current-roads"><h2>第 ${n} 口买入前 · 大路与下三路</h2><p class="note">${n===1?'开靴第一口，尚无前序路形。':`只用第 1 至 ${n-1} 口生成，不含所选口及其后结果。`}</p><div class="bac-big-road"><h3>大路</h3>${roadGrid(bigRoad(context.prior).cells,'大路')}</div><div class="bac-lower-grid">${lowerRoads(context.prior)}</div>${probeHtml(context.prior)}</div></section>`+
@@ -108,6 +108,6 @@ export function renderBaccarat(){
   main.querySelector('.bac-full-roads').ontoggle=e=>fullRoadsOpen=e.target.open;
   main.querySelector('#bac-rates').onsubmit=e=>{e.preventDefault();const next=Object.fromEntries([...new FormData(e.target)].map(([k,v])=>[k,v.trim()===''?NaN:Number(v)]));if(!validRates(next)){main.querySelector('#bac-rate-message').textContent='请输入 0 至 1,000 的净赔率。';return;}session.rates=next;notice='新赔率用于尚未记录投注的口数，已有记录保持原赔率。';save();paint();};
  }
- const storage=e=>{if(e.key!==STORAGE_KEY||!e.newValue)return;try{session=restoreBaccarat(e.newValue);hands=dealShoe(session.deck);notice='已读取另一页面保存的研究记录。';paint();}catch{}};
- window.addEventListener('storage',storage);ensureReplay(session);if(fresh)save();paint();return()=>{ended=true;window.removeEventListener('storage',storage);};
+ const storage=e=>{if(e.key!==STORAGE_KEY||!e.newValue)return;try{session=restoreBaccarat(e.newValue);session.view='replay';hands=dealShoe(session.deck);notice='已读取另一页面保存的研究记录。';paint();}catch{}};
+ window.addEventListener('storage',storage);session.view='replay';ensureReplay(session);if(fresh)save();paint();return()=>{ended=true;window.removeEventListener('storage',storage);};
 }

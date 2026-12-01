@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "path": "baccarat-replay-ui.mjs",
+      "bytes": 11644,
+      "sha256": "9fe769a542ee618a26a07192c3e55c10d6885fce601049b1be3c34edd53b48c1",
+      "previousSha256": "93a24a1a185c0f6a998e8667df4c286ff22568e3af371c7eef4059a583ff200a"
+    },
+    {
+      "path": "baccarat.css",
+      "bytes": 10912,
+      "sha256": "15f1bf33617b19317680a0d42005c001c0ba09b89e6b6d72cd4274245e883d3c",
+      "previousSha256": "39d8fbb4db0476e3c0658780ade8454b12e3e0f2469cbd9d96dfef712ccf02c9"
+    },
+    {
+      "path": "baccarat-page.mjs",
+      "bytes": 21819,
+      "sha256": "d0ab21cb28e9ae424812c48f01e0b53e1e0843553b84649e3befdf5240b3c464",
+      "previousSha256": "5b38e44c4f60148a5c1a984cb6c9adb337b21ac768eaf6d36db10c6ba78a47b9"
+    }
+  ]
+}
