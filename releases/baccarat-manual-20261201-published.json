@@ -1,0 +1,62 @@
+{
+  "status": "published-and-verified",
+  "revision": "ebedb42445862230d1a1fec378e702a9ebe8f17b",
+  "url": "https://inwesting.shop/#/baccarat",
+  "commandStartedAt": "2026-12-01T10:11:06+08:00",
+  "commandCompletedAt": "2026-12-01T10:11:07+08:00",
+  "exitCode": 0,
+  "backup": "/var/backups/footballknow/baccarat-manual-20261201T021107Z",
+  "servicesRestarted": false,
+  "databaseChanged": false,
+  "publicFilesVerifiedAt": "2026-12-01T02:12:59.306248+00:00",
+  "publicFiles": [
+    {
+      "path": "baccarat-replay-ui.mjs",
+      "status": 200,
+      "sha256": "9fe769a542ee618a26a07192c3e55c10d6885fce601049b1be3c34edd53b48c1",
+      "matched": true
+    },
+    {
+      "path": "baccarat.css",
+      "status": 200,
+      "sha256": "15f1bf33617b19317680a0d42005c001c0ba09b89e6b6d72cd4274245e883d3c",
+      "matched": true
+    },
+    {
+      "path": "baccarat-page.mjs",
+      "status": 200,
+      "sha256": "d0ab21cb28e9ae424812c48f01e0b53e1e0843553b84649e3befdf5240b3c464",
+      "matched": true
+    }
+  ],
+  "testsPassed": 18,
+  "localUI": {
+    "freshShoeShownHands": 0,
+    "freshShoeRoadMarkers": 0,
+    "manualOpenedFirstTwoResults": [
+      "banker",
+      "player"
+    ],
+    "betOnHand": 3,
+    "stake": 50,
+    "returned": 97.5,
+    "profit": 47.5,
+    "refreshNextHand": 4,
+    "viewportWidth": 390,
+    "documentWidth": 375,
+    "openButtonTop": 445.46875,
+    "openButtonHeight": 48,
+    "scriptErrors": []
+  },
+  "publicBrowser": {
+    "heading": "百家乐 · 自己开牌",
+    "nextHandObserved": 17,
+    "betHandsObserved": 2,
+    "skippedHandsObserved": 13,
+    "advancedCollapsed": true,
+    "betControlsCollapsed": true,
+    "wholeShoeResultElements": 0,
+    "scriptErrors": [],
+    "interaction": "Read-only verification after reload; did not replace or advance the existing production-browser shoe"
+  }
+}
