@@ -1,0 +1,117 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 16.291667,
+    "samples": [
+      0.905,
+      2.715,
+      4.525,
+      6.336,
+      8.146,
+      9.956,
+      11.766,
+      13.576,
+      15.387
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.905,
+      4.525,
+      8.146,
+      11.766,
+      15.387
+    ],
+    "checked": 0,
+    "passed": 0
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.12400000000000055,
+    "samples": 131
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "b35a0520-d22c-42e6-8ee3-c5877f667de9",
+    "revision": null,
+    "report": "C:\\Users\\acer\\Documents\\Codex\\2026-11-14\\new-chat\\outputs\\football-github\\media-projects\\fengyi-recommendation-batch-20261201\\episodes\\401874984\\studio\\.hyperframes\\artifacts\\checks\\b35a0520-d22c-42e6-8ee3-c5877f667de9.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.1",
+    "latestVersion": "0.10.4",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-01T10:08:22.988Z",
+    "skillsOutdated": 4,
+    "skillsMissing": 0,
+    "updateNotice": "For the user: HyperFrames CLI 0.10.4 is available (this run is 0.10.1), and 4 installed HyperFrames skills are out of date. To update both, run: powershell.exe -NoProfile -Command \"Set-Location ~ -ErrorAction Stop; npx.cmd hyperframes@latest update\""
+  }
+}

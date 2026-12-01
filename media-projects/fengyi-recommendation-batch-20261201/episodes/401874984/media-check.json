@@ -1,0 +1,13 @@
+{
+  "file": "footballknow/public/media/videos/fengyi-football-20261205-401874984-local-v1.mp4",
+  "poster": "footballknow/public/media/videos/fengyi-football-20261205-401874984-local-v1.jpg",
+  "bytes": 6081807,
+  "sha256": "4044c9c16ecdda89095522d7150973742cdac6b56b83bf015280f6def6101842",
+  "duration": 16.291667,
+  "width": 1344,
+  "height": 768,
+  "fps": 24,
+  "video": "h264",
+  "audio": "aac",
+  "fastStart": true
+}

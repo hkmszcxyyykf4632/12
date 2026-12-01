@@ -1,0 +1,599 @@
+{
+  "ok": true,
+  "outputDir": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718",
+  "frames": [
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-01-at-0.3s.png",
+      "time": 0.3,
+      "role": "beat",
+      "label": "turn-1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-02-at-1.229s.png",
+      "time": 1.229,
+      "role": "beat",
+      "label": "turn-1 mid"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-03-at-2.758s.png",
+      "time": 2.758,
+      "role": "beat",
+      "label": "turn-2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-04-at-3.604s.png",
+      "time": 3.604,
+      "role": "beat",
+      "label": "turn-2 mid"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-05-at-5.05s.png",
+      "time": 5.05,
+      "role": "beat",
+      "label": "turn-3"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-06-at-6.383s.png",
+      "time": 6.383,
+      "role": "beat",
+      "label": "turn-4"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-07-at-7.5s.png",
+      "time": 7.5,
+      "role": "beat",
+      "label": "turn-4 mid"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-08-at-9.217s.png",
+      "time": 9.217,
+      "role": "beat",
+      "label": "turn-5"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-09-at-9.771s.png",
+      "time": 9.771,
+      "role": "beat",
+      "label": "turn-5 mid"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-10-at-10.925s.png",
+      "time": 10.925,
+      "role": "beat",
+      "label": "turn-6"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-11-at-12.292s.png",
+      "time": 12.292,
+      "role": "beat",
+      "label": "turn-6 mid"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-12-at-14.258s.png",
+      "time": 14.258,
+      "role": "beat",
+      "label": "turn-7"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-13-at-15.425s.png",
+      "time": 15.425,
+      "role": "beat",
+      "label": "turn-8"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-14-at-16.771s.png",
+      "time": 16.771,
+      "role": "beat",
+      "label": "turn-8 mid"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-01-1-at-2.258s.png",
+      "time": 2.258,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-01-2-at-2.358s.png",
+      "time": 2.358,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-01-3-at-2.458s.png",
+      "time": 2.458,
+      "role": "seam",
+      "label": "cut turn-1 -> turn-2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-01-4-at-2.558s.png",
+      "time": 2.558,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-01-5-at-2.658s.png",
+      "time": 2.658,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-02-1-at-4.55s.png",
+      "time": 4.55,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-02-2-at-4.65s.png",
+      "time": 4.65,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-02-3-at-4.75s.png",
+      "time": 4.75,
+      "role": "seam",
+      "label": "cut turn-2 -> turn-3"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-02-4-at-4.85s.png",
+      "time": 4.85,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-02-5-at-4.95s.png",
+      "time": 4.95,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-03-1-at-5.883s.png",
+      "time": 5.883,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-03-2-at-5.983s.png",
+      "time": 5.983,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-03-3-at-6.083s.png",
+      "time": 6.083,
+      "role": "seam",
+      "label": "cut turn-3 -> turn-4"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-03-4-at-6.183s.png",
+      "time": 6.183,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-03-5-at-6.283s.png",
+      "time": 6.283,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-04-1-at-8.717s.png",
+      "time": 8.717,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-04-2-at-8.817s.png",
+      "time": 8.817,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-04-3-at-8.917s.png",
+      "time": 8.917,
+      "role": "seam",
+      "label": "cut turn-4 -> turn-5"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-04-4-at-9.017s.png",
+      "time": 9.017,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-04-5-at-9.117s.png",
+      "time": 9.117,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-05-1-at-10.425s.png",
+      "time": 10.425,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-05-2-at-10.525s.png",
+      "time": 10.525,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-05-3-at-10.625s.png",
+      "time": 10.625,
+      "role": "seam",
+      "label": "cut turn-5 -> turn-6"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-05-4-at-10.725s.png",
+      "time": 10.725,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-05-5-at-10.825s.png",
+      "time": 10.825,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-06-1-at-13.758s.png",
+      "time": 13.758,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-06-2-at-13.858s.png",
+      "time": 13.858,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-06-3-at-13.958s.png",
+      "time": 13.958,
+      "role": "seam",
+      "label": "cut turn-6 -> turn-7"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-06-4-at-14.058s.png",
+      "time": 14.058,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-06-5-at-14.158s.png",
+      "time": 14.158,
+      "role": "seam",
+      "label": "+0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-07-1-at-14.925s.png",
+      "time": 14.925,
+      "role": "seam",
+      "label": "cut -0.2"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-07-2-at-15.025s.png",
+      "time": 15.025,
+      "role": "seam",
+      "label": "-0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-07-3-at-15.125s.png",
+      "time": 15.125,
+      "role": "seam",
+      "label": "cut turn-7 -> turn-8"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-07-4-at-15.225s.png",
+      "time": 15.225,
+      "role": "seam",
+      "label": "+0.1"
+    },
+    {
+      "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-07-5-at-15.325s.png",
+      "time": 15.325,
+      "role": "seam",
+      "label": "+0.2"
+    }
+  ],
+  "contactSheets": [
+    "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-beats.jpg",
+    "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-01.jpg",
+    "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-02.jpg",
+    "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-03.jpg",
+    "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-04.jpg",
+    "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-05.jpg",
+    "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-06.jpg",
+    "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-07.jpg",
+    "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-phone.jpg"
+  ],
+  "review": {
+    "window": [
+      0,
+      18.416667
+    ],
+    "scenes": [
+      {
+        "id": "turn-1",
+        "start": 0,
+        "end": 2.458
+      },
+      {
+        "id": "turn-2",
+        "start": 2.458,
+        "end": 4.75
+      },
+      {
+        "id": "turn-3",
+        "start": 4.75,
+        "end": 6.083
+      },
+      {
+        "id": "turn-4",
+        "start": 6.083,
+        "end": 8.917
+      },
+      {
+        "id": "turn-5",
+        "start": 8.917,
+        "end": 10.625
+      },
+      {
+        "id": "turn-6",
+        "start": 10.625,
+        "end": 13.958
+      },
+      {
+        "id": "turn-7",
+        "start": 13.958,
+        "end": 15.125
+      },
+      {
+        "id": "turn-8",
+        "start": 15.125,
+        "end": 18.417
+      }
+    ],
+    "beats": [
+      {
+        "time": 0.3,
+        "label": "turn-1",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-01-at-0.3s.png"
+      },
+      {
+        "time": 1.229,
+        "label": "turn-1 mid",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-02-at-1.229s.png"
+      },
+      {
+        "time": 2.758,
+        "label": "turn-2",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-03-at-2.758s.png"
+      },
+      {
+        "time": 3.604,
+        "label": "turn-2 mid",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-04-at-3.604s.png"
+      },
+      {
+        "time": 5.05,
+        "label": "turn-3",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-05-at-5.05s.png"
+      },
+      {
+        "time": 6.383,
+        "label": "turn-4",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-06-at-6.383s.png"
+      },
+      {
+        "time": 7.5,
+        "label": "turn-4 mid",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-07-at-7.5s.png"
+      },
+      {
+        "time": 9.217,
+        "label": "turn-5",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-08-at-9.217s.png"
+      },
+      {
+        "time": 9.771,
+        "label": "turn-5 mid",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-09-at-9.771s.png"
+      },
+      {
+        "time": 10.925,
+        "label": "turn-6",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-10-at-10.925s.png"
+      },
+      {
+        "time": 12.292,
+        "label": "turn-6 mid",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-11-at-12.292s.png"
+      },
+      {
+        "time": 14.258,
+        "label": "turn-7",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-12-at-14.258s.png"
+      },
+      {
+        "time": 15.425,
+        "label": "turn-8",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-13-at-15.425s.png"
+      },
+      {
+        "time": 16.771,
+        "label": "turn-8 mid",
+        "path": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\beat-14-at-16.771s.png"
+      }
+    ],
+    "seams": [
+      {
+        "time": 2.458,
+        "from": "turn-1",
+        "to": "turn-2",
+        "times": [
+          2.258,
+          2.358,
+          2.458,
+          2.558,
+          2.658
+        ],
+        "paths": [
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-01-1-at-2.258s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-01-2-at-2.358s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-01-3-at-2.458s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-01-4-at-2.558s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-01-5-at-2.658s.png"
+        ],
+        "sheet": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-01.jpg"
+      },
+      {
+        "time": 4.75,
+        "from": "turn-2",
+        "to": "turn-3",
+        "times": [
+          4.55,
+          4.65,
+          4.75,
+          4.85,
+          4.95
+        ],
+        "paths": [
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-02-1-at-4.55s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-02-2-at-4.65s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-02-3-at-4.75s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-02-4-at-4.85s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-02-5-at-4.95s.png"
+        ],
+        "sheet": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-02.jpg"
+      },
+      {
+        "time": 6.083,
+        "from": "turn-3",
+        "to": "turn-4",
+        "times": [
+          5.883,
+          5.983,
+          6.083,
+          6.183,
+          6.283
+        ],
+        "paths": [
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-03-1-at-5.883s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-03-2-at-5.983s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-03-3-at-6.083s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-03-4-at-6.183s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-03-5-at-6.283s.png"
+        ],
+        "sheet": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-03.jpg"
+      },
+      {
+        "time": 8.917,
+        "from": "turn-4",
+        "to": "turn-5",
+        "times": [
+          8.717,
+          8.817,
+          8.917,
+          9.017,
+          9.117
+        ],
+        "paths": [
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-04-1-at-8.717s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-04-2-at-8.817s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-04-3-at-8.917s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-04-4-at-9.017s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-04-5-at-9.117s.png"
+        ],
+        "sheet": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-04.jpg"
+      },
+      {
+        "time": 10.625,
+        "from": "turn-5",
+        "to": "turn-6",
+        "times": [
+          10.425,
+          10.525,
+          10.625,
+          10.725,
+          10.825
+        ],
+        "paths": [
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-05-1-at-10.425s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-05-2-at-10.525s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-05-3-at-10.625s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-05-4-at-10.725s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-05-5-at-10.825s.png"
+        ],
+        "sheet": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-05.jpg"
+      },
+      {
+        "time": 13.958,
+        "from": "turn-6",
+        "to": "turn-7",
+        "times": [
+          13.758,
+          13.858,
+          13.958,
+          14.058,
+          14.158
+        ],
+        "paths": [
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-06-1-at-13.758s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-06-2-at-13.858s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-06-3-at-13.958s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-06-4-at-14.058s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-06-5-at-14.158s.png"
+        ],
+        "sheet": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-06.jpg"
+      },
+      {
+        "time": 15.125,
+        "from": "turn-7",
+        "to": "turn-8",
+        "times": [
+          14.925,
+          15.025,
+          15.125,
+          15.225,
+          15.325
+        ],
+        "paths": [
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-07-1-at-14.925s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-07-2-at-15.025s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-07-3-at-15.125s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-07-4-at-15.225s.png",
+          "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\seam-07-5-at-15.325s.png"
+        ],
+        "sheet": "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-07.jpg"
+      }
+    ],
+    "sheets": {
+      "beats": [
+        "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-beats.jpg"
+      ],
+      "seams": [
+        "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-01.jpg",
+        "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-02.jpg",
+        "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-03.jpg",
+        "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-04.jpg",
+        "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-05.jpg",
+        "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-06.jpg",
+        "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-seam-07.jpg"
+      ],
+      "phone": [
+        "D:\\Codex-local-video-tools\\fengyi-20261201\\review\\401884718\\review-phone.jpg"
+      ]
+    },
+    "notes": []
+  },
+  "_meta": {
+    "version": "0.10.1",
+    "latestVersion": "0.10.4",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-01T10:08:22.988Z",
+    "skillsOutdated": 4,
+    "skillsMissing": 0
+  }
+}

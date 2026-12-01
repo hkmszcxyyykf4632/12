@@ -1,0 +1,450 @@
+{
+  "checkedAt": "2026-12-01T10:11:21.001048+00:00",
+  "site": "https://inwesting.shop",
+  "football": {
+    "windowDays": 4,
+    "leagueCounts": {
+      "epl": 10,
+      "laliga": 3,
+      "bundesliga": 1,
+      "seriea": 1
+    },
+    "fixtures": [
+      {
+        "event": "401879221",
+        "league": "epl",
+        "kickoff": "2026-12-01T20:00:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-27T20:01:05.450681+00:00",
+        "asianSide": "H",
+        "finalPresent": false
+      },
+      {
+        "event": "401882698",
+        "league": "laliga",
+        "kickoff": "2026-12-02T18:00:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-28T18:00:17.514227+00:00",
+        "asianSide": "A",
+        "finalPresent": false
+      },
+      {
+        "event": "401879218",
+        "league": "epl",
+        "kickoff": "2026-12-02T19:30:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-28T19:31:10.284880+00:00",
+        "asianSide": "A",
+        "finalPresent": false
+      },
+      {
+        "event": "401879219",
+        "league": "epl",
+        "kickoff": "2026-12-02T19:30:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-28T19:31:24.837916+00:00",
+        "asianSide": "H",
+        "finalPresent": false
+      },
+      {
+        "event": "401879220",
+        "league": "epl",
+        "kickoff": "2026-12-02T19:30:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-28T19:32:04.656171+00:00",
+        "asianSide": "A",
+        "finalPresent": false
+      },
+      {
+        "event": "401879222",
+        "league": "epl",
+        "kickoff": "2026-12-02T19:30:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-28T19:32:20.553285+00:00",
+        "asianSide": "H",
+        "finalPresent": false
+      },
+      {
+        "event": "401878750",
+        "league": "epl",
+        "kickoff": "2026-12-02T20:15:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-28T20:15:56.607533+00:00",
+        "asianSide": "H",
+        "finalPresent": false
+      },
+      {
+        "event": "401878751",
+        "league": "epl",
+        "kickoff": "2026-12-02T20:15:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-28T20:16:01.048403+00:00",
+        "asianSide": "A",
+        "finalPresent": false
+      },
+      {
+        "event": "401879217",
+        "league": "epl",
+        "kickoff": "2026-12-02T20:15:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-28T20:16:49.209775+00:00",
+        "asianSide": "H",
+        "finalPresent": false
+      },
+      {
+        "event": "401879223",
+        "league": "epl",
+        "kickoff": "2026-12-02T20:15:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-28T20:17:10.764206+00:00",
+        "asianSide": "A",
+        "finalPresent": false
+      },
+      {
+        "event": "401882700",
+        "league": "laliga",
+        "kickoff": "2026-12-02T20:30:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-28T20:30:33.090647+00:00",
+        "asianSide": "A",
+        "finalPresent": false
+      },
+      {
+        "event": "401878749",
+        "league": "epl",
+        "kickoff": "2026-12-03T20:00:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-29T20:00:49.368675+00:00",
+        "asianSide": "H",
+        "finalPresent": false
+      },
+      {
+        "event": "401884718",
+        "league": "bundesliga",
+        "kickoff": "2026-12-04T19:30:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-30T19:30:19.717848+00:00",
+        "asianSide": "A",
+        "finalPresent": false
+      },
+      {
+        "event": "401874984",
+        "league": "seriea",
+        "kickoff": "2026-12-04T19:45:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-30T19:45:30.223676+00:00",
+        "asianSide": "A",
+        "finalPresent": false
+      },
+      {
+        "event": "401882786",
+        "league": "laliga",
+        "kickoff": "2026-12-04T20:00:00+00:00",
+        "initialPresent": true,
+        "issuedAt": "2026-11-30T20:00:28.087416+00:00",
+        "asianSide": "H",
+        "finalPresent": false
+      }
+    ]
+  },
+  "racing": {
+    "meeting": "2026-12-02-HV",
+    "races": [
+      {
+        "raceId": "2026-12-02-HV-1",
+        "issuedAt": "2026-11-30T15:59:05.354997+00:00",
+        "offTime": "2026-12-02T18:40:00+08:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "status": "published",
+        "model": "local-racing-1",
+        "shortlist": [
+          "HK_2024_K099",
+          "HK_2023_J345",
+          "HK_2022_H134"
+        ],
+        "pick": "HK_2024_K099",
+        "hasWinQuotes": false
+      },
+      {
+        "raceId": "2026-12-02-HV-2",
+        "issuedAt": "2026-11-30T15:59:05.767596+00:00",
+        "offTime": "2026-12-02T19:10:00+08:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "status": "published",
+        "model": "local-racing-1",
+        "shortlist": [
+          "HK_2024_K500",
+          "HK_2021_H011",
+          "HK_2024_K457"
+        ],
+        "pick": "HK_2024_K500",
+        "hasWinQuotes": false
+      },
+      {
+        "raceId": "2026-12-02-HV-3",
+        "issuedAt": "2026-11-30T15:59:06.014710+00:00",
+        "offTime": "2026-12-02T19:40:00+08:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "status": "published",
+        "model": "local-racing-1",
+        "shortlist": [
+          "HK_2024_K064",
+          "HK_2022_H317",
+          "HK_2025_L448"
+        ],
+        "pick": "HK_2024_K064",
+        "hasWinQuotes": false
+      },
+      {
+        "raceId": "2026-12-02-HV-4",
+        "issuedAt": "2026-11-30T15:59:06.360333+00:00",
+        "offTime": "2026-12-02T20:10:00+08:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "status": "published",
+        "model": "local-racing-1",
+        "shortlist": [
+          "HK_2023_J463",
+          "HK_2025_L125",
+          "HK_2022_H382"
+        ],
+        "pick": "HK_2023_J463",
+        "hasWinQuotes": false
+      },
+      {
+        "raceId": "2026-12-02-HV-5",
+        "issuedAt": "2026-11-30T15:59:06.645686+00:00",
+        "offTime": "2026-12-02T20:40:00+08:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "status": "published",
+        "model": "local-racing-1",
+        "shortlist": [
+          "HK_2022_H173",
+          "HK_2024_K322",
+          "HK_2025_L161"
+        ],
+        "pick": "HK_2022_H173",
+        "hasWinQuotes": false
+      },
+      {
+        "raceId": "2026-12-02-HV-6",
+        "issuedAt": "2026-11-30T15:59:06.932337+00:00",
+        "offTime": "2026-12-02T21:10:00+08:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "status": "published",
+        "model": "local-racing-1",
+        "shortlist": [
+          "HK_2023_J187",
+          "HK_2023_J511",
+          "HK_2025_L068"
+        ],
+        "pick": "HK_2023_J187",
+        "hasWinQuotes": false
+      },
+      {
+        "raceId": "2026-12-02-HV-7",
+        "issuedAt": "2026-11-30T15:59:07.160373+00:00",
+        "offTime": "2026-12-02T21:45:00+08:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "status": "published",
+        "model": "local-racing-1",
+        "shortlist": [
+          "HK_2025_L041",
+          "HK_2024_K010",
+          "HK_2025_L518"
+        ],
+        "pick": "HK_2025_L041",
+        "hasWinQuotes": false
+      },
+      {
+        "raceId": "2026-12-02-HV-8",
+        "issuedAt": "2026-11-30T15:59:07.411983+00:00",
+        "offTime": "2026-12-02T22:15:00+08:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "status": "published",
+        "model": "local-racing-1",
+        "shortlist": [
+          "HK_2022_H325",
+          "HK_2023_J417",
+          "HK_2024_K165"
+        ],
+        "pick": "HK_2022_H325",
+        "hasWinQuotes": false
+      },
+      {
+        "raceId": "2026-12-02-HV-9",
+        "issuedAt": "2026-11-30T15:59:07.700667+00:00",
+        "offTime": "2026-12-02T22:50:00+08:00",
+        "deadline": "2026-12-01T18:00:00+08:00",
+        "status": "published",
+        "model": "local-racing-1",
+        "shortlist": [
+          "HK_2024_K395",
+          "HK_2024_K368",
+          "HK_2025_L402"
+        ],
+        "pick": "HK_2024_K395",
+        "hasWinQuotes": false
+      }
+    ],
+    "historicalCoverage": [
+      {
+        "id": "2026-12-02-HV",
+        "date": "2026-12-02",
+        "course": "跑马地",
+        "total": 9,
+        "published": 9,
+        "pending": 0,
+        "blocked": 0,
+        "missed": 0,
+        "cancelled": 0,
+        "overdue": 0
+      },
+      {
+        "id": "2026-11-29-ST",
+        "date": "2026-11-29",
+        "course": "沙田",
+        "total": 11,
+        "published": 0,
+        "pending": 0,
+        "blocked": 0,
+        "missed": 11,
+        "cancelled": 0,
+        "overdue": 11
+      },
+      {
+        "id": "2026-11-25-HV",
+        "date": "2026-11-25",
+        "course": "跑马地",
+        "total": 9,
+        "published": 7,
+        "pending": 0,
+        "blocked": 0,
+        "missed": 2,
+        "cancelled": 0,
+        "overdue": 2
+      },
+      {
+        "id": "2026-11-22-ST",
+        "date": "2026-11-22",
+        "course": "沙田",
+        "total": 11,
+        "published": 11,
+        "pending": 0,
+        "blocked": 0,
+        "missed": 0,
+        "cancelled": 0,
+        "overdue": 0
+      },
+      {
+        "id": "2026-11-18-HV",
+        "date": "2026-11-18",
+        "course": "跑马地",
+        "total": 9,
+        "published": 8,
+        "pending": 0,
+        "blocked": 0,
+        "missed": 1,
+        "cancelled": 0,
+        "overdue": 1
+      }
+    ],
+    "featuredRecommendation": "Found late-odds eligibility bug: saved forecasts had no WIN quotes, but fresh HKJC quotes now exist. Fix selects from the sealed forecasts using separately saved selection-time quotes. Nine live cards passed; deploy still pending.",
+    "regressionTests": {
+      "passed": 66,
+      "files": [
+        "test_racing_recommendation_market.py",
+        "test_recommendations_qa.py",
+        "test_racing_auto.py"
+      ]
+    }
+  },
+  "videoQueue": [
+    {
+      "event": "401879222",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T19:32:20.553285Z",
+      "receiptIdentity": "21cd0132ae88efa935612170f44ed4ed9025fa2ab299e61b1b7f4fe7819d5951",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "sourceProvider": "DraftKings",
+      "sourceChannel": "ESPN",
+      "frozenLine": -0.5,
+      "latestLine": -0.5,
+      "latestPrices": {
+        "H": 1.526315789473684,
+        "A": 2.35
+      },
+      "latestFetchedAt": "2026-12-01T10:02:42.775528+00:00",
+      "macauVerified": false
+    },
+    {
+      "event": "401879218",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T19:31:10.284880Z",
+      "receiptIdentity": "f3693061d2d86ea43f02aa682510e9a9f7fceafc33d74eaa13ea946495189b15",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "sourceProvider": "DraftKings",
+      "sourceChannel": "ESPN",
+      "frozenLine": -0.5,
+      "latestLine": -0.5,
+      "latestPrices": {
+        "H": 1.5882352941176472,
+        "A": 2.2
+      },
+      "latestFetchedAt": "2026-12-01T10:02:42.775528+00:00",
+      "macauVerified": false
+    },
+    {
+      "event": "401884718",
+      "stage": "initial",
+      "issuedAt": "2026-11-30T19:30:19.717848Z",
+      "receiptIdentity": "13a6f79f3fff542e01dd47cc55ca06a9aa259d96eeafbaf241c38d030e39ed41",
+      "kickoff": "2026-12-04T19:30:00Z",
+      "sourceProvider": "DraftKings",
+      "sourceChannel": "ESPN",
+      "frozenLine": -2.5,
+      "latestLine": -2.5,
+      "latestPrices": {
+        "H": 2.2,
+        "A": 1.5714285714285714
+      },
+      "latestFetchedAt": "2026-12-01T10:01:42.695881+00:00",
+      "macauVerified": false
+    },
+    {
+      "event": "401874984",
+      "stage": "initial",
+      "issuedAt": "2026-11-30T19:45:30.223676Z",
+      "receiptIdentity": "24c8d5057286c600a618939141f459c82dc5c28feae01fb1f6d12944e8399c6d",
+      "kickoff": "2026-12-04T19:45:00Z",
+      "sourceProvider": "DraftKings",
+      "sourceChannel": "ESPN",
+      "frozenLine": 0.5,
+      "latestLine": 0.5,
+      "latestPrices": {
+        "H": 2.1,
+        "A": 1.606060606060606
+      },
+      "latestFetchedAt": "2026-12-01T10:01:42.695881+00:00",
+      "macauVerified": false
+    }
+  ],
+  "paidCalls": 0,
+  "source": "public application endpoints; no account credentials",
+  "worker": {
+    "running": true,
+    "paused": false,
+    "heartbeat": "2026-12-01T10:04:30.721975+00:00",
+    "summary": {
+      "total": 82,
+      "ok": 82,
+      "failed": 0,
+      "pending": 0
+    }
+  },
+  "videoProduction": {
+    "verified": 4,
+    "paidCalls": 0,
+    "speakerPlayback": false,
+    "publication": "pending"
+  }
+}

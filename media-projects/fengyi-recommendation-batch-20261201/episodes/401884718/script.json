@@ -1,0 +1,52 @@
+{
+  "purpose": "Video of frozen initial forecast; not a new forecast.",
+  "sourceRecommendation": "recommendation-receipt.json",
+  "lines": [
+    {
+      "role": "male",
+      "text": "喂，今晚有什么好料啊？",
+      "source": "original",
+      "start": 0,
+      "end": 2.4
+    },
+    {
+      "role": "female",
+      "text": "今晚买帕德博恩啊。",
+      "source": "local"
+    },
+    {
+      "role": "male",
+      "text": "怎么让啊？",
+      "source": "original",
+      "start": 4.4,
+      "end": 5.62
+    },
+    {
+      "role": "female",
+      "text": "拜仁慕尼黑让帕德博恩两球半啊。",
+      "source": "local"
+    },
+    {
+      "role": "male",
+      "text": "买几比几啊？",
+      "source": "original",
+      "start": 8.45,
+      "end": 10.05
+    },
+    {
+      "role": "female",
+      "text": "主队在前，二比一，或者三比一啊。",
+      "source": "local"
+    },
+    {
+      "role": "male",
+      "text": "为什么买它啊？",
+      "source": "local"
+    },
+    {
+      "role": "female",
+      "text": "拜仁从让三球半，退到两球半啊。",
+      "source": "local"
+    }
+  ]
+}

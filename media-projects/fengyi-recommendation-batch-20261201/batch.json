@@ -1,0 +1,26 @@
+{
+  "episodes": [
+    {
+      "event": "401884718",
+      "folder": "episodes/401884718",
+      "kickoff": "2026-12-04T19:30:00Z",
+      "approvedSample": false,
+      "title": "拜仁慕尼黑 对 帕德博恩 · 帕德博恩",
+      "queueId": "49aebc8de4296f9bb0ba7aab587e2d771abe0f860c512fe3e803681314550603",
+      "receiptIdentity": "13a6f79f3fff542e01dd47cc55ca06a9aa259d96eeafbaf241c38d030e39ed41"
+    },
+    {
+      "event": "401874984",
+      "folder": "episodes/401874984",
+      "kickoff": "2026-12-04T19:45:00Z",
+      "approvedSample": false,
+      "title": "博洛尼亚 对 罗马 · 罗马",
+      "queueId": "eae3b772d9ff137e50a9d3930ade0386e4b3e6076708a72ed7cfa9afbe0debab",
+      "receiptIdentity": "24c8d5057286c600a618939141f459c82dc5c28feae01fb1f6d12944e8399c6d"
+    }
+  ],
+  "paidGenerationCalls": 0,
+  "template": "../fengyi-local-sample-20261128",
+  "scoreOrder": "Home first, explicitly spoken.",
+  "publicationStatus": "verified-local-ready-for-release"
+}

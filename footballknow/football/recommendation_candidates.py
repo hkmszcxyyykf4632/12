@@ -6,13 +6,14 @@ from contextlib import closing
 from datetime import datetime
 from pathlib import Path
 from typing import Literal
-from pydantic import AwareDatetime, BaseModel, ConfigDict, JsonValue
+from pydantic import AwareDatetime, BaseModel, ConfigDict, Field, JsonValue
 from .files import STATE, PUBLIC
 from .football_forecasts import settlement, identity, pregame, INITIAL_WINDOW
 from .match_research import load
 from .football_statistics import read_statistics as football_statistics
 from .racing_statistics import read_statistics as racing_statistics
 from .motivation import dt
+from .racing_analysis import market_snapshot
 
 
 class Candidate(BaseModel):
@@ -28,6 +29,7 @@ class Candidate(BaseModel):
     reasons: list[str]
     summary: list[str]
     receipt: dict[str, JsonValue]
+    selectionMarket: dict[str, JsonValue] = Field(default_factory=dict)
 
 
 def rows(path: Path, query: str) -> list[sqlite3.Row]:
@@ -93,16 +95,28 @@ def racing_candidates(at: datetime) -> list[Candidate]:
         if not r or r.status != 'pending' or any(h.withdrawn for h in r.runners):
             continue
         report = json.loads(saved['content'])
-        market = report.get('marketSnapshot', {})
-        off = dt(market.get('offTime'))
+        original = report.get('marketSnapshot', {})
+        off = dt(original.get('offTime'))
         coverage = report.get('profileCoverage', {})
         available, total = coverage.get('available', 0), coverage.get('total', 0)
         if not off or not r.issuedAt <= at < off or not total or available / total < .5:
             continue
+        race = load(PUBLIC / 'racing' / 'races' / (r.raceId + '.json'))
+        if race.get('id') != r.raceId or dt(race.get('offTime')) != off:
+            continue
+        # Quotes may arrive after the sealed forecast. Save selection-time evidence separately.
+        market = market_snapshot(race, at)
+        raw_pool = next((p for p in race.get('pools', []) if p.get('type') == 'WIN'), {})
         pool = next((p for p in market.get('pools', []) if p.get('type') == 'WIN'), {})
+        if not pool or pool.get('stale') or pool.get('retained') or raw_pool.get('sellStatus') != 'START_SELL':
+            continue
         quotes = pool.get('quotes', [])
         prices = [(q, float(q['value'])) for q in quotes if str(q.get('value', '')).replace('.', '', 1).isdigit()]
-        prices = [(q, v) for q, v in prices if math.isfinite(v) and v >= 1]
+        prices = [(q, v) for q, v in prices if math.isfinite(v) and 1 <= v < 999]
+        active = {h['id'] for h in race.get('entries', []) if not h.get('withdrawn')}
+        quoted = {h.get('id') for q, _ in prices for h in q.get('horses', [])}
+        if quoted != active:
+            continue
         pick = next((v for q, v in prices if any(h.get('id') == r.pick for h in q.get('horses', []))), None)
         if pick is None:
             continue
@@ -112,8 +126,9 @@ def racing_candidates(at: datetime) -> list[Candidate]:
         support = (1 / pick) / sum(1 / v for _, v in prices)
         fresh = not pool.get('stale') and not pool.get('retained')
         priority = 50 * min(available / total, 1) + 20 * support + 20 * known + 10 * fresh
-        reasons = [f'本场{available}/{total}匹具备马匹资料', f'首选已保存独赢报价{pick:g}倍（当时快照）', '首选晨操资料可核对' if known else '晨操证据不完整，降低排序权重', '报价为发布时核对值' if fresh else '报价曾有延迟，降低排序权重']
+        reasons = [f'本场{available}/{total}匹具备马匹资料', f'首选独赢报价{pick:g}倍（入选时核对，非原预测时赔率）', '首选晨操资料可核对' if known else '晨操证据不完整，降低排序权重', f'香港赛马会报价时间 {pool["sourceUpdatedAt"]}；原预测内容和时间保持不变']
         result.append(Candidate(domain='racing', group=r.day, event=r.raceId, identity=r.raceId, stage='pre',
             issuedAt=r.issuedAt, kickoff=off, priority=round(priority, 4), reasons=reasons,
-            summary=report.get('summary', []), receipt=r.model_dump(mode='json')))
+            summary=report.get('summary', []), receipt=r.model_dump(mode='json'),
+            selectionMarket={**market, 'pools': [{**pool, 'quotes': [q for q, _ in prices]}]}))
     return result

@@ -1,0 +1,150 @@
+{
+  "site": "https://inwesting.shop",
+  "preparedAt": "2026-12-01T10:30:18.563316+00:00",
+  "entries": [
+    {
+      "event": "401879222",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T19:32:20.553285Z",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "asianSide": "H",
+      "line": -0.5,
+      "scoreCandidates": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "receiptIdentity": "21cd0132ae88efa935612170f44ed4ed9025fa2ab299e61b1b7f4fe7819d5951",
+      "title": "12月3日 03:30 切尔西对水晶宫 · 初版参考（DraftKings）",
+      "description": "沿用已封存的初步推荐（2026-11-28T19:32:20.553285Z）。赔率参考为DraftKings，经 ESPN 采集，并非澳门报价。比分主队在前；之后的临场变化请以比赛详情为准。",
+      "referenceProvider": "DraftKings",
+      "url": "/media/videos/fengyi-football-20261203-401879222-local-v1.mp4",
+      "poster": "/media/videos/fengyi-football-20261203-401879222-local-v1.jpg"
+    },
+    {
+      "event": "401879218",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T19:31:10.284880Z",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "asianSide": "A",
+      "line": -0.5,
+      "scoreCandidates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "receiptIdentity": "f3693061d2d86ea43f02aa682510e9a9f7fceafc33d74eaa13ea946495189b15",
+      "title": "12月3日 03:30 曼城对利兹联 · 初版参考（DraftKings）",
+      "description": "沿用已封存的初步推荐（2026-11-28T19:31:10.284880Z）。赔率参考为DraftKings，经 ESPN 采集，并非澳门报价。比分主队在前；之后的临场变化请以比赛详情为准。",
+      "referenceProvider": "DraftKings",
+      "url": "/media/videos/fengyi-football-20261203-401879218-local-v1.mp4",
+      "poster": "/media/videos/fengyi-football-20261203-401879218-local-v1.jpg"
+    },
+    {
+      "event": "401884718",
+      "stage": "initial",
+      "issuedAt": "2026-11-30T19:30:19.717848Z",
+      "kickoff": "2026-12-04T19:30:00Z",
+      "asianSide": "A",
+      "line": -2.5,
+      "scoreCandidates": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "receiptIdentity": "13a6f79f3fff542e01dd47cc55ca06a9aa259d96eeafbaf241c38d030e39ed41",
+      "title": "12月5日 03:30 拜仁慕尼黑对帕德博恩 · 初版参考（DraftKings）",
+      "description": "沿用已封存的初步推荐（2026-11-30T19:30:19.717848Z）。赔率参考为DraftKings，经 ESPN 采集，并非澳门报价。比分主队在前；之后的临场变化请以比赛详情为准。",
+      "referenceProvider": "DraftKings",
+      "url": "/media/videos/fengyi-football-20261205-401884718-local-v1.mp4",
+      "poster": "/media/videos/fengyi-football-20261205-401884718-local-v1.jpg"
+    },
+    {
+      "event": "401874984",
+      "stage": "initial",
+      "issuedAt": "2026-11-30T19:45:30.223676Z",
+      "kickoff": "2026-12-04T19:45:00Z",
+      "asianSide": "A",
+      "line": 0.5,
+      "scoreCandidates": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "receiptIdentity": "24c8d5057286c600a618939141f459c82dc5c28feae01fb1f6d12944e8399c6d",
+      "title": "12月5日 03:45 博洛尼亚对罗马 · 初版参考（DraftKings）",
+      "description": "沿用已封存的初步推荐（2026-11-30T19:45:30.223676Z）。赔率参考为DraftKings，经 ESPN 采集，并非澳门报价。比分主队在前；之后的临场变化请以比赛详情为准。",
+      "referenceProvider": "DraftKings",
+      "url": "/media/videos/fengyi-football-20261205-401874984-local-v1.mp4",
+      "poster": "/media/videos/fengyi-football-20261205-401874984-local-v1.jpg"
+    }
+  ],
+  "files": [
+    {
+      "path": "public/media/videos/fengyi-football-20261203-401879222-local-v1.mp4",
+      "bytes": 6381025,
+      "sha256": "03305e538ecb3a2b30aa7aba8f18bd4f66bf8c95b8398488b5533678762cecfb"
+    },
+    {
+      "path": "public/media/videos/fengyi-football-20261203-401879222-local-v1.jpg",
+      "bytes": 148609,
+      "sha256": "c906553148303f506129f841f9ef4a1e17f7c1b9bf0bf0ea4d5cbcb434d3c019"
+    },
+    {
+      "path": "public/media/videos/fengyi-football-20261203-401879218-local-v1.mp4",
+      "bytes": 6133952,
+      "sha256": "dbc6ff112cea6bbf68682001b7c3ebd4f58ec6882fbbe59f23cb5c79ed8471fd"
+    },
+    {
+      "path": "public/media/videos/fengyi-football-20261203-401879218-local-v1.jpg",
+      "bytes": 148697,
+      "sha256": "7f7e51a344ef1b27ef7afd0cc4b84c2424547ab09fa1557e6baad4541f8661d4"
+    },
+    {
+      "path": "public/media/videos/fengyi-football-20261205-401884718-local-v1.mp4",
+      "bytes": 6609456,
+      "sha256": "635592234187a0a6496bb85676354fc36871cdfa01fb2b9f8560940d2efe4e65"
+    },
+    {
+      "path": "public/media/videos/fengyi-football-20261205-401884718-local-v1.jpg",
+      "bytes": 148631,
+      "sha256": "6e4aca4d90f2bc99565e5efddf2938a47c0ad624bbb168e9d78eebe20a5810fa"
+    },
+    {
+      "path": "public/media/videos/fengyi-football-20261205-401874984-local-v1.mp4",
+      "bytes": 6081807,
+      "sha256": "4044c9c16ecdda89095522d7150973742cdac6b56b83bf015280f6def6101842"
+    },
+    {
+      "path": "public/media/videos/fengyi-football-20261205-401874984-local-v1.jpg",
+      "bytes": 148721,
+      "sha256": "98b83457362d37a6eb503095ef4365cf755c64ee382df069aafdb1dd422e4116"
+    }
+  ],
+  "publicationHolds": {
+    "401882796": {
+      "publish": false,
+      "reason": "Previously held Betis event is already finished; never publish retrospectively."
+    }
+  }
+}

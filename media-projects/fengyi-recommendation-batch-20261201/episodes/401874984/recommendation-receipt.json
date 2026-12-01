@@ -1,0 +1,80 @@
+{
+  "id": "eae3b772d9ff137e50a9d3930ade0386e4b3e6076708a72ed7cfa9afbe0debab",
+  "event": "401874984",
+  "domain": "football",
+  "group": "seriea|2026/27|第14轮",
+  "stage": "initial",
+  "issuedAt": "2026-11-30T19:45:30.223676Z",
+  "kickoff": "2026-12-04T19:45:00Z",
+  "title": "博洛尼亚 对 罗马 · 罗马",
+  "pick": "罗马",
+  "source": "https://www.espn.com/soccer/match/_/gameId/401874984",
+  "quoteAt": "2026-11-30T19:44:21.723323+00:00",
+  "receipt": {
+    "identity": "24c8d5057286c600a618939141f459c82dc5c28feae01fb1f6d12944e8399c6d",
+    "eventId": "401874984",
+    "matchId": "espn:401874984",
+    "league": "seriea",
+    "kickoff": "2026-12-04T19:45:00Z",
+    "day": "2026-12-05",
+    "home": "博洛尼亚",
+    "away": "罗马",
+    "season": "2026/27",
+    "round": "第14轮",
+    "roundSource": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4332&r=14&s=2026-2027",
+    "roundComplete": false,
+    "homeName": "Bologna",
+    "awayName": "Roma",
+    "stage": "initial",
+    "issuedAt": "2026-11-30T19:45:30.223676Z",
+    "score": [
+      1,
+      2
+    ],
+    "scoreCandidates": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "scorePrices": {},
+    "asianSide": "A",
+    "line": 0.5,
+    "asianPrice": 1.606060606060606,
+    "scorePrice": null,
+    "scoreQuoteAt": "",
+    "scoreProvider": "",
+    "scoreSource": "",
+    "provider": "DraftKings",
+    "quoteAt": "2026-11-30T19:44:21.723323+00:00",
+    "status": "pending",
+    "reason": "",
+    "actual": null,
+    "exactHit": null,
+    "resultHit": null,
+    "asianResult": "pending",
+    "source": "https://www.espn.com/soccer/match/_/gameId/401874984"
+  },
+  "summary": [
+    "主选罗马让0.5球，报价1.61；比分参考1:2、0:1（主队在前）。",
+    "DraftKings的亚洲让球盘口不变，A项赔率1.77→1.61，去水权重上升5.29个百分点。按固定变盘规则试行，真实原因尚待证据验证。"
+  ],
+  "status": "queued",
+  "dialogue": [
+    "喂，今晚有什么好料啊？",
+    "今晚买罗马啊。",
+    "怎么让啊？",
+    "罗马让博洛尼亚半球啊。",
+    "买几比几啊？",
+    "一比二，或者零比一啊。",
+    "为什么买它啊？"
+  ],
+  "reasonInstruction": "补第八句：只用封存预测中的可核对变盘或往绩事实，简短自然，最后加啊；不把未知变盘原因说成事实。",
+  "visualReference": "original-characters-v3",
+  "voiceReference": "approved-football-dialogue",
+  "instructions": "沿用已认可两只公仔、背景和声音参考。实际生成后核对队名、盘口、两个比分、配音、画面；开赛后不可发布成赛前推荐。"
+}

@@ -1,0 +1,12 @@
+{
+  "reviewedAt": "2026-12-01T10:20:30.211238+00:00",
+  "beatAndPhoneSheets": true,
+  "allSevenSeams": true,
+  "findings": [
+    "Approved brown and white characters and warm room retained.",
+    "No blank frames, misplaced crop or new title overlay found.",
+    "Reused gestures and retimed mouth motion are not phoneme-accurate lip sync."
+  ],
+  "audioReview": "ASR and waveform only; no speaker playback or human listening claimed.",
+  "pass": true
+}

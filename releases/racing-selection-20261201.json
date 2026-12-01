@@ -1,0 +1,12 @@
+{
+  "site": "https://inwesting.shop",
+  "files": [
+    {
+      "path": "football/recommendation_candidates.py",
+      "bytes": 8074,
+      "sha256": "60b863e49da86f68a8868da366f11cc45365cd6f159077240e1cd1a41ac87ca0",
+      "previousSha256": "a5a0ebc6d95cc8d42f31eb33041b0357e9f8a5cde44e2efbb0cfbf00acf65779"
+    }
+  ],
+  "validation": "66 tests passed: racing recommendation market, recommendations QA, racing automatic forecast."
+}

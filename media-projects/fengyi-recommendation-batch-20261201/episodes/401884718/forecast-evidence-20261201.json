@@ -1,0 +1,191 @@
+{
+  "supported": true,
+  "eventId": "401884718",
+  "kickoff": "2026-12-04T19:30:00+00:00",
+  "teams": {
+    "home": "132",
+    "away": "3307"
+  },
+  "initialAt": "2026-11-30T19:30:00+00:00",
+  "finalCheckAt": "2026-12-04T17:30:00+00:00",
+  "paused": false,
+  "stages": {
+    "initial": {
+      "report": {
+        "score": [
+          2,
+          1
+        ],
+        "scoreCandidates": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "asianSide": "A",
+        "summary": [
+          "主选帕德博恩受让2.5球，报价1.59；比分参考2:1、3:1（主队在前）。",
+          "DraftKings的亚洲让球由来源开盘-3.5变为-2.5。按固定变盘规则试行，真实原因尚待证据验证。"
+        ],
+        "details": [
+          {
+            "title": "变盘记录",
+            "text": "本场尚未取得可核对的澳门彩票有限公司最新报价；当前记录为其他来源参考，不能代表澳门盘。DraftKings的亚洲让球由来源开盘-3.5变为-2.5。H为主队，A为客队；比较同公司、同一市场。采集时间不等于变盘发生时间。"
+          },
+          {
+            "title": "比分如何筛选",
+            "text": "封存统计基线首选1:1。本版在所选亚洲盘不输盘的情境中，结合往绩泊松权重、净胜球距盘口中心和大小球线排序，取前两个比分。此筛选不代表其他比分不会发生，也未证明准确率提升。"
+          },
+          {
+            "title": "阵容与往绩",
+            "text": "拜仁慕尼黑：已收录比赛中连续1平；近10场5胜、4平、1负，进25球、失11球。。帕德博恩：已收录比赛中连续1胜；近10场4胜、3平、3负，进18球、失13球。。"
+          },
+          {
+            "title": "原因核查与限制",
+            "text": "报价变化是已核对事实；变化由伤停、轮换或资金造成，现有证据尚不能确认。正式首发和已收录天气、新闻可在本场资料展开核对；没有证据不据此调整权重。此版测试固定的顺变盘规则，赛后分别验证盘口方向、两个比分及反向对照。"
+          }
+        ],
+        "issuedAt": "2026-11-30T19:30:19.717848+00:00",
+        "model": "fengyi-odds-change-v1",
+        "oddsSignal": {
+          "basis": "opening",
+          "kind": "line",
+          "market": "asian-handicap",
+          "provider": "DraftKings",
+          "via": "ESPN",
+          "side": "A",
+          "lineChange": 1.0,
+          "priceChanges": {
+            "H": 0.2,
+            "A": -0.078431
+          },
+          "weightChangesPP": null,
+          "before": {
+            "market": "asian-handicap",
+            "provider": "DraftKings",
+            "via": "ESPN",
+            "phase": "opening",
+            "line": -3.5,
+            "prices": {
+              "H": 2.0,
+              "A": 1.6666666666666665
+            },
+            "kind": "bookmaker",
+            "fetchedAt": "2026-11-29T16:03:33.186822+00:00",
+            "quotedAt": null,
+            "inPlay": false,
+            "source": "https://www.espn.com/soccer/odds/_/gameId/401884718"
+          },
+          "after": {
+            "market": "asian-handicap",
+            "provider": "DraftKings",
+            "via": "ESPN",
+            "phase": "latest",
+            "line": -2.5,
+            "prices": {
+              "H": 2.2,
+              "A": 1.5882352941176472
+            },
+            "kind": "bookmaker",
+            "fetchedAt": "2026-11-30T19:29:17.534239+00:00",
+            "quotedAt": null,
+            "inPlay": false,
+            "source": "https://www.espn.com/soccer/odds/_/gameId/401884718"
+          },
+          "previousMatch": null,
+          "timeMeaning": "采集时间；来源未提供报价产生时间，不能据此确定变盘与消息发布的先后。"
+        },
+        "stage": "initial",
+        "quote": {
+          "market": "asian-handicap",
+          "provider": "DraftKings",
+          "via": "ESPN",
+          "phase": "latest",
+          "line": -2.5,
+          "prices": {
+            "H": 2.2,
+            "A": 1.5882352941176472
+          },
+          "kind": "bookmaker",
+          "fetchedAt": "2026-11-30T19:29:17.534239+00:00",
+          "quotedAt": null,
+          "inPlay": false,
+          "source": "https://www.espn.com/soccer/odds/_/gameId/401884718"
+        },
+        "snapshotHash": "0e1fb8f196319159d185887270c3962149a77026bcad7e7df7239f5838d430a4",
+        "researchAt": "2026-11-30T19:30:17.757678+00:00",
+        "lineupsConfirmed": false,
+        "baseline": {
+          "available": true,
+          "samples": {
+            "home": 10,
+            "away": 10
+          },
+          "expectedGoals": [
+            1.72,
+            1.7
+          ],
+          "leadingScores": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "method": "最近10场按0.85逐场递减，同主客场权重乘1.2；本队进球与对手失球均值取平均，限0.2至4.5；独立泊松比分。未作概率校准。"
+        },
+        "oddsReference": {
+          "preferredProvider": "澳门彩票有限公司",
+          "usingPreferred": false,
+          "actualProviders": [
+            "DraftKings"
+          ],
+          "note": "本场尚未取得可核对的澳门彩票有限公司最新报价；当前记录为其他来源参考，不能代表澳门盘。"
+        },
+        "baselineExplanation": {
+          "baselineScore": [
+            1,
+            1
+          ],
+          "selectedScore": [
+            2,
+            1
+          ],
+          "differsFromBaseline": true,
+          "source": "stored-report.baseline.leadingScores[0]",
+          "text": "封存统计基线首选 1:1；本版实际主选 2:1。两者不同，主选属于模型调整，不能称为沿用统计首选。"
+        },
+        "amendments": [],
+        "review": {
+          "status": "pending"
+        }
+      },
+      "message": "开赛前96小时自动生成",
+      "retryAt": null
+    },
+    "final": {
+      "report": null,
+      "message": "开赛前120分钟开始准备并检查，双方正式首发确认后生成",
+      "retryAt": null
+    }
+  }
+}

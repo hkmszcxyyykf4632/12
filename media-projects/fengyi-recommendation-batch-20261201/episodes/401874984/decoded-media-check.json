@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-01T10:27:24.842531+00:00",
+  "fullDecode": true,
+  "audioLevelsDb": {
+    "mean_volume": -22.1,
+    "max_volume": -6.7
+  },
+  "speakerPlayback": false,
+  "limitation": "ASR and waveform checks; no human listening claimed."
+}

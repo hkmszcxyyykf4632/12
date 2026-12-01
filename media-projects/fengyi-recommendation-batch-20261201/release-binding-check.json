@@ -1,0 +1,38 @@
+[
+  {
+    "event": "401879222",
+    "checkedAt": "2026-12-01T10:30:18.563316+00:00",
+    "provider": "DraftKings",
+    "line": -0.5,
+    "fetchedAt": "2026-12-01T10:29:52.009499+00:00",
+    "receiptIdentity": "21cd0132ae88efa935612170f44ed4ed9025fa2ab299e61b1b7f4fe7819d5951",
+    "renderedFramesInspected": true
+  },
+  {
+    "event": "401879218",
+    "checkedAt": "2026-12-01T10:30:18.563316+00:00",
+    "provider": "DraftKings",
+    "line": -0.5,
+    "fetchedAt": "2026-12-01T10:29:52.009499+00:00",
+    "receiptIdentity": "f3693061d2d86ea43f02aa682510e9a9f7fceafc33d74eaa13ea946495189b15",
+    "renderedFramesInspected": true
+  },
+  {
+    "event": "401884718",
+    "checkedAt": "2026-12-01T10:30:18.563316+00:00",
+    "provider": "DraftKings",
+    "line": -2.5,
+    "fetchedAt": "2026-12-01T10:26:44.771636+00:00",
+    "receiptIdentity": "13a6f79f3fff542e01dd47cc55ca06a9aa259d96eeafbaf241c38d030e39ed41",
+    "renderedFramesInspected": true
+  },
+  {
+    "event": "401874984",
+    "checkedAt": "2026-12-01T10:30:18.563316+00:00",
+    "provider": "DraftKings",
+    "line": 0.5,
+    "fetchedAt": "2026-12-01T10:26:44.771636+00:00",
+    "receiptIdentity": "24c8d5057286c600a618939141f459c82dc5c28feae01fb1f6d12944e8399c6d",
+    "renderedFramesInspected": true
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "jobs": [
+    {
+      "id": "b627e3bab0fc893ff90199aff71ee9e4fafe6c141b80fe12481b5961c97abe7a",
+      "event": "401879222",
+      "domain": "football",
+      "group": "epl|2026/27|第13轮",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T19:32:20.553285Z",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "title": "切尔西 对 水晶宫 · 切尔西",
+      "pick": "切尔西",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879222",
+      "quoteAt": "2026-11-28T19:28:59.098175+00:00",
+      "receipt": {
+        "identity": "21cd0132ae88efa935612170f44ed4ed9025fa2ab299e61b1b7f4fe7819d5951",
+        "eventId": "401879222",
+        "matchId": "2026-12-02|Chelsea|Crystal Palace",
+        "league": "epl",
+        "kickoff": "2026-12-02T19:30:00Z",
+        "day": "2026-12-03",
+        "home": "切尔西",
+        "away": "水晶宫",
+        "season": "2026/27",
+        "round": "第13轮",
+        "roundSource": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=13&s=2026-2027",
+        "roundComplete": false,
+        "homeName": "Chelsea",
+        "awayName": "Crystal Palace",
+        "stage": "initial",
+        "issuedAt": "2026-11-28T19:32:20.553285Z",
+        "score": [
+          2,
+          1
+        ],
+        "scoreCandidates": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "scorePrices": {},
+        "asianSide": "H",
+        "line": -0.5,
+        "asianPrice": 1.5882352941176472,
+        "scorePrice": null,
+        "scoreQuoteAt": "",
+        "scoreProvider": "",
+        "scoreSource": "",
+        "provider": "DraftKings",
+        "quoteAt": "2026-11-28T19:28:59.098175+00:00",
+        "status": "pending",
+        "reason": "",
+        "actual": null,
+        "exactHit": null,
+        "resultHit": null,
+        "asianResult": "pending",
+        "source": "https://www.espn.com/soccer/match/_/gameId/401879222"
+      },
+      "summary": [
+        "主选切尔西让0.5球，报价1.59；比分参考2:1、1:0（主队在前）。",
+        "DraftKings的亚洲让球盘口不变，H项赔率1.56→1.59，去水权重上升0.05个百分点。按固定变盘规则试行，真实原因尚待证据验证。"
+      ],
+      "status": "queued",
+      "dialogue": [
+        "喂，今晚有什么好料啊？",
+        "今晚买切尔西啊。",
+        "怎么让啊？",
+        "切尔西让水晶宫半球啊。",
+        "买几比几啊？",
+        "二比一，或者一比零啊。",
+        "为什么买它啊？"
+      ],
+      "reasonInstruction": "补第八句：只用封存预测中的可核对变盘或往绩事实，简短自然，最后加啊；不把未知变盘原因说成事实。",
+      "visualReference": "original-characters-v3",
+      "voiceReference": "approved-football-dialogue",
+      "instructions": "沿用已认可两只公仔、背景和声音参考。实际生成后核对队名、盘口、两个比分、配音、画面；开赛后不可发布成赛前推荐。"
+    },
+    {
+      "id": "bddb93982fe3c484acd14871033b97dd1f263db23c65a2c718172eba126bc744",
+      "event": "401879218",
+      "domain": "football",
+      "group": "epl|2026/27|第13轮",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T19:31:10.284880Z",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "title": "曼城 对 利兹联 · 利兹联",
+      "pick": "利兹联",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879218",
+      "quoteAt": "2026-11-28T19:28:59.098175+00:00",
+      "receipt": {
+        "identity": "f3693061d2d86ea43f02aa682510e9a9f7fceafc33d74eaa13ea946495189b15",
+        "eventId": "401879218",
+        "matchId": "2026-12-02|Man City|Leeds",
+        "league": "epl",
+        "kickoff": "2026-12-02T19:30:00Z",
+        "day": "2026-12-03",
+        "home": "曼城",
+        "away": "利兹联",
+        "season": "2026/27",
+        "round": "第13轮",
+        "roundSource": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=13&s=2026-2027",
+        "roundComplete": false,
+        "homeName": "Manchester City",
+        "awayName": "Leeds",
+        "stage": "initial",
+        "issuedAt": "2026-11-28T19:31:10.284880Z",
+        "score": [
+          1,
+          1
+        ],
+        "scoreCandidates": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "scorePrices": {},
+        "asianSide": "A",
+        "line": -0.5,
+        "asianPrice": 2.3,
+        "scorePrice": null,
+        "scoreQuoteAt": "",
+        "scoreProvider": "",
+        "scoreSource": "",
+        "provider": "DraftKings",
+        "quoteAt": "2026-11-28T19:28:59.098175+00:00",
+        "status": "pending",
+        "reason": "",
+        "actual": null,
+        "exactHit": null,
+        "resultHit": null,
+        "asianResult": "pending",
+        "source": "https://www.espn.com/soccer/match/_/gameId/401879218"
+      },
+      "summary": [
+        "主选利兹联受让0.5球，报价2.30；比分参考1:1、1:2（主队在前）。",
+        "DraftKings的亚洲让球由来源开盘-1.5变为-0.5。按固定变盘规则试行，真实原因尚待证据验证。"
+      ],
+      "status": "queued",
+      "dialogue": [
+        "喂，今晚有什么好料啊？",
+        "今晚买利兹联啊。",
+        "怎么让啊？",
+        "曼城让利兹联半球啊。",
+        "买几比几啊？",
+        "一比一，或者一比二啊。",
+        "为什么买它啊？"
+      ],
+      "reasonInstruction": "补第八句：只用封存预测中的可核对变盘或往绩事实，简短自然，最后加啊；不把未知变盘原因说成事实。",
+      "visualReference": "original-characters-v3",
+      "voiceReference": "approved-football-dialogue",
+      "instructions": "沿用已认可两只公仔、背景和声音参考。实际生成后核对队名、盘口、两个比分、配音、画面；开赛后不可发布成赛前推荐。"
+    }
+  ]
+}

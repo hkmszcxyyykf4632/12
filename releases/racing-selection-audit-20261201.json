@@ -1,0 +1,4256 @@
+{
+  "checkedAt": "2026-12-01T10:27:32.338823+00:00",
+  "liveMutation": false,
+  "candidates": [
+    {
+      "domain": "racing",
+      "group": "2026-12-02",
+      "event": "2026-12-02-HV-4",
+      "identity": "2026-12-02-HV-4",
+      "stage": "pre",
+      "issuedAt": "2026-11-30T15:59:06.360333Z",
+      "kickoff": "2026-12-02T20:10:00+08:00",
+      "priority": 84.2577,
+      "reasons": [
+        "本场12/12匹具备马匹资料",
+        "首选独赢报价3.8倍（入选时核对，非原预测时赔率）",
+        "首选晨操资料可核对",
+        "香港赛马会报价时间 2026-12-01T18:25:28.907+08:00；原预测内容和时间保持不变"
+      ],
+      "summary": [
+        "本地赛前首选8号禾道威；关注8号禾道威、3号幸運威龍、1号雙贏。首选最近10场有效赛绩，前三5场；同场同跑道同途程4场有效记录。",
+        "本场12匹出赛马中，12匹有可核对赛前赛绩；其余资料未知。排序来自近期名次及同条件记录，并收缩小样本影响，不是胜率。细分样本少、班次及对手差异可能改变判断；临场退出或条件变化须重核。"
+      ],
+      "receipt": {
+        "meetingComplete": false,
+        "raceId": "2026-12-02-HV-4",
+        "day": "2026-12-02",
+        "course": "HV",
+        "courseName": "跑马地",
+        "raceNo": 4,
+        "issuedAt": "2026-11-30T15:59:06.360333Z",
+        "status": "pending",
+        "reason": "",
+        "pick": "HK_2023_J463",
+        "runners": [
+          {
+            "id": "HK_2023_J463",
+            "number": "8",
+            "name": "禾道威",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2025_L125",
+            "number": "3",
+            "name": "幸運威龍",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2022_H382",
+            "number": "1",
+            "name": "雙贏",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          }
+        ],
+        "pools": [
+          {
+            "type": "WIN",
+            "tickets": [
+              {
+                "combination": "8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "PLA",
+            "tickets": [
+              {
+                "combination": "8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QIN",
+            "tickets": [
+              {
+                "combination": "3,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QPL",
+            "tickets": [
+              {
+                "combination": "3,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          }
+        ],
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=4"
+      },
+      "selectionMarket": {
+        "raceId": "2026-12-02-HV-4",
+        "asOf": "2026-12-01T10:27:32.338823+00:00",
+        "offTime": "2026-12-02T20:10:00+08:00",
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=4",
+        "status": "available",
+        "pools": [
+          {
+            "type": "WIN",
+            "checkedAt": "2026-12-01T10:27:08.322336+00:00",
+            "sourceUpdatedAt": "2026-12-01T18:25:28.907+08:00",
+            "retained": false,
+            "stale": false,
+            "quotes": [
+              {
+                "combination": "1",
+                "value": "16",
+                "horses": [
+                  {
+                    "id": "HK_2022_H382",
+                    "number": "1",
+                    "name": "雙贏"
+                  }
+                ]
+              },
+              {
+                "combination": "2",
+                "value": "6.4",
+                "horses": [
+                  {
+                    "id": "HK_2025_L185",
+                    "number": "2",
+                    "name": "喜豐年"
+                  }
+                ]
+              },
+              {
+                "combination": "3",
+                "value": "12",
+                "horses": [
+                  {
+                    "id": "HK_2025_L125",
+                    "number": "3",
+                    "name": "幸運威龍"
+                  }
+                ]
+              },
+              {
+                "combination": "4",
+                "value": "13",
+                "horses": [
+                  {
+                    "id": "HK_2024_K178",
+                    "number": "4",
+                    "name": "競駿良駒"
+                  }
+                ]
+              },
+              {
+                "combination": "5",
+                "value": "30",
+                "horses": [
+                  {
+                    "id": "HK_2024_K093",
+                    "number": "5",
+                    "name": "星價"
+                  }
+                ]
+              },
+              {
+                "combination": "6",
+                "value": "7.3",
+                "horses": [
+                  {
+                    "id": "HK_2023_J536",
+                    "number": "6",
+                    "name": "優才"
+                  }
+                ]
+              },
+              {
+                "combination": "7",
+                "value": "11",
+                "horses": [
+                  {
+                    "id": "HK_2021_G476",
+                    "number": "7",
+                    "name": "浪漫老撾"
+                  }
+                ]
+              },
+              {
+                "combination": "8",
+                "value": "3.8",
+                "horses": [
+                  {
+                    "id": "HK_2023_J463",
+                    "number": "8",
+                    "name": "禾道威"
+                  }
+                ]
+              },
+              {
+                "combination": "9",
+                "value": "8.9",
+                "horses": [
+                  {
+                    "id": "HK_2023_J098",
+                    "number": "9",
+                    "name": "先到先得"
+                  }
+                ]
+              },
+              {
+                "combination": "10",
+                "value": "13",
+                "horses": [
+                  {
+                    "id": "HK_2022_H168",
+                    "number": "10",
+                    "name": "夢照發"
+                  }
+                ]
+              },
+              {
+                "combination": "11",
+                "value": "23",
+                "horses": [
+                  {
+                    "id": "HK_2025_L241",
+                    "number": "11",
+                    "name": "總統輝煌"
+                  }
+                ]
+              },
+              {
+                "combination": "12",
+                "value": "10",
+                "horses": [
+                  {
+                    "id": "HK_2025_L211",
+                    "number": "12",
+                    "name": "北極之錶"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingPools": [],
+        "notes": [
+          "保存报价不是完整赔率路径；首次收录不是官方开盘价，不能据此推断资金流。"
+        ]
+      }
+    },
+    {
+      "domain": "racing",
+      "group": "2026-12-02",
+      "event": "2026-12-02-HV-3",
+      "identity": "2026-12-02-HV-3",
+      "stage": "pre",
+      "issuedAt": "2026-11-30T15:59:06.014710Z",
+      "kickoff": "2026-12-02T19:40:00+08:00",
+      "priority": 83.9858,
+      "reasons": [
+        "本场12/12匹具备马匹资料",
+        "首选独赢报价4.1倍（入选时核对，非原预测时赔率）",
+        "首选晨操资料可核对",
+        "香港赛马会报价时间 2026-12-01T18:25:24.273+08:00；原预测内容和时间保持不变"
+      ],
+      "summary": [
+        "本地赛前首选1号幸運愉快；关注1号幸運愉快、5号花好月盈、8号醒先生。首选最近10场有效赛绩，前三4场；同场同跑道同途程10场有效记录。",
+        "本场12匹出赛马中，11匹有可核对赛前赛绩；其余资料未知。排序来自近期名次及同条件记录，并收缩小样本影响，不是胜率。细分样本少、班次及对手差异可能改变判断；临场退出或条件变化须重核。"
+      ],
+      "receipt": {
+        "meetingComplete": false,
+        "raceId": "2026-12-02-HV-3",
+        "day": "2026-12-02",
+        "course": "HV",
+        "courseName": "跑马地",
+        "raceNo": 3,
+        "issuedAt": "2026-11-30T15:59:06.014710Z",
+        "status": "pending",
+        "reason": "",
+        "pick": "HK_2024_K064",
+        "runners": [
+          {
+            "id": "HK_2024_K064",
+            "number": "1",
+            "name": "幸運愉快",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2022_H317",
+            "number": "5",
+            "name": "花好月盈",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2025_L448",
+            "number": "8",
+            "name": "醒先生",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          }
+        ],
+        "pools": [
+          {
+            "type": "WIN",
+            "tickets": [
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "PLA",
+            "tickets": [
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QIN",
+            "tickets": [
+              {
+                "combination": "1,5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "5,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QPL",
+            "tickets": [
+              {
+                "combination": "1,5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "5,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          }
+        ],
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=3"
+      },
+      "selectionMarket": {
+        "raceId": "2026-12-02-HV-3",
+        "asOf": "2026-12-01T10:27:32.338823+00:00",
+        "offTime": "2026-12-02T19:40:00+08:00",
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=3",
+        "status": "available",
+        "pools": [
+          {
+            "type": "WIN",
+            "checkedAt": "2026-12-01T10:27:08.318588+00:00",
+            "sourceUpdatedAt": "2026-12-01T18:25:24.273+08:00",
+            "retained": false,
+            "stale": false,
+            "quotes": [
+              {
+                "combination": "1",
+                "value": "4.1",
+                "horses": [
+                  {
+                    "id": "HK_2024_K064",
+                    "number": "1",
+                    "name": "幸運愉快"
+                  }
+                ]
+              },
+              {
+                "combination": "2",
+                "value": "16",
+                "horses": [
+                  {
+                    "id": "HK_2024_K512",
+                    "number": "2",
+                    "name": "贏完又贏"
+                  }
+                ]
+              },
+              {
+                "combination": "3",
+                "value": "24",
+                "horses": [
+                  {
+                    "id": "HK_2023_J217",
+                    "number": "3",
+                    "name": "鼓浪好友"
+                  }
+                ]
+              },
+              {
+                "combination": "4",
+                "value": "8.2",
+                "horses": [
+                  {
+                    "id": "HK_2025_L249",
+                    "number": "4",
+                    "name": "智勝一籌"
+                  }
+                ]
+              },
+              {
+                "combination": "5",
+                "value": "6.6",
+                "horses": [
+                  {
+                    "id": "HK_2022_H317",
+                    "number": "5",
+                    "name": "花好月盈"
+                  }
+                ]
+              },
+              {
+                "combination": "6",
+                "value": "15",
+                "horses": [
+                  {
+                    "id": "HK_2026_M078",
+                    "number": "6",
+                    "name": "極速寶寶"
+                  }
+                ]
+              },
+              {
+                "combination": "7",
+                "value": "17",
+                "horses": [
+                  {
+                    "id": "HK_2025_L497",
+                    "number": "7",
+                    "name": "三生有運"
+                  }
+                ]
+              },
+              {
+                "combination": "8",
+                "value": "4.0",
+                "horses": [
+                  {
+                    "id": "HK_2025_L448",
+                    "number": "8",
+                    "name": "醒先生"
+                  }
+                ]
+              },
+              {
+                "combination": "9",
+                "value": "35",
+                "horses": [
+                  {
+                    "id": "HK_2025_L400",
+                    "number": "9",
+                    "name": "睿麗人生"
+                  }
+                ]
+              },
+              {
+                "combination": "10",
+                "value": "17",
+                "horses": [
+                  {
+                    "id": "HK_2025_L199",
+                    "number": "10",
+                    "name": "歷勝"
+                  }
+                ]
+              },
+              {
+                "combination": "11",
+                "value": "16",
+                "horses": [
+                  {
+                    "id": "HK_2025_L296",
+                    "number": "11",
+                    "name": "天寶威威"
+                  }
+                ]
+              },
+              {
+                "combination": "12",
+                "value": "13",
+                "horses": [
+                  {
+                    "id": "HK_2024_K017",
+                    "number": "12",
+                    "name": "雷神太保"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingPools": [],
+        "notes": [
+          "保存报价不是完整赔率路径；首次收录不是官方开盘价，不能据此推断资金流。"
+        ]
+      }
+    },
+    {
+      "domain": "racing",
+      "group": "2026-12-02",
+      "event": "2026-12-02-HV-7",
+      "identity": "2026-12-02-HV-7",
+      "stage": "pre",
+      "issuedAt": "2026-11-30T15:59:07.160373Z",
+      "kickoff": "2026-12-02T21:45:00+08:00",
+      "priority": 82.4783,
+      "reasons": [
+        "本场12/12匹具备马匹资料",
+        "首选独赢报价6.6倍（入选时核对，非原预测时赔率）",
+        "首选晨操资料可核对",
+        "香港赛马会报价时间 2026-12-01T18:25:22.230+08:00；原预测内容和时间保持不变"
+      ],
+      "summary": [
+        "本地赛前首选3号幸運糖；关注3号幸運糖、1号連連幸運、5号假面勇士。首选最近10场有效赛绩，前三6场；同场同跑道同途程0场有效记录。",
+        "本场12匹出赛马中，10匹有可核对赛前赛绩；其余资料未知。排序来自近期名次及同条件记录，并收缩小样本影响，不是胜率。细分样本少、班次及对手差异可能改变判断；临场退出或条件变化须重核。"
+      ],
+      "receipt": {
+        "meetingComplete": false,
+        "raceId": "2026-12-02-HV-7",
+        "day": "2026-12-02",
+        "course": "HV",
+        "courseName": "跑马地",
+        "raceNo": 7,
+        "issuedAt": "2026-11-30T15:59:07.160373Z",
+        "status": "pending",
+        "reason": "",
+        "pick": "HK_2025_L041",
+        "runners": [
+          {
+            "id": "HK_2025_L041",
+            "number": "3",
+            "name": "幸運糖",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2024_K010",
+            "number": "1",
+            "name": "連連幸運",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2025_L518",
+            "number": "5",
+            "name": "假面勇士",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          }
+        ],
+        "pools": [
+          {
+            "type": "WIN",
+            "tickets": [
+              {
+                "combination": "3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "PLA",
+            "tickets": [
+              {
+                "combination": "3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QIN",
+            "tickets": [
+              {
+                "combination": "1,3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "3,5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QPL",
+            "tickets": [
+              {
+                "combination": "1,3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "3,5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          }
+        ],
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=7"
+      },
+      "selectionMarket": {
+        "raceId": "2026-12-02-HV-7",
+        "asOf": "2026-12-01T10:27:32.338823+00:00",
+        "offTime": "2026-12-02T21:45:00+08:00",
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=7",
+        "status": "available",
+        "pools": [
+          {
+            "type": "WIN",
+            "checkedAt": "2026-12-01T10:27:08.333634+00:00",
+            "sourceUpdatedAt": "2026-12-01T18:25:22.230+08:00",
+            "retained": false,
+            "stale": false,
+            "quotes": [
+              {
+                "combination": "1",
+                "value": "9.3",
+                "horses": [
+                  {
+                    "id": "HK_2024_K010",
+                    "number": "1",
+                    "name": "連連幸運"
+                  }
+                ]
+              },
+              {
+                "combination": "2",
+                "value": "13",
+                "horses": [
+                  {
+                    "id": "HK_2026_M112",
+                    "number": "2",
+                    "name": "竹蜻蜓"
+                  }
+                ]
+              },
+              {
+                "combination": "3",
+                "value": "6.6",
+                "horses": [
+                  {
+                    "id": "HK_2025_L041",
+                    "number": "3",
+                    "name": "幸運糖"
+                  }
+                ]
+              },
+              {
+                "combination": "4",
+                "value": "11",
+                "horses": [
+                  {
+                    "id": "HK_2024_K310",
+                    "number": "4",
+                    "name": "領航君子"
+                  }
+                ]
+              },
+              {
+                "combination": "5",
+                "value": "7.1",
+                "horses": [
+                  {
+                    "id": "HK_2025_L518",
+                    "number": "5",
+                    "name": "假面勇士"
+                  }
+                ]
+              },
+              {
+                "combination": "6",
+                "value": "10",
+                "horses": [
+                  {
+                    "id": "HK_2026_M054",
+                    "number": "6",
+                    "name": "滬上金尊"
+                  }
+                ]
+              },
+              {
+                "combination": "7",
+                "value": "15",
+                "horses": [
+                  {
+                    "id": "HK_2026_M026",
+                    "number": "7",
+                    "name": "動力王"
+                  }
+                ]
+              },
+              {
+                "combination": "8",
+                "value": "27",
+                "horses": [
+                  {
+                    "id": "HK_2025_L470",
+                    "number": "8",
+                    "name": "活力禾道"
+                  }
+                ]
+              },
+              {
+                "combination": "9",
+                "value": "8.0",
+                "horses": [
+                  {
+                    "id": "HK_2025_L075",
+                    "number": "9",
+                    "name": "飛馬座"
+                  }
+                ]
+              },
+              {
+                "combination": "10",
+                "value": "6.2",
+                "horses": [
+                  {
+                    "id": "HK_2022_H241",
+                    "number": "10",
+                    "name": "紅逸舍"
+                  }
+                ]
+              },
+              {
+                "combination": "11",
+                "value": "26",
+                "horses": [
+                  {
+                    "id": "HK_2025_L552",
+                    "number": "11",
+                    "name": "馬大愛"
+                  }
+                ]
+              },
+              {
+                "combination": "12",
+                "value": "7.9",
+                "horses": [
+                  {
+                    "id": "HK_2022_H405",
+                    "number": "12",
+                    "name": "勝萬金"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingPools": [],
+        "notes": [
+          "保存报价不是完整赔率路径；首次收录不是官方开盘价，不能据此推断资金流。"
+        ]
+      }
+    },
+    {
+      "domain": "racing",
+      "group": "2026-12-02",
+      "event": "2026-12-02-HV-6",
+      "identity": "2026-12-02-HV-6",
+      "stage": "pre",
+      "issuedAt": "2026-11-30T15:59:06.932337Z",
+      "kickoff": "2026-12-02T21:10:00+08:00",
+      "priority": 82.3181,
+      "reasons": [
+        "本场12/12匹具备马匹资料",
+        "首选独赢报价7倍（入选时核对，非原预测时赔率）",
+        "首选晨操资料可核对",
+        "香港赛马会报价时间 2026-12-01T18:25:40.227+08:00；原预测内容和时间保持不变"
+      ],
+      "summary": [
+        "本地赛前首选12号朗日雪峰；关注12号朗日雪峰、1号風火猴王、4号銳目。首选最近10场有效赛绩，前三5场；同场同跑道同途程3场有效记录。",
+        "本场12匹出赛马中，11匹有可核对赛前赛绩；其余资料未知。排序来自近期名次及同条件记录，并收缩小样本影响，不是胜率。细分样本少、班次及对手差异可能改变判断；临场退出或条件变化须重核。"
+      ],
+      "receipt": {
+        "meetingComplete": false,
+        "raceId": "2026-12-02-HV-6",
+        "day": "2026-12-02",
+        "course": "HV",
+        "courseName": "跑马地",
+        "raceNo": 6,
+        "issuedAt": "2026-11-30T15:59:06.932337Z",
+        "status": "pending",
+        "reason": "",
+        "pick": "HK_2023_J187",
+        "runners": [
+          {
+            "id": "HK_2023_J187",
+            "number": "12",
+            "name": "朗日雪峰",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2023_J511",
+            "number": "1",
+            "name": "風火猴王",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2025_L068",
+            "number": "4",
+            "name": "銳目",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          }
+        ],
+        "pools": [
+          {
+            "type": "WIN",
+            "tickets": [
+              {
+                "combination": "12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "4",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "PLA",
+            "tickets": [
+              {
+                "combination": "12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "4",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QIN",
+            "tickets": [
+              {
+                "combination": "1,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "4,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,4",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QPL",
+            "tickets": [
+              {
+                "combination": "1,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "4,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,4",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          }
+        ],
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=6"
+      },
+      "selectionMarket": {
+        "raceId": "2026-12-02-HV-6",
+        "asOf": "2026-12-01T10:27:32.338823+00:00",
+        "offTime": "2026-12-02T21:10:00+08:00",
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=6",
+        "status": "available",
+        "pools": [
+          {
+            "type": "WIN",
+            "checkedAt": "2026-12-01T10:27:08.329904+00:00",
+            "sourceUpdatedAt": "2026-12-01T18:25:40.227+08:00",
+            "retained": false,
+            "stale": false,
+            "quotes": [
+              {
+                "combination": "1",
+                "value": "17",
+                "horses": [
+                  {
+                    "id": "HK_2023_J511",
+                    "number": "1",
+                    "name": "風火猴王"
+                  }
+                ]
+              },
+              {
+                "combination": "2",
+                "value": "25",
+                "horses": [
+                  {
+                    "id": "HK_2025_L027",
+                    "number": "2",
+                    "name": "開心瑰寶"
+                  }
+                ]
+              },
+              {
+                "combination": "3",
+                "value": "11",
+                "horses": [
+                  {
+                    "id": "HK_2026_M007",
+                    "number": "3",
+                    "name": "烈火寶貝"
+                  }
+                ]
+              },
+              {
+                "combination": "4",
+                "value": "9.5",
+                "horses": [
+                  {
+                    "id": "HK_2025_L068",
+                    "number": "4",
+                    "name": "銳目"
+                  }
+                ]
+              },
+              {
+                "combination": "5",
+                "value": "13",
+                "horses": [
+                  {
+                    "id": "HK_2023_J393",
+                    "number": "5",
+                    "name": "維港激流"
+                  }
+                ]
+              },
+              {
+                "combination": "6",
+                "value": "15",
+                "horses": [
+                  {
+                    "id": "HK_2022_H321",
+                    "number": "6",
+                    "name": "千杯敬典"
+                  }
+                ]
+              },
+              {
+                "combination": "7",
+                "value": "3.4",
+                "horses": [
+                  {
+                    "id": "HK_2025_L115",
+                    "number": "7",
+                    "name": "莊家班"
+                  }
+                ]
+              },
+              {
+                "combination": "8",
+                "value": "9.5",
+                "horses": [
+                  {
+                    "id": "HK_2025_L208",
+                    "number": "8",
+                    "name": "大千赤風"
+                  }
+                ]
+              },
+              {
+                "combination": "9",
+                "value": "15",
+                "horses": [
+                  {
+                    "id": "HK_2024_K391",
+                    "number": "9",
+                    "name": "小魔怪"
+                  }
+                ]
+              },
+              {
+                "combination": "10",
+                "value": "8.8",
+                "horses": [
+                  {
+                    "id": "HK_2025_L177",
+                    "number": "10",
+                    "name": "擅搏"
+                  }
+                ]
+              },
+              {
+                "combination": "11",
+                "value": "14",
+                "horses": [
+                  {
+                    "id": "HK_2022_H407",
+                    "number": "11",
+                    "name": "勝多多"
+                  }
+                ]
+              },
+              {
+                "combination": "12",
+                "value": "7.0",
+                "horses": [
+                  {
+                    "id": "HK_2023_J187",
+                    "number": "12",
+                    "name": "朗日雪峰"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingPools": [],
+        "notes": [
+          "保存报价不是完整赔率路径；首次收录不是官方开盘价，不能据此推断资金流。"
+        ]
+      }
+    },
+    {
+      "domain": "racing",
+      "group": "2026-12-02",
+      "event": "2026-12-02-HV-9",
+      "identity": "2026-12-02-HV-9",
+      "stage": "pre",
+      "issuedAt": "2026-11-30T15:59:07.700667Z",
+      "kickoff": "2026-12-02T22:50:00+08:00",
+      "priority": 81.2519,
+      "reasons": [
+        "本场12/12匹具备马匹资料",
+        "首选独赢报价13倍（入选时核对，非原预测时赔率）",
+        "首选晨操资料可核对",
+        "香港赛马会报价时间 2026-12-01T18:25:19.497+08:00；原预测内容和时间保持不变"
+      ],
+      "summary": [
+        "本地赛前首选2号中國心；关注2号中國心、7号爆得美麗、8号金錢遊戲。首选最近10场有效赛绩，前三7场；同场同跑道同途程8场有效记录。",
+        "本场12匹出赛马中，12匹有可核对赛前赛绩；其余资料未知。排序来自近期名次及同条件记录，并收缩小样本影响，不是胜率。细分样本少、班次及对手差异可能改变判断；临场退出或条件变化须重核。"
+      ],
+      "receipt": {
+        "meetingComplete": false,
+        "raceId": "2026-12-02-HV-9",
+        "day": "2026-12-02",
+        "course": "HV",
+        "courseName": "跑马地",
+        "raceNo": 9,
+        "issuedAt": "2026-11-30T15:59:07.700667Z",
+        "status": "pending",
+        "reason": "",
+        "pick": "HK_2024_K395",
+        "runners": [
+          {
+            "id": "HK_2024_K395",
+            "number": "2",
+            "name": "中國心",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2024_K368",
+            "number": "7",
+            "name": "爆得美麗",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2025_L402",
+            "number": "8",
+            "name": "金錢遊戲",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          }
+        ],
+        "pools": [
+          {
+            "type": "WIN",
+            "tickets": [
+              {
+                "combination": "2",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "7",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "PLA",
+            "tickets": [
+              {
+                "combination": "2",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "7",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QIN",
+            "tickets": [
+              {
+                "combination": "2,7",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "7,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QPL",
+            "tickets": [
+              {
+                "combination": "2,7",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "7,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          }
+        ],
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=9"
+      },
+      "selectionMarket": {
+        "raceId": "2026-12-02-HV-9",
+        "asOf": "2026-12-01T10:27:32.338823+00:00",
+        "offTime": "2026-12-02T22:50:00+08:00",
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=9",
+        "status": "available",
+        "pools": [
+          {
+            "type": "WIN",
+            "checkedAt": "2026-12-01T10:27:08.341134+00:00",
+            "sourceUpdatedAt": "2026-12-01T18:25:19.497+08:00",
+            "retained": false,
+            "stale": false,
+            "quotes": [
+              {
+                "combination": "1",
+                "value": "7.6",
+                "horses": [
+                  {
+                    "id": "HK_2024_K381",
+                    "number": "1",
+                    "name": "好實力"
+                  }
+                ]
+              },
+              {
+                "combination": "2",
+                "value": "13",
+                "horses": [
+                  {
+                    "id": "HK_2024_K395",
+                    "number": "2",
+                    "name": "中國心"
+                  }
+                ]
+              },
+              {
+                "combination": "3",
+                "value": "14",
+                "horses": [
+                  {
+                    "id": "HK_2022_H376",
+                    "number": "3",
+                    "name": "英駿飛駒"
+                  }
+                ]
+              },
+              {
+                "combination": "4",
+                "value": "4.3",
+                "horses": [
+                  {
+                    "id": "HK_2024_K131",
+                    "number": "4",
+                    "name": "盈好威楓"
+                  }
+                ]
+              },
+              {
+                "combination": "5",
+                "value": "9.8",
+                "horses": [
+                  {
+                    "id": "HK_2022_H219",
+                    "number": "5",
+                    "name": "快路"
+                  }
+                ]
+              },
+              {
+                "combination": "6",
+                "value": "10",
+                "horses": [
+                  {
+                    "id": "HK_2025_L109",
+                    "number": "6",
+                    "name": "川河耀駒"
+                  }
+                ]
+              },
+              {
+                "combination": "7",
+                "value": "14",
+                "horses": [
+                  {
+                    "id": "HK_2024_K368",
+                    "number": "7",
+                    "name": "爆得美麗"
+                  }
+                ]
+              },
+              {
+                "combination": "8",
+                "value": "5.5",
+                "horses": [
+                  {
+                    "id": "HK_2025_L402",
+                    "number": "8",
+                    "name": "金錢遊戲"
+                  }
+                ]
+              },
+              {
+                "combination": "9",
+                "value": "9.4",
+                "horses": [
+                  {
+                    "id": "HK_2025_L057",
+                    "number": "9",
+                    "name": "財富非凡"
+                  }
+                ]
+              },
+              {
+                "combination": "10",
+                "value": "14",
+                "horses": [
+                  {
+                    "id": "HK_2025_L384",
+                    "number": "10",
+                    "name": "傲聖"
+                  }
+                ]
+              },
+              {
+                "combination": "11",
+                "value": "30",
+                "horses": [
+                  {
+                    "id": "HK_2025_L410",
+                    "number": "11",
+                    "name": "縱橫天地"
+                  }
+                ]
+              },
+              {
+                "combination": "12",
+                "value": "20",
+                "horses": [
+                  {
+                    "id": "HK_2024_K357",
+                    "number": "12",
+                    "name": "傲視同群"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingPools": [],
+        "notes": [
+          "保存报价不是完整赔率路径；首次收录不是官方开盘价，不能据此推断资金流。"
+        ]
+      }
+    },
+    {
+      "domain": "racing",
+      "group": "2026-12-02",
+      "event": "2026-12-02-HV-5",
+      "identity": "2026-12-02-HV-5",
+      "stage": "pre",
+      "issuedAt": "2026-11-30T15:59:06.645686Z",
+      "kickoff": "2026-12-02T20:40:00+08:00",
+      "priority": 81.1606,
+      "reasons": [
+        "本场12/12匹具备马匹资料",
+        "首选独赢报价14倍（入选时核对，非原预测时赔率）",
+        "首选晨操资料可核对",
+        "香港赛马会报价时间 2026-12-01T18:25:39.643+08:00；原预测内容和时间保持不变"
+      ],
+      "summary": [
+        "本地赛前首选12号焦點；关注12号焦點、1号當家精彩、3号創寶駒。首选最近10场有效赛绩，前三4场；同场同跑道同途程8场有效记录。",
+        "本场12匹出赛马中，11匹有可核对赛前赛绩；其余资料未知。排序来自近期名次及同条件记录，并收缩小样本影响，不是胜率。细分样本少、班次及对手差异可能改变判断；临场退出或条件变化须重核。"
+      ],
+      "receipt": {
+        "meetingComplete": false,
+        "raceId": "2026-12-02-HV-5",
+        "day": "2026-12-02",
+        "course": "HV",
+        "courseName": "跑马地",
+        "raceNo": 5,
+        "issuedAt": "2026-11-30T15:59:06.645686Z",
+        "status": "pending",
+        "reason": "",
+        "pick": "HK_2022_H173",
+        "runners": [
+          {
+            "id": "HK_2022_H173",
+            "number": "12",
+            "name": "焦點",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2024_K322",
+            "number": "1",
+            "name": "當家精彩",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2025_L161",
+            "number": "3",
+            "name": "創寶駒",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          }
+        ],
+        "pools": [
+          {
+            "type": "WIN",
+            "tickets": [
+              {
+                "combination": "12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "PLA",
+            "tickets": [
+              {
+                "combination": "12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QIN",
+            "tickets": [
+              {
+                "combination": "1,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "3,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QPL",
+            "tickets": [
+              {
+                "combination": "1,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "3,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          }
+        ],
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=5"
+      },
+      "selectionMarket": {
+        "raceId": "2026-12-02-HV-5",
+        "asOf": "2026-12-01T10:27:32.338823+00:00",
+        "offTime": "2026-12-02T20:40:00+08:00",
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=5",
+        "status": "available",
+        "pools": [
+          {
+            "type": "WIN",
+            "checkedAt": "2026-12-01T10:27:08.326145+00:00",
+            "sourceUpdatedAt": "2026-12-01T18:25:39.643+08:00",
+            "retained": false,
+            "stale": false,
+            "quotes": [
+              {
+                "combination": "1",
+                "value": "14",
+                "horses": [
+                  {
+                    "id": "HK_2024_K322",
+                    "number": "1",
+                    "name": "當家精彩"
+                  }
+                ]
+              },
+              {
+                "combination": "2",
+                "value": "9.3",
+                "horses": [
+                  {
+                    "id": "HK_2023_J158",
+                    "number": "2",
+                    "name": "安康萬里"
+                  }
+                ]
+              },
+              {
+                "combination": "3",
+                "value": "3.1",
+                "horses": [
+                  {
+                    "id": "HK_2025_L161",
+                    "number": "3",
+                    "name": "創寶駒"
+                  }
+                ]
+              },
+              {
+                "combination": "4",
+                "value": "16",
+                "horses": [
+                  {
+                    "id": "HK_2026_M102",
+                    "number": "4",
+                    "name": "賽妙星"
+                  }
+                ]
+              },
+              {
+                "combination": "5",
+                "value": "33",
+                "horses": [
+                  {
+                    "id": "HK_2025_L424",
+                    "number": "5",
+                    "name": "電訊日進"
+                  }
+                ]
+              },
+              {
+                "combination": "6",
+                "value": "8.0",
+                "horses": [
+                  {
+                    "id": "HK_2026_M012",
+                    "number": "6",
+                    "name": "順勢而行"
+                  }
+                ]
+              },
+              {
+                "combination": "7",
+                "value": "5.1",
+                "horses": [
+                  {
+                    "id": "HK_2025_L174",
+                    "number": "7",
+                    "name": "鋼鐵安防"
+                  }
+                ]
+              },
+              {
+                "combination": "8",
+                "value": "17",
+                "horses": [
+                  {
+                    "id": "HK_2025_L063",
+                    "number": "8",
+                    "name": "鸚姿威鵡"
+                  }
+                ]
+              },
+              {
+                "combination": "9",
+                "value": "13",
+                "horses": [
+                  {
+                    "id": "HK_2025_L275",
+                    "number": "9",
+                    "name": "精彩勇將"
+                  }
+                ]
+              },
+              {
+                "combination": "10",
+                "value": "24",
+                "horses": [
+                  {
+                    "id": "HK_2025_L231",
+                    "number": "10",
+                    "name": "共同享樂"
+                  }
+                ]
+              },
+              {
+                "combination": "11",
+                "value": "15",
+                "horses": [
+                  {
+                    "id": "HK_2021_G192",
+                    "number": "11",
+                    "name": "大才"
+                  }
+                ]
+              },
+              {
+                "combination": "12",
+                "value": "14",
+                "horses": [
+                  {
+                    "id": "HK_2022_H173",
+                    "number": "12",
+                    "name": "焦點"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingPools": [],
+        "notes": [
+          "保存报价不是完整赔率路径；首次收录不是官方开盘价，不能据此推断资金流。"
+        ]
+      }
+    },
+    {
+      "domain": "racing",
+      "group": "2026-12-02",
+      "event": "2026-12-02-HV-1",
+      "identity": "2026-12-02-HV-1",
+      "stage": "pre",
+      "issuedAt": "2026-11-30T15:59:05.354997Z",
+      "kickoff": "2026-12-02T18:40:00+08:00",
+      "priority": 81.0816,
+      "reasons": [
+        "本场12/12匹具备马匹资料",
+        "首选独赢报价15倍（入选时核对，非原预测时赔率）",
+        "首选晨操资料可核对",
+        "香港赛马会报价时间 2026-12-01T18:25:49.563+08:00；原预测内容和时间保持不变"
+      ],
+      "summary": [
+        "本地赛前首选4号皇金合；关注4号皇金合、8号喆喆友福、10号精益大師。首选最近10场有效赛绩，前三4场；同场同跑道同途程3场有效记录。",
+        "本场12匹出赛马中，12匹有可核对赛前赛绩；其余资料未知。排序来自近期名次及同条件记录，并收缩小样本影响，不是胜率。细分样本少、班次及对手差异可能改变判断；临场退出或条件变化须重核。"
+      ],
+      "receipt": {
+        "meetingComplete": false,
+        "raceId": "2026-12-02-HV-1",
+        "day": "2026-12-02",
+        "course": "HV",
+        "courseName": "跑马地",
+        "raceNo": 1,
+        "issuedAt": "2026-11-30T15:59:05.354997Z",
+        "status": "pending",
+        "reason": "",
+        "pick": "HK_2024_K099",
+        "runners": [
+          {
+            "id": "HK_2024_K099",
+            "number": "4",
+            "name": "皇金合",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2023_J345",
+            "number": "8",
+            "name": "喆喆友福",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2022_H134",
+            "number": "10",
+            "name": "精益大師",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          }
+        ],
+        "pools": [
+          {
+            "type": "WIN",
+            "tickets": [
+              {
+                "combination": "4",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "10",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "PLA",
+            "tickets": [
+              {
+                "combination": "4",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "10",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QIN",
+            "tickets": [
+              {
+                "combination": "4,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "4,10",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "8,10",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QPL",
+            "tickets": [
+              {
+                "combination": "4,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "4,10",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "8,10",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          }
+        ],
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=1"
+      },
+      "selectionMarket": {
+        "raceId": "2026-12-02-HV-1",
+        "asOf": "2026-12-01T10:27:32.338823+00:00",
+        "offTime": "2026-12-02T18:40:00+08:00",
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=1",
+        "status": "available",
+        "pools": [
+          {
+            "type": "WIN",
+            "checkedAt": "2026-12-01T10:27:08.310502+00:00",
+            "sourceUpdatedAt": "2026-12-01T18:25:49.563+08:00",
+            "retained": false,
+            "stale": false,
+            "quotes": [
+              {
+                "combination": "1",
+                "value": "10",
+                "horses": [
+                  {
+                    "id": "HK_2025_L069",
+                    "number": "1",
+                    "name": "佳佳友"
+                  }
+                ]
+              },
+              {
+                "combination": "2",
+                "value": "28",
+                "horses": [
+                  {
+                    "id": "HK_2025_L101",
+                    "number": "2",
+                    "name": "領航多財"
+                  }
+                ]
+              },
+              {
+                "combination": "3",
+                "value": "8.1",
+                "horses": [
+                  {
+                    "id": "HK_2022_H208",
+                    "number": "3",
+                    "name": "萬眾開心"
+                  }
+                ]
+              },
+              {
+                "combination": "4",
+                "value": "15",
+                "horses": [
+                  {
+                    "id": "HK_2024_K099",
+                    "number": "4",
+                    "name": "皇金合"
+                  }
+                ]
+              },
+              {
+                "combination": "5",
+                "value": "18",
+                "horses": [
+                  {
+                    "id": "HK_2025_L136",
+                    "number": "5",
+                    "name": "悠然常勝"
+                  }
+                ]
+              },
+              {
+                "combination": "6",
+                "value": "10",
+                "horses": [
+                  {
+                    "id": "HK_2025_L235",
+                    "number": "6",
+                    "name": "喜樂之星"
+                  }
+                ]
+              },
+              {
+                "combination": "7",
+                "value": "13",
+                "horses": [
+                  {
+                    "id": "HK_2025_L072",
+                    "number": "7",
+                    "name": "海鑽石"
+                  }
+                ]
+              },
+              {
+                "combination": "8",
+                "value": "9.2",
+                "horses": [
+                  {
+                    "id": "HK_2023_J345",
+                    "number": "8",
+                    "name": "喆喆友福"
+                  }
+                ]
+              },
+              {
+                "combination": "9",
+                "value": "5.6",
+                "horses": [
+                  {
+                    "id": "HK_2025_L175",
+                    "number": "9",
+                    "name": "馬運高"
+                  }
+                ]
+              },
+              {
+                "combination": "10",
+                "value": "5.4",
+                "horses": [
+                  {
+                    "id": "HK_2022_H134",
+                    "number": "10",
+                    "name": "精益大師"
+                  }
+                ]
+              },
+              {
+                "combination": "11",
+                "value": "13",
+                "horses": [
+                  {
+                    "id": "HK_2023_J545",
+                    "number": "11",
+                    "name": "快樂寶寶"
+                  }
+                ]
+              },
+              {
+                "combination": "12",
+                "value": "8.0",
+                "horses": [
+                  {
+                    "id": "HK_2023_J482",
+                    "number": "12",
+                    "name": "千杯"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingPools": [],
+        "notes": [
+          "保存报价不是完整赔率路径；首次收录不是官方开盘价，不能据此推断资金流。"
+        ]
+      }
+    },
+    {
+      "domain": "racing",
+      "group": "2026-12-02",
+      "event": "2026-12-02-HV-8",
+      "identity": "2026-12-02-HV-8",
+      "stage": "pre",
+      "issuedAt": "2026-11-30T15:59:07.411983Z",
+      "kickoff": "2026-12-02T22:15:00+08:00",
+      "priority": 81.0188,
+      "reasons": [
+        "本场12/12匹具备马匹资料",
+        "首选独赢报价16倍（入选时核对，非原预测时赔率）",
+        "首选晨操资料可核对",
+        "香港赛马会报价时间 2026-12-01T18:25:45.820+08:00；原预测内容和时间保持不变"
+      ],
+      "summary": [
+        "本地赛前首选12号新力；关注12号新力、3号精彩駿將、2号馬達。首选最近10场有效赛绩，前三4场；同场同跑道同途程10场有效记录。",
+        "本场12匹出赛马中，10匹有可核对赛前赛绩；其余资料未知。排序来自近期名次及同条件记录，并收缩小样本影响，不是胜率。细分样本少、班次及对手差异可能改变判断；临场退出或条件变化须重核。"
+      ],
+      "receipt": {
+        "meetingComplete": false,
+        "raceId": "2026-12-02-HV-8",
+        "day": "2026-12-02",
+        "course": "HV",
+        "courseName": "跑马地",
+        "raceNo": 8,
+        "issuedAt": "2026-11-30T15:59:07.411983Z",
+        "status": "pending",
+        "reason": "",
+        "pick": "HK_2022_H325",
+        "runners": [
+          {
+            "id": "HK_2022_H325",
+            "number": "12",
+            "name": "新力",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2023_J417",
+            "number": "3",
+            "name": "精彩駿將",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2024_K165",
+            "number": "2",
+            "name": "馬達",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          }
+        ],
+        "pools": [
+          {
+            "type": "WIN",
+            "tickets": [
+              {
+                "combination": "12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "PLA",
+            "tickets": [
+              {
+                "combination": "12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QIN",
+            "tickets": [
+              {
+                "combination": "3,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2,3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QPL",
+            "tickets": [
+              {
+                "combination": "3,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2,12",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2,3",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          }
+        ],
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=8"
+      },
+      "selectionMarket": {
+        "raceId": "2026-12-02-HV-8",
+        "asOf": "2026-12-01T10:27:32.338823+00:00",
+        "offTime": "2026-12-02T22:15:00+08:00",
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=8",
+        "status": "available",
+        "pools": [
+          {
+            "type": "WIN",
+            "checkedAt": "2026-12-01T10:27:08.337404+00:00",
+            "sourceUpdatedAt": "2026-12-01T18:25:45.820+08:00",
+            "retained": false,
+            "stale": false,
+            "quotes": [
+              {
+                "combination": "1",
+                "value": "4.2",
+                "horses": [
+                  {
+                    "id": "HK_2025_L336",
+                    "number": "1",
+                    "name": "神鵰"
+                  }
+                ]
+              },
+              {
+                "combination": "2",
+                "value": "6.7",
+                "horses": [
+                  {
+                    "id": "HK_2024_K165",
+                    "number": "2",
+                    "name": "馬達"
+                  }
+                ]
+              },
+              {
+                "combination": "3",
+                "value": "9.8",
+                "horses": [
+                  {
+                    "id": "HK_2023_J417",
+                    "number": "3",
+                    "name": "精彩駿將"
+                  }
+                ]
+              },
+              {
+                "combination": "4",
+                "value": "6.0",
+                "horses": [
+                  {
+                    "id": "HK_2024_K352",
+                    "number": "4",
+                    "name": "乘數表"
+                  }
+                ]
+              },
+              {
+                "combination": "5",
+                "value": "14",
+                "horses": [
+                  {
+                    "id": "HK_2023_J303",
+                    "number": "5",
+                    "name": "得道猴王"
+                  }
+                ]
+              },
+              {
+                "combination": "6",
+                "value": "32",
+                "horses": [
+                  {
+                    "id": "HK_2025_L553",
+                    "number": "6",
+                    "name": "武明"
+                  }
+                ]
+              },
+              {
+                "combination": "7",
+                "value": "17",
+                "horses": [
+                  {
+                    "id": "HK_2023_J346",
+                    "number": "7",
+                    "name": "快活英雄"
+                  }
+                ]
+              },
+              {
+                "combination": "8",
+                "value": "21",
+                "horses": [
+                  {
+                    "id": "HK_2025_L469",
+                    "number": "8",
+                    "name": "天賦之才"
+                  }
+                ]
+              },
+              {
+                "combination": "9",
+                "value": "12",
+                "horses": [
+                  {
+                    "id": "HK_2026_M157",
+                    "number": "9",
+                    "name": "香港心"
+                  }
+                ]
+              },
+              {
+                "combination": "10",
+                "value": "15",
+                "horses": [
+                  {
+                    "id": "HK_2025_L414",
+                    "number": "10",
+                    "name": "輝煌猛將"
+                  }
+                ]
+              },
+              {
+                "combination": "11",
+                "value": "6.7",
+                "horses": [
+                  {
+                    "id": "HK_2024_K314",
+                    "number": "11",
+                    "name": "首飾悟空"
+                  }
+                ]
+              },
+              {
+                "combination": "12",
+                "value": "16",
+                "horses": [
+                  {
+                    "id": "HK_2022_H325",
+                    "number": "12",
+                    "name": "新力"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingPools": [],
+        "notes": [
+          "保存报价不是完整赔率路径；首次收录不是官方开盘价，不能据此推断资金流。"
+        ]
+      }
+    },
+    {
+      "domain": "racing",
+      "group": "2026-12-02",
+      "event": "2026-12-02-HV-2",
+      "identity": "2026-12-02-HV-2",
+      "stage": "pre",
+      "issuedAt": "2026-11-30T15:59:05.767596Z",
+      "kickoff": "2026-12-02T19:10:00+08:00",
+      "priority": 80.6286,
+      "reasons": [
+        "本场12/12匹具备马匹资料",
+        "首选独赢报价26倍（入选时核对，非原预测时赔率）",
+        "首选晨操资料可核对",
+        "香港赛马会报价时间 2026-12-01T18:25:07.757+08:00；原预测内容和时间保持不变"
+      ],
+      "summary": [
+        "本地赛前首选2号連連好運；关注2号連連好運、5号型到爆、6号發財金戈。首选最近10场有效赛绩，前三3场；同场同跑道同途程1场有效记录。",
+        "本场12匹出赛马中，12匹有可核对赛前赛绩；其余资料未知。排序来自近期名次及同条件记录，并收缩小样本影响，不是胜率。细分样本少、班次及对手差异可能改变判断；临场退出或条件变化须重核。"
+      ],
+      "receipt": {
+        "meetingComplete": false,
+        "raceId": "2026-12-02-HV-2",
+        "day": "2026-12-02",
+        "course": "HV",
+        "courseName": "跑马地",
+        "raceNo": 2,
+        "issuedAt": "2026-11-30T15:59:05.767596Z",
+        "status": "pending",
+        "reason": "",
+        "pick": "HK_2024_K500",
+        "runners": [
+          {
+            "id": "HK_2024_K500",
+            "number": "2",
+            "name": "連連好運",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2021_H011",
+            "number": "5",
+            "name": "型到爆",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2024_K457",
+            "number": "6",
+            "name": "發財金戈",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          }
+        ],
+        "pools": [
+          {
+            "type": "WIN",
+            "tickets": [
+              {
+                "combination": "2",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "6",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "PLA",
+            "tickets": [
+              {
+                "combination": "2",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "6",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QIN",
+            "tickets": [
+              {
+                "combination": "2,5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2,6",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "5,6",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QPL",
+            "tickets": [
+              {
+                "combination": "2,5",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2,6",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "5,6",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          }
+        ],
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=2"
+      },
+      "selectionMarket": {
+        "raceId": "2026-12-02-HV-2",
+        "asOf": "2026-12-01T10:27:32.338823+00:00",
+        "offTime": "2026-12-02T19:10:00+08:00",
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=2",
+        "status": "available",
+        "pools": [
+          {
+            "type": "WIN",
+            "checkedAt": "2026-12-01T10:27:08.314704+00:00",
+            "sourceUpdatedAt": "2026-12-01T18:25:07.757+08:00",
+            "retained": false,
+            "stale": false,
+            "quotes": [
+              {
+                "combination": "1",
+                "value": "38",
+                "horses": [
+                  {
+                    "id": "HK_2023_J169",
+                    "number": "1",
+                    "name": "無極勇將"
+                  }
+                ]
+              },
+              {
+                "combination": "2",
+                "value": "26",
+                "horses": [
+                  {
+                    "id": "HK_2024_K500",
+                    "number": "2",
+                    "name": "連連好運"
+                  }
+                ]
+              },
+              {
+                "combination": "3",
+                "value": "26",
+                "horses": [
+                  {
+                    "id": "HK_2023_J182",
+                    "number": "3",
+                    "name": "齊歡最樂"
+                  }
+                ]
+              },
+              {
+                "combination": "4",
+                "value": "16",
+                "horses": [
+                  {
+                    "id": "HK_2022_H087",
+                    "number": "4",
+                    "name": "獎星"
+                  }
+                ]
+              },
+              {
+                "combination": "5",
+                "value": "14",
+                "horses": [
+                  {
+                    "id": "HK_2021_H011",
+                    "number": "5",
+                    "name": "型到爆"
+                  }
+                ]
+              },
+              {
+                "combination": "6",
+                "value": "1.8",
+                "horses": [
+                  {
+                    "id": "HK_2024_K457",
+                    "number": "6",
+                    "name": "發財金戈"
+                  }
+                ]
+              },
+              {
+                "combination": "7",
+                "value": "36",
+                "horses": [
+                  {
+                    "id": "HK_2024_K336",
+                    "number": "7",
+                    "name": "一風雲"
+                  }
+                ]
+              },
+              {
+                "combination": "8",
+                "value": "10",
+                "horses": [
+                  {
+                    "id": "HK_2024_K464",
+                    "number": "8",
+                    "name": "競駿勇士"
+                  }
+                ]
+              },
+              {
+                "combination": "9",
+                "value": "6.6",
+                "horses": [
+                  {
+                    "id": "HK_2023_J037",
+                    "number": "9",
+                    "name": "銳一"
+                  }
+                ]
+              },
+              {
+                "combination": "10",
+                "value": "33",
+                "horses": [
+                  {
+                    "id": "HK_2024_K120",
+                    "number": "10",
+                    "name": "揚威四海"
+                  }
+                ]
+              },
+              {
+                "combination": "11",
+                "value": "20",
+                "horses": [
+                  {
+                    "id": "HK_2021_G312",
+                    "number": "11",
+                    "name": "架勢奇爸"
+                  }
+                ]
+              },
+              {
+                "combination": "12",
+                "value": "14",
+                "horses": [
+                  {
+                    "id": "HK_2022_H419",
+                    "number": "12",
+                    "name": "威威父子"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingPools": [],
+        "notes": [
+          "保存报价不是完整赔率路径；首次收录不是官方开盘价，不能据此推断资金流。"
+        ]
+      }
+    }
+  ],
+  "races": [
+    {
+      "raceId": "2026-12-02-HV-1",
+      "originalIssuedAt": "2026-11-30T15:59:05.354997+00:00",
+      "originalHasWinQuotes": false,
+      "coverage": {
+        "available": 12,
+        "total": 12
+      },
+      "activeEntries": [
+        {
+          "id": "HK_2025_L069",
+          "number": "1"
+        },
+        {
+          "id": "HK_2025_L101",
+          "number": "2"
+        },
+        {
+          "id": "HK_2022_H208",
+          "number": "3"
+        },
+        {
+          "id": "HK_2024_K099",
+          "number": "4"
+        },
+        {
+          "id": "HK_2025_L136",
+          "number": "5"
+        },
+        {
+          "id": "HK_2025_L235",
+          "number": "6"
+        },
+        {
+          "id": "HK_2025_L072",
+          "number": "7"
+        },
+        {
+          "id": "HK_2023_J345",
+          "number": "8"
+        },
+        {
+          "id": "HK_2025_L175",
+          "number": "9"
+        },
+        {
+          "id": "HK_2022_H134",
+          "number": "10"
+        },
+        {
+          "id": "HK_2023_J545",
+          "number": "11"
+        },
+        {
+          "id": "HK_2023_J482",
+          "number": "12"
+        }
+      ],
+      "currentWinPool": {
+        "type": "WIN",
+        "status": "START_SELL",
+        "sellStatus": "START_SELL",
+        "sourceUpdatedAt": "2026-12-01T18:25:49.563+08:00",
+        "checkedAt": "2026-12-01T10:27:08.310502+00:00",
+        "quotes": [
+          {
+            "combination": "1",
+            "value": "10",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "11",
+            "favourite": false
+          },
+          {
+            "combination": "2",
+            "value": "28",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "27",
+            "favourite": false
+          },
+          {
+            "combination": "3",
+            "value": "8.1",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "8.2",
+            "favourite": false
+          },
+          {
+            "combination": "4",
+            "value": "15",
+            "first": "6.3",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "16",
+            "favourite": false
+          },
+          {
+            "combination": "5",
+            "value": "18",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "19",
+            "favourite": false
+          },
+          {
+            "combination": "6",
+            "value": "10",
+            "first": "2.3",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "11",
+            "favourite": false
+          },
+          {
+            "combination": "7",
+            "value": "13",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "12",
+            "favourite": false
+          },
+          {
+            "combination": "8",
+            "value": "9.2",
+            "first": "2.3",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "9.1",
+            "favourite": false
+          },
+          {
+            "combination": "9",
+            "value": "5.6",
+            "first": "4.7",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "5.5",
+            "favourite": false
+          },
+          {
+            "combination": "10",
+            "value": "5.4",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "5.5",
+            "favourite": true
+          },
+          {
+            "combination": "11",
+            "value": "13",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "12",
+            "favourite": false
+          },
+          {
+            "combination": "12",
+            "value": "8.0",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.172743+00:00",
+            "previous": "7.9",
+            "favourite": false
+          }
+        ],
+        "quoteRetained": false
+      }
+    },
+    {
+      "raceId": "2026-12-02-HV-2",
+      "originalIssuedAt": "2026-11-30T15:59:05.767596+00:00",
+      "originalHasWinQuotes": false,
+      "coverage": {
+        "available": 12,
+        "total": 12
+      },
+      "activeEntries": [
+        {
+          "id": "HK_2023_J169",
+          "number": "1"
+        },
+        {
+          "id": "HK_2024_K500",
+          "number": "2"
+        },
+        {
+          "id": "HK_2023_J182",
+          "number": "3"
+        },
+        {
+          "id": "HK_2022_H087",
+          "number": "4"
+        },
+        {
+          "id": "HK_2021_H011",
+          "number": "5"
+        },
+        {
+          "id": "HK_2024_K457",
+          "number": "6"
+        },
+        {
+          "id": "HK_2024_K336",
+          "number": "7"
+        },
+        {
+          "id": "HK_2024_K464",
+          "number": "8"
+        },
+        {
+          "id": "HK_2023_J037",
+          "number": "9"
+        },
+        {
+          "id": "HK_2024_K120",
+          "number": "10"
+        },
+        {
+          "id": "HK_2021_G312",
+          "number": "11"
+        },
+        {
+          "id": "HK_2022_H419",
+          "number": "12"
+        }
+      ],
+      "currentWinPool": {
+        "type": "WIN",
+        "status": "START_SELL",
+        "sellStatus": "START_SELL",
+        "sourceUpdatedAt": "2026-12-01T18:25:07.757+08:00",
+        "checkedAt": "2026-12-01T10:27:08.314704+00:00",
+        "quotes": [
+          {
+            "combination": "1",
+            "value": "38",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "37",
+            "favourite": false
+          },
+          {
+            "combination": "2",
+            "value": "26",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "25",
+            "favourite": false
+          },
+          {
+            "combination": "3",
+            "value": "26",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "27",
+            "favourite": false
+          },
+          {
+            "combination": "4",
+            "value": "16",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "17",
+            "favourite": false
+          },
+          {
+            "combination": "5",
+            "value": "14",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "15",
+            "favourite": false
+          },
+          {
+            "combination": "6",
+            "value": "1.8",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "1.7",
+            "favourite": true
+          },
+          {
+            "combination": "7",
+            "value": "36",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "35",
+            "favourite": false
+          },
+          {
+            "combination": "8",
+            "value": "10",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "11",
+            "favourite": false
+          },
+          {
+            "combination": "9",
+            "value": "6.6",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "6.7",
+            "favourite": false
+          },
+          {
+            "combination": "10",
+            "value": "33",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "34",
+            "favourite": false
+          },
+          {
+            "combination": "11",
+            "value": "20",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "21",
+            "favourite": false
+          },
+          {
+            "combination": "12",
+            "value": "14",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.176674+00:00",
+            "previous": "15",
+            "favourite": false
+          }
+        ],
+        "quoteRetained": false
+      }
+    },
+    {
+      "raceId": "2026-12-02-HV-3",
+      "originalIssuedAt": "2026-11-30T15:59:06.014710+00:00",
+      "originalHasWinQuotes": false,
+      "coverage": {
+        "available": 12,
+        "total": 12
+      },
+      "activeEntries": [
+        {
+          "id": "HK_2024_K064",
+          "number": "1"
+        },
+        {
+          "id": "HK_2024_K512",
+          "number": "2"
+        },
+        {
+          "id": "HK_2023_J217",
+          "number": "3"
+        },
+        {
+          "id": "HK_2025_L249",
+          "number": "4"
+        },
+        {
+          "id": "HK_2022_H317",
+          "number": "5"
+        },
+        {
+          "id": "HK_2026_M078",
+          "number": "6"
+        },
+        {
+          "id": "HK_2025_L497",
+          "number": "7"
+        },
+        {
+          "id": "HK_2025_L448",
+          "number": "8"
+        },
+        {
+          "id": "HK_2025_L400",
+          "number": "9"
+        },
+        {
+          "id": "HK_2025_L199",
+          "number": "10"
+        },
+        {
+          "id": "HK_2025_L296",
+          "number": "11"
+        },
+        {
+          "id": "HK_2024_K017",
+          "number": "12"
+        }
+      ],
+      "currentWinPool": {
+        "type": "WIN",
+        "status": "START_SELL",
+        "sellStatus": "START_SELL",
+        "sourceUpdatedAt": "2026-12-01T18:25:24.273+08:00",
+        "checkedAt": "2026-12-01T10:27:08.318588+00:00",
+        "quotes": [
+          {
+            "combination": "1",
+            "value": "4.1",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "4.0",
+            "favourite": false
+          },
+          {
+            "combination": "2",
+            "value": "16",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "15",
+            "favourite": false
+          },
+          {
+            "combination": "3",
+            "value": "24",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "23",
+            "favourite": false
+          },
+          {
+            "combination": "4",
+            "value": "8.2",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "8.3",
+            "favourite": false
+          },
+          {
+            "combination": "5",
+            "value": "6.6",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "6.5",
+            "favourite": false
+          },
+          {
+            "combination": "6",
+            "value": "15",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "14",
+            "favourite": false
+          },
+          {
+            "combination": "7",
+            "value": "17",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "16",
+            "favourite": false
+          },
+          {
+            "combination": "8",
+            "value": "4.0",
+            "first": "1.0",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "3.9",
+            "favourite": true
+          },
+          {
+            "combination": "9",
+            "value": "35",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "38",
+            "favourite": false
+          },
+          {
+            "combination": "10",
+            "value": "17",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "18",
+            "favourite": false
+          },
+          {
+            "combination": "11",
+            "value": "16",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "17",
+            "favourite": false
+          },
+          {
+            "combination": "12",
+            "value": "13",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.180146+00:00",
+            "previous": "14",
+            "favourite": false
+          }
+        ],
+        "quoteRetained": false
+      }
+    },
+    {
+      "raceId": "2026-12-02-HV-4",
+      "originalIssuedAt": "2026-11-30T15:59:06.360333+00:00",
+      "originalHasWinQuotes": false,
+      "coverage": {
+        "available": 12,
+        "total": 12
+      },
+      "activeEntries": [
+        {
+          "id": "HK_2022_H382",
+          "number": "1"
+        },
+        {
+          "id": "HK_2025_L185",
+          "number": "2"
+        },
+        {
+          "id": "HK_2025_L125",
+          "number": "3"
+        },
+        {
+          "id": "HK_2024_K178",
+          "number": "4"
+        },
+        {
+          "id": "HK_2024_K093",
+          "number": "5"
+        },
+        {
+          "id": "HK_2023_J536",
+          "number": "6"
+        },
+        {
+          "id": "HK_2021_G476",
+          "number": "7"
+        },
+        {
+          "id": "HK_2023_J463",
+          "number": "8"
+        },
+        {
+          "id": "HK_2023_J098",
+          "number": "9"
+        },
+        {
+          "id": "HK_2022_H168",
+          "number": "10"
+        },
+        {
+          "id": "HK_2025_L241",
+          "number": "11"
+        },
+        {
+          "id": "HK_2025_L211",
+          "number": "12"
+        }
+      ],
+      "currentWinPool": {
+        "type": "WIN",
+        "status": "START_SELL",
+        "sellStatus": "START_SELL",
+        "sourceUpdatedAt": "2026-12-01T18:25:28.907+08:00",
+        "checkedAt": "2026-12-01T10:27:08.322336+00:00",
+        "quotes": [
+          {
+            "combination": "1",
+            "value": "16",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "17",
+            "favourite": false
+          },
+          {
+            "combination": "2",
+            "value": "6.4",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "6.3",
+            "favourite": false
+          },
+          {
+            "combination": "3",
+            "value": "12",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "13",
+            "favourite": false
+          },
+          {
+            "combination": "4",
+            "value": "13",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "14",
+            "favourite": false
+          },
+          {
+            "combination": "5",
+            "value": "30",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "31",
+            "favourite": false
+          },
+          {
+            "combination": "6",
+            "value": "7.3",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "7.4",
+            "favourite": false
+          },
+          {
+            "combination": "7",
+            "value": "11",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "12",
+            "favourite": false
+          },
+          {
+            "combination": "8",
+            "value": "3.8",
+            "first": "1.0",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "3.9",
+            "favourite": true
+          },
+          {
+            "combination": "9",
+            "value": "8.9",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "8.8",
+            "favourite": false
+          },
+          {
+            "combination": "10",
+            "value": "13",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "12",
+            "favourite": false
+          },
+          {
+            "combination": "11",
+            "value": "23",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "24",
+            "favourite": false
+          },
+          {
+            "combination": "12",
+            "value": "10",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.183668+00:00",
+            "previous": "9.9",
+            "favourite": false
+          }
+        ],
+        "quoteRetained": false
+      }
+    },
+    {
+      "raceId": "2026-12-02-HV-5",
+      "originalIssuedAt": "2026-11-30T15:59:06.645686+00:00",
+      "originalHasWinQuotes": false,
+      "coverage": {
+        "available": 12,
+        "total": 12
+      },
+      "activeEntries": [
+        {
+          "id": "HK_2024_K322",
+          "number": "1"
+        },
+        {
+          "id": "HK_2023_J158",
+          "number": "2"
+        },
+        {
+          "id": "HK_2025_L161",
+          "number": "3"
+        },
+        {
+          "id": "HK_2026_M102",
+          "number": "4"
+        },
+        {
+          "id": "HK_2025_L424",
+          "number": "5"
+        },
+        {
+          "id": "HK_2026_M012",
+          "number": "6"
+        },
+        {
+          "id": "HK_2025_L174",
+          "number": "7"
+        },
+        {
+          "id": "HK_2025_L063",
+          "number": "8"
+        },
+        {
+          "id": "HK_2025_L275",
+          "number": "9"
+        },
+        {
+          "id": "HK_2025_L231",
+          "number": "10"
+        },
+        {
+          "id": "HK_2021_G192",
+          "number": "11"
+        },
+        {
+          "id": "HK_2022_H173",
+          "number": "12"
+        }
+      ],
+      "currentWinPool": {
+        "type": "WIN",
+        "status": "START_SELL",
+        "sellStatus": "START_SELL",
+        "sourceUpdatedAt": "2026-12-01T18:25:39.643+08:00",
+        "checkedAt": "2026-12-01T10:27:08.326145+00:00",
+        "quotes": [
+          {
+            "combination": "1",
+            "value": "14",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "13",
+            "favourite": false
+          },
+          {
+            "combination": "2",
+            "value": "9.3",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "9.2",
+            "favourite": false
+          },
+          {
+            "combination": "3",
+            "value": "3.1",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "3.0",
+            "favourite": true
+          },
+          {
+            "combination": "4",
+            "value": "16",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "15",
+            "favourite": false
+          },
+          {
+            "combination": "5",
+            "value": "33",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "32",
+            "favourite": false
+          },
+          {
+            "combination": "6",
+            "value": "8.0",
+            "first": "9.5",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "8.6",
+            "favourite": false
+          },
+          {
+            "combination": "7",
+            "value": "5.1",
+            "first": "1.6",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "5.0",
+            "favourite": false
+          },
+          {
+            "combination": "8",
+            "value": "17",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "16",
+            "favourite": false
+          },
+          {
+            "combination": "9",
+            "value": "13",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "12",
+            "favourite": false
+          },
+          {
+            "combination": "10",
+            "value": "24",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "26",
+            "favourite": false
+          },
+          {
+            "combination": "11",
+            "value": "15",
+            "first": "2.1",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "14",
+            "favourite": false
+          },
+          {
+            "combination": "12",
+            "value": "14",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.187058+00:00",
+            "previous": "13",
+            "favourite": false
+          }
+        ],
+        "quoteRetained": false
+      }
+    },
+    {
+      "raceId": "2026-12-02-HV-6",
+      "originalIssuedAt": "2026-11-30T15:59:06.932337+00:00",
+      "originalHasWinQuotes": false,
+      "coverage": {
+        "available": 12,
+        "total": 12
+      },
+      "activeEntries": [
+        {
+          "id": "HK_2023_J511",
+          "number": "1"
+        },
+        {
+          "id": "HK_2025_L027",
+          "number": "2"
+        },
+        {
+          "id": "HK_2026_M007",
+          "number": "3"
+        },
+        {
+          "id": "HK_2025_L068",
+          "number": "4"
+        },
+        {
+          "id": "HK_2023_J393",
+          "number": "5"
+        },
+        {
+          "id": "HK_2022_H321",
+          "number": "6"
+        },
+        {
+          "id": "HK_2025_L115",
+          "number": "7"
+        },
+        {
+          "id": "HK_2025_L208",
+          "number": "8"
+        },
+        {
+          "id": "HK_2024_K391",
+          "number": "9"
+        },
+        {
+          "id": "HK_2025_L177",
+          "number": "10"
+        },
+        {
+          "id": "HK_2022_H407",
+          "number": "11"
+        },
+        {
+          "id": "HK_2023_J187",
+          "number": "12"
+        }
+      ],
+      "currentWinPool": {
+        "type": "WIN",
+        "status": "START_SELL",
+        "sellStatus": "START_SELL",
+        "sourceUpdatedAt": "2026-12-01T18:25:40.227+08:00",
+        "checkedAt": "2026-12-01T10:27:08.329904+00:00",
+        "quotes": [
+          {
+            "combination": "1",
+            "value": "17",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "16",
+            "favourite": false
+          },
+          {
+            "combination": "2",
+            "value": "25",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "26",
+            "favourite": false
+          },
+          {
+            "combination": "3",
+            "value": "11",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "12",
+            "favourite": false
+          },
+          {
+            "combination": "4",
+            "value": "9.5",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "9.6",
+            "favourite": false
+          },
+          {
+            "combination": "5",
+            "value": "13",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "14",
+            "favourite": false
+          },
+          {
+            "combination": "6",
+            "value": "15",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "16",
+            "favourite": false
+          },
+          {
+            "combination": "7",
+            "value": "3.4",
+            "first": "1.2",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "3.5",
+            "favourite": true
+          },
+          {
+            "combination": "8",
+            "value": "9.5",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "9.4",
+            "favourite": false
+          },
+          {
+            "combination": "9",
+            "value": "15",
+            "first": "2.5",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "16",
+            "favourite": false
+          },
+          {
+            "combination": "10",
+            "value": "8.8",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "8.7",
+            "favourite": false
+          },
+          {
+            "combination": "11",
+            "value": "14",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "13",
+            "favourite": false
+          },
+          {
+            "combination": "12",
+            "value": "7.0",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.190275+00:00",
+            "previous": "7.2",
+            "favourite": false
+          }
+        ],
+        "quoteRetained": false
+      }
+    },
+    {
+      "raceId": "2026-12-02-HV-7",
+      "originalIssuedAt": "2026-11-30T15:59:07.160373+00:00",
+      "originalHasWinQuotes": false,
+      "coverage": {
+        "available": 12,
+        "total": 12
+      },
+      "activeEntries": [
+        {
+          "id": "HK_2024_K010",
+          "number": "1"
+        },
+        {
+          "id": "HK_2026_M112",
+          "number": "2"
+        },
+        {
+          "id": "HK_2025_L041",
+          "number": "3"
+        },
+        {
+          "id": "HK_2024_K310",
+          "number": "4"
+        },
+        {
+          "id": "HK_2025_L518",
+          "number": "5"
+        },
+        {
+          "id": "HK_2026_M054",
+          "number": "6"
+        },
+        {
+          "id": "HK_2026_M026",
+          "number": "7"
+        },
+        {
+          "id": "HK_2025_L470",
+          "number": "8"
+        },
+        {
+          "id": "HK_2025_L075",
+          "number": "9"
+        },
+        {
+          "id": "HK_2022_H241",
+          "number": "10"
+        },
+        {
+          "id": "HK_2025_L552",
+          "number": "11"
+        },
+        {
+          "id": "HK_2022_H405",
+          "number": "12"
+        }
+      ],
+      "currentWinPool": {
+        "type": "WIN",
+        "status": "START_SELL",
+        "sellStatus": "START_SELL",
+        "sourceUpdatedAt": "2026-12-01T18:25:22.230+08:00",
+        "checkedAt": "2026-12-01T10:27:08.333634+00:00",
+        "quotes": [
+          {
+            "combination": "1",
+            "value": "9.3",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "9.2",
+            "favourite": false
+          },
+          {
+            "combination": "2",
+            "value": "13",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "14",
+            "favourite": false
+          },
+          {
+            "combination": "3",
+            "value": "6.6",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "6.5",
+            "favourite": false
+          },
+          {
+            "combination": "4",
+            "value": "11",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "12",
+            "favourite": false
+          },
+          {
+            "combination": "5",
+            "value": "7.1",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "7.0",
+            "favourite": false
+          },
+          {
+            "combination": "6",
+            "value": "10",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "9.9",
+            "favourite": false
+          },
+          {
+            "combination": "7",
+            "value": "15",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "17",
+            "favourite": false
+          },
+          {
+            "combination": "8",
+            "value": "27",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "26",
+            "favourite": false
+          },
+          {
+            "combination": "9",
+            "value": "8.0",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "7.9",
+            "favourite": false
+          },
+          {
+            "combination": "10",
+            "value": "6.2",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "6.3",
+            "favourite": true
+          },
+          {
+            "combination": "11",
+            "value": "26",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "27",
+            "favourite": false
+          },
+          {
+            "combination": "12",
+            "value": "7.9",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.193057+00:00",
+            "previous": "7.8",
+            "favourite": false
+          }
+        ],
+        "quoteRetained": false
+      }
+    },
+    {
+      "raceId": "2026-12-02-HV-8",
+      "originalIssuedAt": "2026-11-30T15:59:07.411983+00:00",
+      "originalHasWinQuotes": false,
+      "coverage": {
+        "available": 12,
+        "total": 12
+      },
+      "activeEntries": [
+        {
+          "id": "HK_2025_L336",
+          "number": "1"
+        },
+        {
+          "id": "HK_2024_K165",
+          "number": "2"
+        },
+        {
+          "id": "HK_2023_J417",
+          "number": "3"
+        },
+        {
+          "id": "HK_2024_K352",
+          "number": "4"
+        },
+        {
+          "id": "HK_2023_J303",
+          "number": "5"
+        },
+        {
+          "id": "HK_2025_L553",
+          "number": "6"
+        },
+        {
+          "id": "HK_2023_J346",
+          "number": "7"
+        },
+        {
+          "id": "HK_2025_L469",
+          "number": "8"
+        },
+        {
+          "id": "HK_2026_M157",
+          "number": "9"
+        },
+        {
+          "id": "HK_2025_L414",
+          "number": "10"
+        },
+        {
+          "id": "HK_2024_K314",
+          "number": "11"
+        },
+        {
+          "id": "HK_2022_H325",
+          "number": "12"
+        }
+      ],
+      "currentWinPool": {
+        "type": "WIN",
+        "status": "START_SELL",
+        "sellStatus": "START_SELL",
+        "sourceUpdatedAt": "2026-12-01T18:25:45.820+08:00",
+        "checkedAt": "2026-12-01T10:27:08.337404+00:00",
+        "quotes": [
+          {
+            "combination": "1",
+            "value": "4.2",
+            "first": "2.5",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "4.1",
+            "favourite": true
+          },
+          {
+            "combination": "2",
+            "value": "6.7",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "6.6",
+            "favourite": false
+          },
+          {
+            "combination": "3",
+            "value": "9.8",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "9.7",
+            "favourite": false
+          },
+          {
+            "combination": "4",
+            "value": "6.0",
+            "first": "4.9",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "6.2",
+            "favourite": false
+          },
+          {
+            "combination": "5",
+            "value": "14",
+            "first": "2.5",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "13",
+            "favourite": false
+          },
+          {
+            "combination": "6",
+            "value": "32",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "31",
+            "favourite": false
+          },
+          {
+            "combination": "7",
+            "value": "17",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "18",
+            "favourite": false
+          },
+          {
+            "combination": "8",
+            "value": "21",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "20",
+            "favourite": false
+          },
+          {
+            "combination": "9",
+            "value": "12",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "13",
+            "favourite": false
+          },
+          {
+            "combination": "10",
+            "value": "15",
+            "first": "4.9",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "14",
+            "favourite": false
+          },
+          {
+            "combination": "11",
+            "value": "6.7",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "6.6",
+            "favourite": false
+          },
+          {
+            "combination": "12",
+            "value": "16",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.196512+00:00",
+            "previous": "15",
+            "favourite": false
+          }
+        ],
+        "quoteRetained": false
+      }
+    },
+    {
+      "raceId": "2026-12-02-HV-9",
+      "originalIssuedAt": "2026-11-30T15:59:07.700667+00:00",
+      "originalHasWinQuotes": false,
+      "coverage": {
+        "available": 12,
+        "total": 12
+      },
+      "activeEntries": [
+        {
+          "id": "HK_2024_K381",
+          "number": "1"
+        },
+        {
+          "id": "HK_2024_K395",
+          "number": "2"
+        },
+        {
+          "id": "HK_2022_H376",
+          "number": "3"
+        },
+        {
+          "id": "HK_2024_K131",
+          "number": "4"
+        },
+        {
+          "id": "HK_2022_H219",
+          "number": "5"
+        },
+        {
+          "id": "HK_2025_L109",
+          "number": "6"
+        },
+        {
+          "id": "HK_2024_K368",
+          "number": "7"
+        },
+        {
+          "id": "HK_2025_L402",
+          "number": "8"
+        },
+        {
+          "id": "HK_2025_L057",
+          "number": "9"
+        },
+        {
+          "id": "HK_2025_L384",
+          "number": "10"
+        },
+        {
+          "id": "HK_2025_L410",
+          "number": "11"
+        },
+        {
+          "id": "HK_2024_K357",
+          "number": "12"
+        }
+      ],
+      "currentWinPool": {
+        "type": "WIN",
+        "status": "START_SELL",
+        "sellStatus": "START_SELL",
+        "sourceUpdatedAt": "2026-12-01T18:25:19.497+08:00",
+        "checkedAt": "2026-12-01T10:27:08.341134+00:00",
+        "quotes": [
+          {
+            "combination": "1",
+            "value": "7.6",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "7.7",
+            "favourite": false
+          },
+          {
+            "combination": "2",
+            "value": "13",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "14",
+            "favourite": false
+          },
+          {
+            "combination": "3",
+            "value": "14",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "15",
+            "favourite": false
+          },
+          {
+            "combination": "4",
+            "value": "4.3",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "4.2",
+            "favourite": true
+          },
+          {
+            "combination": "5",
+            "value": "9.8",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "9.7",
+            "favourite": false
+          },
+          {
+            "combination": "6",
+            "value": "10",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "9.9",
+            "favourite": false
+          },
+          {
+            "combination": "7",
+            "value": "14",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "15",
+            "favourite": false
+          },
+          {
+            "combination": "8",
+            "value": "5.5",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "5.4",
+            "favourite": false
+          },
+          {
+            "combination": "9",
+            "value": "9.4",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "9.3",
+            "favourite": false
+          },
+          {
+            "combination": "10",
+            "value": "14",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "13",
+            "favourite": false
+          },
+          {
+            "combination": "11",
+            "value": "30",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "36",
+            "favourite": false
+          },
+          {
+            "combination": "12",
+            "value": "20",
+            "first": "999",
+            "firstAt": "2026-12-01T04:02:55.199954+00:00",
+            "previous": "19",
+            "favourite": false
+          }
+        ],
+        "quoteRetained": false
+      }
+    }
+  ]
+}

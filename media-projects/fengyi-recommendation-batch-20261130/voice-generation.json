@@ -1,0 +1,38 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+  "revision": "5d83992436eae1d760afd27aff78a71d676296fc",
+  "paidCalls": 0,
+  "entries": [
+    {
+      "text": "今晚买切尔西啊。",
+      "file": "voice-cache/63c2a290aee51d7187ef.wav",
+      "seconds": 1.68,
+      "generationSeconds": 38.09
+    },
+    {
+      "text": "切尔西让水晶宫半球啊。",
+      "file": "voice-cache/271546e1a7f686be498f.wav",
+      "seconds": 2.08,
+      "generationSeconds": 22.76
+    },
+    {
+      "text": "今晚买利兹联啊。",
+      "file": "voice-cache/c719edd3cbf7463a9503.wav",
+      "seconds": 1.52,
+      "generationSeconds": 9.61
+    },
+    {
+      "text": "曼城让利兹联半球啊。",
+      "file": "voice-cache/59ce8f17e005477fdda6.wav",
+      "seconds": 1.92,
+      "generationSeconds": 10.85
+    },
+    {
+      "text": "曼城从让一球半，退到半球啊。",
+      "file": "voice-cache/03c612e6ef9b1ae00ddb.wav",
+      "seconds": 2.72,
+      "generationSeconds": 16.11
+    }
+  ],
+  "complete": true
+}

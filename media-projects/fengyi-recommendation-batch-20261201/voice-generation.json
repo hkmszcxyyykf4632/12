@@ -1,0 +1,50 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+  "revision": "5d83992436eae1d760afd27aff78a71d676296fc",
+  "paidCalls": 0,
+  "entries": [
+    {
+      "text": "今晚买帕德博恩啊。",
+      "file": "voice-cache/b52c32e95e809626a024.wav",
+      "seconds": 2.16,
+      "generationSeconds": 10.72
+    },
+    {
+      "text": "拜仁慕尼黑让帕德博恩两球半啊。",
+      "file": "voice-cache/63a10b3bff20299dc6a6.wav",
+      "seconds": 2.72,
+      "generationSeconds": 11.53
+    },
+    {
+      "text": "主队在前，二比一，或者三比一啊。",
+      "file": "voice-cache/57aa4a334c6365a6fd31.wav",
+      "seconds": 3.2,
+      "generationSeconds": 13.07
+    },
+    {
+      "text": "拜仁从让三球半，退到两球半啊。",
+      "file": "voice-cache/18fc7a0e2fa3b656d75a.wav",
+      "seconds": 2.88,
+      "generationSeconds": 12.06
+    },
+    {
+      "text": "今晚买罗马啊。",
+      "file": "voice-cache/9113dccae652b82f0b60.wav",
+      "seconds": 1.44,
+      "generationSeconds": 7.29
+    },
+    {
+      "text": "罗马让博洛尼亚半球啊。",
+      "file": "voice-cache/229db9a236630847a627.wav",
+      "seconds": 2.08,
+      "generationSeconds": 9.45
+    },
+    {
+      "text": "罗马让半球，赔率降了啊。",
+      "file": "voice-cache/f4aacaa66f806d4740a0.wav",
+      "seconds": 2.48,
+      "generationSeconds": 10.82
+    }
+  ],
+  "complete": true
+}

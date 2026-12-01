@@ -1,0 +1,30 @@
+{
+  "method": "Automatic speech recognition, not a human listening judgement",
+  "entries": [
+    {
+      "expected": "今晚买切尔西啊。",
+      "recognized": "今晚買妾爾襲啊!",
+      "file": "voice-cache/63c2a290aee51d7187ef.wav"
+    },
+    {
+      "expected": "切尔西让水晶宫半球啊。",
+      "recognized": "切耳膝讓水晶功伴球啊!",
+      "file": "voice-cache/271546e1a7f686be498f.wav"
+    },
+    {
+      "expected": "今晚买利兹联啊。",
+      "recognized": "今晚买力资源啊",
+      "file": "voice-cache/c719edd3cbf7463a9503.wav"
+    },
+    {
+      "expected": "曼城让利兹联半球啊。",
+      "recognized": "漫程讓例子連半球啊",
+      "file": "voice-cache/59ce8f17e005477fdda6.wav"
+    },
+    {
+      "expected": "曼城从让一球半，退到半球啊。",
+      "recognized": "漫程從讓一球半退到半球啊。",
+      "file": "voice-cache/03c612e6ef9b1ae00ddb.wav"
+    }
+  ]
+}

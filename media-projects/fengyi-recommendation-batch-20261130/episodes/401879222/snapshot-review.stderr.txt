@@ -1,0 +1,115 @@
+◆  Capturing review frames (beats, seams, phone) from studio
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Intel)" renderer="ANGLE (Intel, Intel(R) UHD Graphics (0x0000A720) Direct3D11 vs_5_0 ps_5_0, D3D11)")
+   Review: 14 beat(s) and 7 seam(s) within 0–17.458333s
+[hyperframes] snapshot: frame 1/49 at 0.3s
+[hyperframes] snapshot: frame 2/49 at 1.229s
+[hyperframes] snapshot: frame 3/49 at 2.758s
+[hyperframes] snapshot: frame 4/49 at 3.354s
+[hyperframes] snapshot: frame 5/49 at 4.55s
+[hyperframes] snapshot: frame 6/49 at 5.883s
+[hyperframes] snapshot: frame 7/49 at 6.688s
+[hyperframes] snapshot: frame 8/49 at 8.092s
+[hyperframes] snapshot: frame 9/49 at 8.646s
+[hyperframes] snapshot: frame 10/49 at 9.8s
+[hyperframes] snapshot: frame 11/49 at 11.167s
+[hyperframes] snapshot: frame 12/49 at 13.133s
+[hyperframes] snapshot: frame 13/49 at 14.3s
+[hyperframes] snapshot: frame 14/49 at 15.729s
+[hyperframes] snapshot: frame 15/49 at 2.258s
+[hyperframes] snapshot: frame 16/49 at 2.358s
+[hyperframes] snapshot: frame 17/49 at 2.458s
+[hyperframes] snapshot: frame 18/49 at 2.558s
+[hyperframes] snapshot: frame 19/49 at 2.658s
+[hyperframes] snapshot: frame 20/49 at 4.05s
+[hyperframes] snapshot: frame 21/49 at 4.15s
+[hyperframes] snapshot: frame 22/49 at 4.25s
+[hyperframes] snapshot: frame 23/49 at 4.35s
+[hyperframes] snapshot: frame 24/49 at 4.45s
+[hyperframes] snapshot: frame 25/49 at 5.383s
+[hyperframes] snapshot: frame 26/49 at 5.483s
+[hyperframes] snapshot: frame 27/49 at 5.583s
+[hyperframes] snapshot: frame 28/49 at 5.683s
+[hyperframes] snapshot: frame 29/49 at 5.783s
+[hyperframes] snapshot: frame 30/49 at 7.592s
+[hyperframes] snapshot: frame 31/49 at 7.692s
+[hyperframes] snapshot: frame 32/49 at 7.792s
+[hyperframes] snapshot: frame 33/49 at 7.892s
+[hyperframes] snapshot: frame 34/49 at 7.992s
+[hyperframes] snapshot: frame 35/49 at 9.3s
+[hyperframes] snapshot: frame 36/49 at 9.4s
+[hyperframes] snapshot: frame 37/49 at 9.5s
+[hyperframes] snapshot: frame 38/49 at 9.6s
+[hyperframes] snapshot: frame 39/49 at 9.7s
+[hyperframes] snapshot: frame 40/49 at 12.633s
+[hyperframes] snapshot: frame 41/49 at 12.733s
+[hyperframes] snapshot: frame 42/49 at 12.833s
+[hyperframes] snapshot: frame 43/49 at 12.933s
+[hyperframes] snapshot: frame 44/49 at 13.033s
+[hyperframes] snapshot: frame 45/49 at 13.8s
+[hyperframes] snapshot: frame 46/49 at 13.9s
+[hyperframes] snapshot: frame 47/49 at 14s
+[hyperframes] snapshot: frame 48/49 at 14.1s
+[hyperframes] snapshot: frame 49/49 at 14.2s
+   Revision: none (unversioned)
+   State: C:\Users\acer\Documents\Codex\2026-11-14\new-chat\outputs\football-github\media-projects\fengyi-recommendation-batch-20261130\episodes\401879222\studio\.hyperframes\video-state.json
+
+◇  49 snapshots saved to D:\Codex-local-video-tools\fengyi-20261130\review\401879222
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-01-at-0.3s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-02-at-1.229s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-03-at-2.758s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-04-at-3.354s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-05-at-4.55s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-06-at-5.883s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-07-at-6.688s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-08-at-8.092s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-09-at-8.646s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-10-at-9.8s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-11-at-11.167s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-12-at-13.133s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-13-at-14.3s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\beat-14-at-15.729s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-01-1-at-2.258s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-01-2-at-2.358s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-01-3-at-2.458s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-01-4-at-2.558s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-01-5-at-2.658s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-02-1-at-4.05s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-02-2-at-4.15s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-02-3-at-4.25s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-02-4-at-4.35s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-02-5-at-4.45s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-03-1-at-5.383s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-03-2-at-5.483s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-03-3-at-5.583s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-03-4-at-5.683s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-03-5-at-5.783s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-04-1-at-7.592s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-04-2-at-7.692s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-04-3-at-7.792s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-04-4-at-7.892s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-04-5-at-7.992s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-05-1-at-9.3s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-05-2-at-9.4s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-05-3-at-9.5s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-05-4-at-9.6s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-05-5-at-9.7s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-06-1-at-12.633s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-06-2-at-12.733s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-06-3-at-12.833s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-06-4-at-12.933s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-06-5-at-13.033s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-07-1-at-13.8s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-07-2-at-13.9s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-07-3-at-14s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-07-4-at-14.1s.png
+   D:\Codex-local-video-tools\fengyi-20261130\review\401879222\seam-07-5-at-14.2s.png
+   Beat sheet (settled frame per scene): D:\Codex-local-video-tools\fengyi-20261130\review\401879222\review-beats.jpg
+     0.3s turn-1 · 1.229s turn-1 mid · 2.758s turn-2 · 3.354s turn-2 mid · 4.55s turn-3 · 5.883s turn-4 · 6.688s turn-4 mid · 8.092s turn-5 · 8.646s turn-5 mid · 9.8s turn-6 · 11.167s turn-6 mid · 13.133s turn-7 · 14.3s turn-8 · 15.729s turn-8 mid
+   Seam 1 at 2.458s (turn-1 -> turn-2): D:\Codex-local-video-tools\fengyi-20261130\review\401879222\review-seam-01.jpg
+   Seam 2 at 4.25s (turn-2 -> turn-3): D:\Codex-local-video-tools\fengyi-20261130\review\401879222\review-seam-02.jpg
+   Seam 3 at 5.583s (turn-3 -> turn-4): D:\Codex-local-video-tools\fengyi-20261130\review\401879222\review-seam-03.jpg
+   Seam 4 at 7.792s (turn-4 -> turn-5): D:\Codex-local-video-tools\fengyi-20261130\review\401879222\review-seam-04.jpg
+   Seam 5 at 9.5s (turn-5 -> turn-6): D:\Codex-local-video-tools\fengyi-20261130\review\401879222\review-seam-05.jpg
+   Seam 6 at 12.833s (turn-6 -> turn-7): D:\Codex-local-video-tools\fengyi-20261130\review\401879222\review-seam-06.jpg
+   Seam 7 at 14s (turn-7 -> turn-8): D:\Codex-local-video-tools\fengyi-20261130\review\401879222\review-seam-07.jpg
+   Phone sheet (beats at 360 px wide): D:\Codex-local-video-tools\fengyi-20261130\review\401879222\review-phone.jpg
