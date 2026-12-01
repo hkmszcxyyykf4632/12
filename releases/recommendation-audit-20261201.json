@@ -348,7 +348,7 @@
         "overdue": 1
       }
     ],
-    "featuredRecommendation": "Found late-odds eligibility bug: saved forecasts had no WIN quotes, but fresh HKJC quotes now exist. Fix selects from the sealed forecasts using separately saved selection-time quotes. Nine live cards passed; deploy still pending.",
+    "featuredRecommendation": "Fixed and deployed: scheduled worker automatically published Dec 2 Happy Valley race 4, number 8 禾道威, at 18:38:50 HK. All nine original forecasts verified unchanged.",
     "regressionTests": {
       "passed": 66,
       "files": [
@@ -445,6 +445,7 @@
     "verified": 4,
     "paidCalls": 0,
     "speakerPlayback": false,
-    "publication": "pending"
-  }
+    "publication": "published"
+  },
+  "releaseProof": "recommendation-release-proof-20261201.json"
 }

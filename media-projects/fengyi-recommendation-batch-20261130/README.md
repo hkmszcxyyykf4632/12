@@ -7,3 +7,5 @@
 内容绑定已封存初版和原发布时间。实际赔率来源 DraftKings，经 ESPN 采集，不是澳门赔率。发布前再次核对比赛未开赛、盘口及推荐身份。停止发布的贝蒂斯旧场次不在此次发布范围。
 
 成片位于 footballknow/public/media/videos；项目中的 media-check.json、decoded-media-check.json、visual-review.json 与 qa 图片保存验证证据。上线结果以 releases 的发布记录为准。
+
+2026-12-01 香港时间18:35:58已上线；线上文件完整校验、分段播放及下载响应通过。见 releases/recommendation-release-proof-20261201.json。

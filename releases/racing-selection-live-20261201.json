@@ -1,0 +1,311 @@
+[
+  {
+    "domain": "racing",
+    "group": "2026-12-02",
+    "event": "2026-12-02-HV-4",
+    "identity": "2026-12-02-HV-4",
+    "stage": "pre",
+    "issuedAt": "2026-11-30T15:59:06.360333Z",
+    "kickoff": "2026-12-02T20:10:00+08:00",
+    "priority": 84.145,
+    "reasons": [
+      "本场12/12匹具备马匹资料",
+      "首选独赢报价3.9倍（入选时核对，非原预测时赔率）",
+      "首选晨操资料可核对",
+      "香港赛马会报价时间 2026-12-01T18:35:28.907+08:00；原预测内容和时间保持不变"
+    ],
+    "summary": [
+      "本地赛前首选8号禾道威；关注8号禾道威、3号幸運威龍、1号雙贏。首选最近10场有效赛绩，前三5场；同场同跑道同途程4场有效记录。",
+      "本场12匹出赛马中，12匹有可核对赛前赛绩；其余资料未知。排序来自近期名次及同条件记录，并收缩小样本影响，不是胜率。细分样本少、班次及对手差异可能改变判断；临场退出或条件变化须重核。"
+    ],
+    "receipt": {
+      "meetingComplete": false,
+      "raceId": "2026-12-02-HV-4",
+      "day": "2026-12-02",
+      "course": "HV",
+      "courseName": "跑马地",
+      "raceNo": 4,
+      "issuedAt": "2026-11-30T15:59:06.360333Z",
+      "status": "pending",
+      "reason": "",
+      "pick": "HK_2023_J463",
+      "runners": [
+        {
+          "id": "HK_2023_J463",
+          "number": "8",
+          "name": "禾道威",
+          "withdrawn": false,
+          "place": null,
+          "position": ""
+        },
+        {
+          "id": "HK_2025_L125",
+          "number": "3",
+          "name": "幸運威龍",
+          "withdrawn": false,
+          "place": null,
+          "position": ""
+        },
+        {
+          "id": "HK_2022_H382",
+          "number": "1",
+          "name": "雙贏",
+          "withdrawn": false,
+          "place": null,
+          "position": ""
+        }
+      ],
+      "pools": [
+        {
+          "type": "WIN",
+          "tickets": [
+            {
+              "combination": "8",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            },
+            {
+              "combination": "3",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            },
+            {
+              "combination": "1",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            }
+          ]
+        },
+        {
+          "type": "PLA",
+          "tickets": [
+            {
+              "combination": "8",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            },
+            {
+              "combination": "3",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            },
+            {
+              "combination": "1",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            }
+          ]
+        },
+        {
+          "type": "QIN",
+          "tickets": [
+            {
+              "combination": "3,8",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            },
+            {
+              "combination": "1,8",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            },
+            {
+              "combination": "1,3",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            }
+          ]
+        },
+        {
+          "type": "QPL",
+          "tickets": [
+            {
+              "combination": "3,8",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            },
+            {
+              "combination": "1,8",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            },
+            {
+              "combination": "1,3",
+              "status": "pending",
+              "dividend": null,
+              "multiple": null
+            }
+          ]
+        }
+      ],
+      "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=4"
+    },
+    "selectionMarket": {
+      "raceId": "2026-12-02-HV-4",
+      "asOf": "2026-12-01T10:38:47.844628+00:00",
+      "offTime": "2026-12-02T20:10:00+08:00",
+      "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F02&Racecourse=HV&RaceNo=4",
+      "status": "available",
+      "pools": [
+        {
+          "type": "WIN",
+          "checkedAt": "2026-12-01T10:38:43.184369+00:00",
+          "sourceUpdatedAt": "2026-12-01T18:35:28.907+08:00",
+          "retained": false,
+          "stale": false,
+          "quotes": [
+            {
+              "combination": "1",
+              "value": "16",
+              "horses": [
+                {
+                  "id": "HK_2022_H382",
+                  "number": "1",
+                  "name": "雙贏"
+                }
+              ]
+            },
+            {
+              "combination": "2",
+              "value": "6.4",
+              "horses": [
+                {
+                  "id": "HK_2025_L185",
+                  "number": "2",
+                  "name": "喜豐年"
+                }
+              ]
+            },
+            {
+              "combination": "3",
+              "value": "12",
+              "horses": [
+                {
+                  "id": "HK_2025_L125",
+                  "number": "3",
+                  "name": "幸運威龍"
+                }
+              ]
+            },
+            {
+              "combination": "4",
+              "value": "12",
+              "horses": [
+                {
+                  "id": "HK_2024_K178",
+                  "number": "4",
+                  "name": "競駿良駒"
+                }
+              ]
+            },
+            {
+              "combination": "5",
+              "value": "30",
+              "horses": [
+                {
+                  "id": "HK_2024_K093",
+                  "number": "5",
+                  "name": "星價"
+                }
+              ]
+            },
+            {
+              "combination": "6",
+              "value": "7.1",
+              "horses": [
+                {
+                  "id": "HK_2023_J536",
+                  "number": "6",
+                  "name": "優才"
+                }
+              ]
+            },
+            {
+              "combination": "7",
+              "value": "11",
+              "horses": [
+                {
+                  "id": "HK_2021_G476",
+                  "number": "7",
+                  "name": "浪漫老撾"
+                }
+              ]
+            },
+            {
+              "combination": "8",
+              "value": "3.9",
+              "horses": [
+                {
+                  "id": "HK_2023_J463",
+                  "number": "8",
+                  "name": "禾道威"
+                }
+              ]
+            },
+            {
+              "combination": "9",
+              "value": "9.1",
+              "horses": [
+                {
+                  "id": "HK_2023_J098",
+                  "number": "9",
+                  "name": "先到先得"
+                }
+              ]
+            },
+            {
+              "combination": "10",
+              "value": "13",
+              "horses": [
+                {
+                  "id": "HK_2022_H168",
+                  "number": "10",
+                  "name": "夢照發"
+                }
+              ]
+            },
+            {
+              "combination": "11",
+              "value": "23",
+              "horses": [
+                {
+                  "id": "HK_2025_L241",
+                  "number": "11",
+                  "name": "總統輝煌"
+                }
+              ]
+            },
+            {
+              "combination": "12",
+              "value": "10",
+              "horses": [
+                {
+                  "id": "HK_2025_L211",
+                  "number": "12",
+                  "name": "北極之錶"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "missingPools": [],
+      "notes": [
+        "保存报价不是完整赔率路径；首次收录不是官方开盘价，不能据此推断资金流。"
+      ]
+    },
+    "publishedAt": "2026-12-01T10:38:50.535926+00:00",
+    "methodVersion": "evidence-priority-v1"
+  }
+]
