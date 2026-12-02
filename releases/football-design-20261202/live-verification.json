@@ -1,0 +1,124 @@
+{
+  "checkedAt": "2026-12-02T10:49:45.876088+00:00",
+  "revision": "ae9a6bb17360c9997e67af8ca35714987708ce71",
+  "domain": "https://inwesting.shop",
+  "serverPublished": true,
+  "exitCode": 0,
+  "publishedAtUTC": "2026-12-02T10:47:52Z",
+  "backup": "/var/backups/footballknow/football-design-20261202T104752Z",
+  "servicesRestarted": false,
+  "httpChecks": [
+    {
+      "path": "football-layout.mjs",
+      "status": 200,
+      "bytes": 2763,
+      "sha256": "7820d5df41816bb7c00057475277328eacb6e035a6f4c2361a8abce382052451",
+      "matches": true
+    },
+    {
+      "path": "match-form.mjs",
+      "status": 200,
+      "bytes": 3721,
+      "sha256": "bbbddf025343ce0e54b2da1365f4171f9c6bc6a093875e066adba64a3a5c3e60",
+      "matches": true
+    },
+    {
+      "path": "football-design.css",
+      "status": 200,
+      "bytes": 15417,
+      "sha256": "69967b0552b8e9ab38cfeb5d0ce48d12c2466cb1f9d99076f395b9ce8f2f09ad",
+      "matches": true
+    },
+    {
+      "path": "football-forecasts.mjs",
+      "status": 200,
+      "bytes": 7743,
+      "sha256": "3b2fa843a9d749c3b12b1a9eaa790826b08691057ee6a28a0550beedfdb252f9",
+      "matches": true
+    },
+    {
+      "path": "match-centre-research.mjs",
+      "status": 200,
+      "bytes": 5698,
+      "sha256": "ef5f0a1d12d8b46f35432a7e0af7f6ccd5b1010898b4221751cc8cef86fb04e2",
+      "matches": true
+    },
+    {
+      "path": "matches-page.mjs",
+      "status": 200,
+      "bytes": 17617,
+      "sha256": "0028f2d111c8d80a089479d26b1260734e2d2a706f4d6afa4358229b10f962d1",
+      "matches": true
+    },
+    {
+      "path": "pages.mjs",
+      "status": 200,
+      "bytes": 9327,
+      "sha256": "a62bf1875620d42e6e5113a0b36816fc979376677f8699aff0523c5791b672b0",
+      "matches": true
+    },
+    {
+      "path": "player-page.mjs",
+      "status": 200,
+      "bytes": 8483,
+      "sha256": "ac1a9fd07096a03b1358d8b3ada5e456e4969b01da0b0f2ac07522a4d48b699b",
+      "matches": true
+    },
+    {
+      "path": "rankings-page.mjs",
+      "status": 200,
+      "bytes": 9956,
+      "sha256": "f61e24a6092292f193ec2a84a42dcd6e0c9471940c8c118ac456c275b0c0e20b",
+      "matches": true
+    },
+    {
+      "path": "team-page.mjs",
+      "status": 200,
+      "bytes": 11502,
+      "sha256": "2ce12286b0f79fb54acc068a02300e162f499e386ef8410fe2fc635fbc5caf0f",
+      "matches": true
+    },
+    {
+      "path": "ui.mjs",
+      "status": 200,
+      "bytes": 5727,
+      "sha256": "b789ea6487997c3a0f75d9f2aac5707e4b5bdbb579d85736b215dcd5eef7470d",
+      "matches": true
+    },
+    {
+      "path": "app.js",
+      "status": 200,
+      "bytes": 15383,
+      "sha256": "42e31c7a75caaa6d8aa72266c4fef65c706aba8d06469c7c99d717bfcba41ccc",
+      "matches": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 9930,
+      "sha256": "9db3074c790d65a71bd9bc1b23afc217ef7c2799ffd8b17ce7fcaa8769203eb0",
+      "matches": true
+    }
+  ],
+  "browserChecks": {
+    "matchSixTabs": true,
+    "defaultAnalysis": true,
+    "forecastCards": 2,
+    "oddsSwitchHidesAnalysis": true,
+    "sidebarDatabaseLabel": true,
+    "eplTeams": 20,
+    "leagueSwitchToLaLigaDatabase": true,
+    "laLigaTeams": 20,
+    "consoleErrors": []
+  },
+  "responsiveLocalChecks": {
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 375,
+    "documentScrollWidth": 375,
+    "bothLineups": 2,
+    "darkThemeChecked": true
+  }
+}
