@@ -1,3 +1,4 @@
+import {libraryNavigation} from './football-layout.mjs';
 import {data,standings,rankings,rankingsFailed,refresh} from './repository.mjs';
 import {main,esc,pageHeading,monogram,sourceLink,toast} from './ui.mjs';
 import {localized,timestamp} from './football-components.mjs';
@@ -13,7 +14,7 @@ export function standingsPreview() {
 }
 export function renderRankings() {
  let board='table',scope='all',metric='scorers',teamMetric='goalsFor',search='';
- main.innerHTML=`${pageHeading(`${league.name} · 数据中心`,'积分走势、球员贡献与球队表现，一处查清。',`<span class="tag">${esc(data.season)}</span>`)}
+ main.innerHTML=`${libraryNavigation('rankings')}${pageHeading(`${league.name} · 数据中心`,'积分走势、球员贡献与球队表现，一处查清。',`<span class="tag">${esc(data.season)}</span>`)}
  <div class="tabs board-tabs" role="group" aria-label="数据榜分类"><button data-board="table" class="active" aria-pressed="true">积分榜</button><button data-board="players" aria-pressed="false">球员榜</button><button data-board="advanced" aria-pressed="false">高阶球员榜</button><button data-board="clubs" aria-pressed="false">球队榜</button></div>
  <div class="toolbar rank-toolbar"><div id="rank-controls"></div><button class="button secondary compact" id="rank-refresh">检查更新</button></div><div id="rank-status" class="note" role="status"></div><div id="rank-content"></div>`;
  const controls=()=>{

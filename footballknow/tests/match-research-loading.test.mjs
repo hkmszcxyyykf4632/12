@@ -27,3 +27,18 @@ test('a temporary forecast failure retains the last verified forecast with a vis
  const stop=mountMatchResearch(target(),m);
  try{await tick();assert.match(target().querySelector('.forecast-brief').textContent,/1 : 1/);offline=true;target().querySelector('[data-research-refresh]').click();await tick();assert.match(target().querySelector('.forecast-brief').textContent,/1 : 1/);assert.match(target().firstElementChild.textContent,/仍显示上次/);}finally{stop();}
 });
+
+test('refresh preserves opened prediction evidence while other details stay folded',async()=>{
+ globalThis.fetch=async url=>response(url.includes('/forecast')?forecast:research);
+ const stop=mountMatchResearch(target(),m);
+ try{
+  await tick();
+  const basis=target().querySelector('[data-disclosure="forecast-initial-basis"]'),context=target().querySelector('[data-research-evidence]');
+  assert.equal(basis.open,false);assert.equal(context.open,false);
+  basis.open=true;context.open=true;
+  target().querySelector('[data-research-refresh]').click();await tick();
+  assert.equal(target().querySelector('[data-disclosure="forecast-initial-basis"]').open,true);
+  assert.equal(target().querySelector('[data-research-evidence]').open,true);
+  assert.equal(target().querySelector('[data-forecast-full]').tagName,'DIV');
+ }finally{stop();}
+});

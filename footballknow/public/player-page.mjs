@@ -1,3 +1,4 @@
+import {libraryNavigation,mountFootballTabs} from './football-layout.mjs';
 import {data,history} from './repository.mjs';
 import {playerResearch} from './player-research.mjs';
 import {valuationHtml} from './player-values.mjs';
@@ -40,14 +41,15 @@ export function renderPlayer(id,otherId) {
   let other=data.players.find(row=>String(row.id)===String(otherId)&&row.id!==p.id)||null;
   const label=row=>`${displayName(row)}（${clubOf(row)?.cn||''}）`;
   const candidates=data.players.filter(row=>row.id!==p.id).sort((a,b)=>(b.minutes||0)-(a.minutes||0));
-  main.innerHTML=`<a class="back-link" href="${club?`#/team/${club.id}`:'#/teams'}">← ${club?esc(club.cn):'球队列表'}</a>
+  main.innerHTML=`${libraryNavigation()}<a class="back-link" href="${club?`#/team/${club.id}`:'#/teams'}">← ${club?esc(club.cn):'球队列表'}</a>
     <div class="page-heading"><div class="team-title">${playerPortrait(p,league.id,true)}<div><h1>${esc(name?.mandarin||p.web_name)}</h1><p class="lede">${name?.cantonese&&name.cantonese!==name.mandarin?`粤 ${esc(name.cantonese)} · `:''}${esc(playerOriginal(p))}${name?.status==='draft'?' · 中文为暂用音译':''}</p>${club?`<a href="#/team/${club.id}">${esc(club.cn)}</a>`:''}</div></div><button class="button secondary compact" type="button" data-share>分享链接</button></div>
-    <dl class="team-summary" id="player-profile"></dl>
-    <div class="section-head"><h2>${esc(data.season)} ${league.name}数据</h2></div><dl class="stat-grid" id="player-stats"></dl><p class="note" id="player-basis"></p>
-    <div id="player-research">${playerResearch(p)}</div><div class="section-head"><h2>与另一名球员对比</h2></div>
+    <dl class="team-summary" id="player-profile"></dl><nav class="player-section-tabs" aria-label="球员资料分类"></nav>
+    <section id="player-season-section"><div class="section-head"><h2>${esc(data.season)} ${league.name}数据</h2></div><dl class="stat-grid" id="player-stats"></dl><p class="note" id="player-basis"></p></section>
+    <div id="player-research">${playerResearch(p)}</div><section id="player-comparison-section"><div class="section-head"><h2>与另一名球员对比</h2></div>
     <div class="toolbar"><label class="search"><span class="sr-only">选择对比球员</span><input id="compare-player" type="search" list="compare-options" placeholder="输入球员名称后从列表选择" value="${other?esc(label(other)):''}"></label><datalist id="compare-options">${candidates.slice(0,900).map(row=>`<option value="${esc(label(row))}"></option>`).join('')}</datalist></div>
-    <div id="player-compare"></div>
-    <div class="section-head"><h2>转会记录</h2></div><div id="player-transfers"></div>`;
+    <div id="player-compare"></div></section>
+    <section id="player-transfer-section"><div class="section-head"><h2>转会记录</h2></div><div id="player-transfers"></div></section>`;
+  mountFootballTabs(main,main.querySelector('.player-section-tabs'),[['stats','赛季数据',['#player-season-section']],['research','状态与融入',['#player-research']],['compare','球员对比',['#player-comparison-section']],['transfers','转会记录',['#player-transfer-section']]],{prefix:'player',initial:other?'compare':'stats'});
   const update=()=>{
     if(!main.querySelector('#player-stats'))return;
     const s=playerStats(p);

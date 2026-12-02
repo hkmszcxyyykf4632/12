@@ -1,10 +1,11 @@
+import {libraryNavigation} from './football-layout.mjs';
 import {data,names,history,liveStatus} from './repository.mjs';
 import {main,esc,monogram,formRun,pageHeading,sourceLink} from './ui.mjs';
 import {timestamp} from './football-components.mjs';
 import {league} from './league.mjs';
 import {addedSourceSections,loadOfficialChecks} from './source-panel.mjs';
 export function renderTeams() {
-  main.innerHTML = `${pageHeading(`${league.name} · ${league.countLabel}支球队`, '选择一支球队，查看球员与最近二十场比赛表现。', `<span class="tag">${esc(data.season)}</span>`)}
+  main.innerHTML = `${libraryNavigation('teams')}${pageHeading(`${league.name} · ${league.countLabel}支球队`, '选择一支球队，查看球员与最近二十场比赛表现。', `<span class="tag">${esc(data.season)}</span>`)}
     <div class="toolbar"><div class="search"><input id="team-search" type="search" placeholder="搜索球队中文名、英文名或缩写" aria-label="搜索球队"></div><span class="search-count" id="team-count">共 ${data.teams.length} 支球队</span></div>
     <div class="team-grid">${data.teams.map(t => `<a class="team-card" href="#/team/${t.id}" data-team-search="${esc([t.cn,t.name,t.short].join(' ').toLowerCase())}"><div class="team-card-top">${monogram(t)}<span class="enter" aria-hidden="true">↗</span></div><h2>${esc(t.cn)}</h2><p>${esc(t.name)}</p><div class="team-card-bottom"><span>${data.players.filter(p => p.team === t.id).length} 位球员</span><span class="form-run" aria-label="最近五场，最新在左">${formRun(t)}</span></div></a>`).join('')}</div>
     <div id="team-empty" class="empty hidden">没有找到这支球队，试试英文名或其他关键词。</div>

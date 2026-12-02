@@ -1,0 +1,80 @@
+{
+  "baseline": "1c7bd45fbeabd50e6749c7834c16cfdf9a9ef63b",
+  "checks": [
+    {
+      "path": "football-layout.mjs",
+      "newFile": true,
+      "ok": true
+    },
+    {
+      "path": "match-form.mjs",
+      "newFile": true,
+      "ok": true
+    },
+    {
+      "path": "football-design.css",
+      "newFile": true,
+      "ok": true
+    },
+    {
+      "path": "football-forecasts.mjs",
+      "ok": true,
+      "liveSha256": "9c052844a35b8e593b3a9c3546ecfa2023b89ceefa01e73a266e1ac32e6da6dc",
+      "baselineSha256": "9c052844a35b8e593b3a9c3546ecfa2023b89ceefa01e73a266e1ac32e6da6dc"
+    },
+    {
+      "path": "match-centre-research.mjs",
+      "ok": true,
+      "liveSha256": "f61ad44c2b673e229bfe81e1c079e9c0c97588c4148f25668f6ff3047136cce4",
+      "baselineSha256": "f61ad44c2b673e229bfe81e1c079e9c0c97588c4148f25668f6ff3047136cce4"
+    },
+    {
+      "path": "matches-page.mjs",
+      "ok": true,
+      "liveSha256": "a6f0035b4f6cbb19db7c8121435fda764ba6a33aef418974a4d801202560236a",
+      "baselineSha256": "90b61e571511ecad23ded7cdfe230797e659def89ac0b79483634ec94996b62c"
+    },
+    {
+      "path": "pages.mjs",
+      "ok": true,
+      "liveSha256": "13fd8f6e46b4278d63fefa54f25f3580a0e3a2638060aadea8c2a34b3a1f18f1",
+      "baselineSha256": "13fd8f6e46b4278d63fefa54f25f3580a0e3a2638060aadea8c2a34b3a1f18f1"
+    },
+    {
+      "path": "player-page.mjs",
+      "ok": true,
+      "liveSha256": "6241ce983f2e5cd7ae9b90084f2cc7740d43445b0f584fea07a13904e81690e0",
+      "baselineSha256": "6241ce983f2e5cd7ae9b90084f2cc7740d43445b0f584fea07a13904e81690e0"
+    },
+    {
+      "path": "rankings-page.mjs",
+      "ok": true,
+      "liveSha256": "26040af33d3f4d1522af88b636692ac8ba2e0ff79503d4ff60819bb2b1575993",
+      "baselineSha256": "26040af33d3f4d1522af88b636692ac8ba2e0ff79503d4ff60819bb2b1575993"
+    },
+    {
+      "path": "team-page.mjs",
+      "ok": true,
+      "liveSha256": "552d33687a0f21e72c58063dd7ba1557613a4d1a9e6b00699c241c9cd5c2e0b8",
+      "baselineSha256": "5126f01678976384f595db96814740baa22011821b7361a525a8c35c62093db8"
+    },
+    {
+      "path": "ui.mjs",
+      "ok": true,
+      "liveSha256": "2292d6d20190e3042b1da85159a2e369bf5fc94149e10b5cb3532d8510f00a56",
+      "baselineSha256": "302743834b92bed897701e307c7a1c03efcb522f4def91df8678ea947768a022"
+    },
+    {
+      "path": "app.js",
+      "ok": true,
+      "liveSha256": "fb48da8871213437d9d56a756510b0bee0e9407bc631e54314c58690c6339963",
+      "baselineSha256": "fb48da8871213437d9d56a756510b0bee0e9407bc631e54314c58690c6339963"
+    },
+    {
+      "path": "index.html",
+      "ok": true,
+      "liveSha256": "6afb0c04dc5aee67d1c8b1b35be70c4c9601c5ac0cda00286a48a048046098bd",
+      "baselineSha256": "6afb0c04dc5aee67d1c8b1b35be70c4c9601c5ac0cda00286a48a048046098bd"
+    }
+  ]
+}

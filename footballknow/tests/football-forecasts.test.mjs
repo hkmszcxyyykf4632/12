@@ -46,7 +46,7 @@ test('both forecast stages keep conclusions visible with distinct stable disclos
   for(const stage of ['initial','final'])v.stages[stage].report={score:[2,1],asianSide:'pass',issuedAt:'2026-11-21T09:00:00Z',summary:['简短结论'],details:[{title:'依据',text:'较长分析资料'}],review:{status:'evaluated',text:'赛果已确认',analysis:{dossier:{domain:'football'},summary:['复盘摘要'],drivers:[{title:'关键转折',explanation:'进球改变局势'}]}}};
   document.querySelector('main').innerHTML=forecastsHtml(row,v,now);
   const details=[...document.querySelectorAll('details[data-disclosure]')];
-  assert.equal(details.length,16);assert.equal(new Set(details.map(node=>node.dataset.disclosure)).size,16);
+  assert.equal(details.length,18);assert.equal(new Set(details.map(node=>node.dataset.disclosure)).size,18);
   assert.ok(details.every(node=>!node.open));
   for(const stage of ['initial','final']){
     const basis=document.querySelector(`[data-disclosure="forecast-${stage}-basis"]`);

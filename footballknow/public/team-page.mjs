@@ -1,3 +1,4 @@
+import {libraryNavigation} from './football-layout.mjs';
 import {mountTeamSections,foldResearch} from './team-sections.mjs';
 import {hydrateBriefs} from './review-briefs.mjs';
 import {bindHandicapTrend} from './handicap-trend.mjs';
@@ -38,7 +39,7 @@ export function renderTeam(id) {
   const team=data.teams.find(row=>row.id===Number(id));
   if(!team){main.innerHTML='<div class="empty">球队不存在。<a href="#/teams">返回球队列表</a></div>';return ()=>{};}
   const players=data.players.filter(p=>p.team===team.id);
-  main.innerHTML=`<a class="back-link" href="#/teams">← 全部${league.name}球队</a><div class="page-heading"><div class="team-title">${monogram(team)}<div><h1>${esc(team.cn)}</h1><p class="lede">${esc(team.name)} · ${esc(data.season)} ${league.name}</p></div></div><span class="tag">${players.length} 位收录球员</span></div>
+  main.innerHTML=`${libraryNavigation()}<a class="back-link" href="#/teams">← 全部${league.name}球队</a><div class="page-heading"><div class="team-title">${monogram(team)}<div><h1>${esc(team.cn)}</h1><p class="lede">${esc(team.name)} · ${esc(data.season)} ${league.name}</p></div></div><span class="tag">${players.length} 位收录球员</span></div>
     <div class="toolbar">${followButton(team)}<button class="button secondary compact" type="button" data-share>分享链接</button><a class="button quiet compact" href="#/rankings">查看${league.name}排名 →</a><a class="button quiet compact" href="#/matches">比赛中心 →</a></div><dl class="team-summary" id="team-summary">${summaryBlock(team)}</dl><div id="team-fixture">${fixtureStrip(team)}</div>
     <div id="team-research">${clubResearch(team)}</div><div id="team-position-gaps">${positionalGaps(team)}</div><nav class="tabs" aria-label="球队资料跳转"><button class="active" data-jump="players">球员资料</button><button data-jump="season">赛季数据</button><button data-jump="availability">伤停</button><button data-jump="calendar">赛程日历</button><button data-jump="matches">近二十场</button><button data-jump="transfers">转会记录</button><button data-jump="managers">领队更换</button></nav>
     <section id="players-section"><div class="section-head"><div><h2>球员资料</h2></div><span class="small subtle">粤语 · 普通话 · 原名</span></div><div class="toolbar"><div class="search"><input id="player-search" type="search" placeholder="搜索中文、粤语译名或英文名" aria-label="搜索球员"></div><select class="filter-select" id="position-filter" aria-label="筛选球员位置"><option value="">全部位置</option>${Object.entries(POSITIONS).map(([key,label])=>`<option value="${key}">${label}</option>`).join('')}</select></div>

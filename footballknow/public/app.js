@@ -46,7 +46,7 @@ import {renderRankings} from './rankings-page.mjs';
 import {renderMatches,renderMatch,toggleFollow} from './matches-page.mjs';
 import {bindEvidenceReview} from './evidence-review.mjs';
 
-document.querySelector('[data-league-team-label]').textContent=league.name+'球队';
+document.querySelector('[data-league-team-label]').textContent='足球资料库';
 document.querySelectorAll('[data-league]').forEach(link=>{const active=link.dataset.league===league.id;link.classList.toggle('active',active);if(active)link.setAttribute('aria-current','true');});
 
 let disposePage=()=>{},updatePage=()=>{},stopPolling=()=>{},stopIndicator=()=>{};

@@ -15,18 +15,19 @@ export function researchMatches(value,match,leagueId){
 
 export function mountMatchResearch(target,match){
   const controller=new AbortController();let value=null,tab='intent',busy=false,detailBusy=false,forecast=null,forecastLoading=false,forecastError='',loadError='';
-  target.innerHTML=`<div class="section-head"><h2>${match.finished?'本场分析与赛后验证':'本场赛前分析'}</h2><button class="button secondary compact" data-research-refresh>更新分析资料</button></div><p class="note">先看保存的预测，再展开本场依据；各入口使用同一份记录。</p><p data-research-status role="status">正在读取本场分析…</p><details class="analysis-disclosure" data-research-evidence><summary>阵容、赔率与比赛背景</summary><div class="tabs" role="group" aria-label="本场分析分类">${[['intent','战意与赛后验证'],['odds','赔率变化提醒'],['detail','阵容 · 天气 · 近况']].map(([k,t])=>`<button data-research-tab="${k}" aria-pressed="${k===tab}">${t}</button>`).join('')}</div><div data-research-content></div></details>`;
+  target.innerHTML=`<div class="section-head"><h2>分析依据</h2><button class="button secondary compact" data-research-refresh>更新分析资料</button></div><p data-research-status role="status">正在读取本场分析…</p><details class="match-context analysis-disclosure" data-research-evidence data-disclosure="match-context"><summary>背景、变盘与阵容依据</summary><div class="tabs" role="group" aria-label="本场分析分类">${[['intent','比赛背景'],['odds','变盘提醒'],['detail','首发对比 · 天气 · 近况']].map(([k,t])=>`<button data-research-tab="${k}" aria-pressed="${k===tab}">${t}</button>`).join('')}</div><div data-research-content></div></details>`;
   const status=target.querySelector('[data-research-status]'),content=target.querySelector('[data-research-content]');
   const forecastPanel=document.createElement('div');target.insertBefore(forecastPanel,target.firstChild);
   function paint(){
     if(controller.signal.aborted)return;
     const current=findMatch(match.id)||match;
     const row={...value?.match,...current,quotes:[...(value?.match?.quotes||[]),...quotesForMatch(markets,current)]};
-    const opened=forecastPanel.querySelector('details[data-forecast-full]')?.open||false;
+    const opened=new Map([...target.querySelectorAll('details[data-disclosure]')].map(d=>[d.dataset.disclosure,d.open]));
     const loading=forecastLoading&&!forecast;
-    forecastPanel.innerHTML=loading?'<div class="empty" role="status">已匹配本场比赛，正在读取保存的预测…</div>':forecastError&&!forecast?`<div class="empty" role="status">${esc(forecastError)}</div>`:value?.match?`<div class="forecast-brief">${forecastSummaryHtml({...value.match,league:league.id},forecast)}</div><details class="analysis-disclosure" data-forecast-full ${opened?'open':''}><summary>${current.finished?'两版预测与详细复盘':'初步与临场预测详情'}</summary>${forecastsHtml({...value.match,league:league.id},forecast)}</details>${forecastError?`<p role=\"status\">${esc(forecastError)}</p>`:''}`:`<div class=\"empty\" role=\"status\">${esc(loadError||value?.message||'正在匹配本场比赛并读取赛前预测…')}</div>`;
+    forecastPanel.innerHTML=loading?'<div class="empty" role="status">已匹配本场比赛，正在读取保存的预测…</div>':forecastError&&!forecast?`<div class="empty" role="status">${esc(forecastError)}</div>`:value?.match?`<div class="match-analysis-heading"><span class="section-kicker">峰弈赛事分析</span><h2>${current.finished?'预测记录与赛后复盘':'本场预测'}</h2></div><div class="forecast-brief">${forecastSummaryHtml({...value.match,league:league.id},forecast)}</div><div data-forecast-full>${forecastsHtml({...value.match,league:league.id},forecast)}</div>${forecastError?`<p role=\"status\">${esc(forecastError)}</p>`:''}`:`<div class=\"empty\" role=\"status\">${esc(loadError||value?.message||'正在匹配本场比赛并读取赛前预测…')}</div>`;
     target.querySelectorAll('[data-research-tab]').forEach(b=>{b.classList.toggle('active',b.dataset.researchTab===tab);b.setAttribute('aria-pressed',String(b.dataset.researchTab===tab));});
     content.innerHTML=tab==='intent'?motivationHtml(row):tab==='odds'?alertsHtml(row,handicapAlerts(row,{data,markets})):value?.supplement?matchResearchHtml(value.supplement):'<div class="empty">'+(detailBusy?'正在核对本场首发、近况与天气…':'打开后读取本场阵容、天气和近期战绩。')+'</div>';
+    target.querySelectorAll('details[data-disclosure]').forEach(d=>{if(opened.has(d.dataset.disclosure))d.open=opened.get(d.dataset.disclosure);});
   }
   async function load(detail=false){
     if(detail?detailBusy:busy)return;

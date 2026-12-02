@@ -1,0 +1,83 @@
+{
+  "name": "football-design-20261202",
+  "files": [
+    {
+      "path": "football-layout.mjs",
+      "bytes": 2763,
+      "sha256": "7820d5df41816bb7c00057475277328eacb6e035a6f4c2361a8abce382052451",
+      "previousSha256": null
+    },
+    {
+      "path": "match-form.mjs",
+      "bytes": 3721,
+      "sha256": "bbbddf025343ce0e54b2da1365f4171f9c6bc6a093875e066adba64a3a5c3e60",
+      "previousSha256": null
+    },
+    {
+      "path": "football-design.css",
+      "bytes": 15417,
+      "sha256": "69967b0552b8e9ab38cfeb5d0ce48d12c2466cb1f9d99076f395b9ce8f2f09ad",
+      "previousSha256": null
+    },
+    {
+      "path": "football-forecasts.mjs",
+      "bytes": 7743,
+      "sha256": "3b2fa843a9d749c3b12b1a9eaa790826b08691057ee6a28a0550beedfdb252f9",
+      "previousSha256": "9c052844a35b8e593b3a9c3546ecfa2023b89ceefa01e73a266e1ac32e6da6dc"
+    },
+    {
+      "path": "match-centre-research.mjs",
+      "bytes": 5698,
+      "sha256": "ef5f0a1d12d8b46f35432a7e0af7f6ccd5b1010898b4221751cc8cef86fb04e2",
+      "previousSha256": "f61ad44c2b673e229bfe81e1c079e9c0c97588c4148f25668f6ff3047136cce4"
+    },
+    {
+      "path": "matches-page.mjs",
+      "bytes": 17617,
+      "sha256": "0028f2d111c8d80a089479d26b1260734e2d2a706f4d6afa4358229b10f962d1",
+      "previousSha256": "90b61e571511ecad23ded7cdfe230797e659def89ac0b79483634ec94996b62c"
+    },
+    {
+      "path": "pages.mjs",
+      "bytes": 9327,
+      "sha256": "a62bf1875620d42e6e5113a0b36816fc979376677f8699aff0523c5791b672b0",
+      "previousSha256": "13fd8f6e46b4278d63fefa54f25f3580a0e3a2638060aadea8c2a34b3a1f18f1"
+    },
+    {
+      "path": "player-page.mjs",
+      "bytes": 8483,
+      "sha256": "ac1a9fd07096a03b1358d8b3ada5e456e4969b01da0b0f2ac07522a4d48b699b",
+      "previousSha256": "6241ce983f2e5cd7ae9b90084f2cc7740d43445b0f584fea07a13904e81690e0"
+    },
+    {
+      "path": "rankings-page.mjs",
+      "bytes": 9956,
+      "sha256": "f61e24a6092292f193ec2a84a42dcd6e0c9471940c8c118ac456c275b0c0e20b",
+      "previousSha256": "26040af33d3f4d1522af88b636692ac8ba2e0ff79503d4ff60819bb2b1575993"
+    },
+    {
+      "path": "team-page.mjs",
+      "bytes": 11502,
+      "sha256": "2ce12286b0f79fb54acc068a02300e162f499e386ef8410fe2fc635fbc5caf0f",
+      "previousSha256": "5126f01678976384f595db96814740baa22011821b7361a525a8c35c62093db8"
+    },
+    {
+      "path": "ui.mjs",
+      "bytes": 5727,
+      "sha256": "b789ea6487997c3a0f75d9f2aac5707e4b5bdbb579d85736b215dcd5eef7470d",
+      "previousSha256": "302743834b92bed897701e307c7a1c03efcb522f4def91df8678ea947768a022"
+    },
+    {
+      "path": "app.js",
+      "bytes": 15383,
+      "sha256": "42e31c7a75caaa6d8aa72266c4fef65c706aba8d06469c7c99d717bfcba41ccc",
+      "previousSha256": "fb48da8871213437d9d56a756510b0bee0e9407bc631e54314c58690c6339963"
+    },
+    {
+      "path": "index.html",
+      "bytes": 9930,
+      "sha256": "9db3074c790d65a71bd9bc1b23afc217ef7c2799ffd8b17ce7fcaa8769203eb0",
+      "previousSha256": "6afb0c04dc5aee67d1c8b1b35be70c4c9601c5ac0cda00286a48a048046098bd"
+    }
+  ]
+}
