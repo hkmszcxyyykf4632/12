@@ -1,0 +1,36 @@
+{
+  "status": "published",
+  "revision": "cf7f9730789447112528961a5d968c42ef9150c8",
+  "files": 6,
+  "backup": "/var/backups/footballknow/statistics-20261203T095202Z",
+  "startedAt": "2026-12-03T17:51:59+08:00",
+  "endedAt": "2026-12-03T17:52:22+08:00",
+  "exitCode": 0,
+  "marker": "FENGYI_STATISTICS_PUBLISHED",
+  "publicURL": "https://inwesting.shop/#/football-statistics",
+  "sourceRecovery": {
+    "roundQueries": 6,
+    "primaryESPN": "Still unavailable; backup confirmed results used",
+    "allStageRecords": 192,
+    "settledStageRecords": 157
+  },
+  "automaticWorkerVerification": {
+    "heartbeat": "2026-12-03T09:57:25.983575+00:00",
+    "running": true,
+    "paused": false,
+    "job": {
+      "intervalSeconds": 300,
+      "group": "scores",
+      "running": false,
+      "lastAttempt": "2026-12-03T09:56:49.931434+00:00",
+      "lastSuccess": "2026-12-03T09:56:55.939394+00:00",
+      "nextAttempt": "2026-12-03T10:01:49.931436+00:00",
+      "lastDurationMs": 6008,
+      "runs": 2041,
+      "failures": 7,
+      "consecutiveFailures": 0,
+      "ok": true,
+      "message": "{'refreshed': 3}"
+    }
+  }
+}
