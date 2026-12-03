@@ -1,0 +1,685 @@
+{
+  "checkedAt": "2026-12-03T10:04:41.329207+00:00",
+  "site": "https://inwesting.shop",
+  "football": {
+    "fixtureSnapshotAt": "2026-12-02T17:41:22.044668+00:00",
+    "snapshotStale": true,
+    "windowDays": 4,
+    "counts": {
+      "epl": 11,
+      "bundesliga": 9,
+      "seriea": 8,
+      "laliga": 9
+    },
+    "totalCachedFixtures": 37,
+    "initialPublished": 35,
+    "blockedInitial": [
+      {
+        "id": "401874995",
+        "league": "seriea",
+        "kickoff": "2026-12-06T19:45:00+00:00",
+        "initial": false,
+        "final": false,
+        "initialMessage": "等待赛程和盘口来源更新",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401882784",
+        "league": "laliga",
+        "kickoff": "2026-12-06T20:00:00+00:00",
+        "initial": false,
+        "final": false,
+        "initialMessage": "等待赛程和盘口来源更新",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      }
+    ],
+    "activeSource": "DraftKings via ESPN",
+    "preferredMacau": "No verified current Macau quotes in audited fixtures; never relabel another provider",
+    "finalGeneration": "No fixture currently inside the 120-minute final-check window",
+    "forecasts": [
+      {
+        "id": "401878749",
+        "league": "epl",
+        "kickoff": "2026-12-03T20:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401884718",
+        "league": "bundesliga",
+        "kickoff": "2026-12-04T19:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401874984",
+        "league": "seriea",
+        "kickoff": "2026-12-04T19:45:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401882786",
+        "league": "laliga",
+        "kickoff": "2026-12-04T20:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401879213",
+        "league": "epl",
+        "kickoff": "2026-12-05T12:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401882780",
+        "league": "laliga",
+        "kickoff": "2026-12-05T13:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401874975",
+        "league": "seriea",
+        "kickoff": "2026-12-05T14:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401884712",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T14:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401884713",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T14:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401884715",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T14:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401884716",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T14:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401884717",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T14:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401879210",
+        "league": "epl",
+        "kickoff": "2026-12-05T15:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401879211",
+        "league": "epl",
+        "kickoff": "2026-12-05T15:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401879215",
+        "league": "epl",
+        "kickoff": "2026-12-05T15:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401879216",
+        "league": "epl",
+        "kickoff": "2026-12-05T15:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401882779",
+        "league": "laliga",
+        "kickoff": "2026-12-05T15:15:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401875023",
+        "league": "seriea",
+        "kickoff": "2026-12-05T17:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401878747",
+        "league": "epl",
+        "kickoff": "2026-12-05T17:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401882777",
+        "league": "laliga",
+        "kickoff": "2026-12-05T17:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401884714",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T17:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401874788",
+        "league": "seriea",
+        "kickoff": "2026-12-05T19:45:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401879214",
+        "league": "epl",
+        "kickoff": "2026-12-05T20:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401882783",
+        "league": "laliga",
+        "kickoff": "2026-12-05T20:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401875017",
+        "league": "seriea",
+        "kickoff": "2026-12-06T11:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401882781",
+        "league": "laliga",
+        "kickoff": "2026-12-06T13:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401875029",
+        "league": "seriea",
+        "kickoff": "2026-12-06T14:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401878748",
+        "league": "epl",
+        "kickoff": "2026-12-06T14:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401879212",
+        "league": "epl",
+        "kickoff": "2026-12-06T14:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401884711",
+        "league": "bundesliga",
+        "kickoff": "2026-12-06T14:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401882785",
+        "league": "laliga",
+        "kickoff": "2026-12-06T15:15:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401879209",
+        "league": "epl",
+        "kickoff": "2026-12-06T16:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401884710",
+        "league": "bundesliga",
+        "kickoff": "2026-12-06T16:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401875006",
+        "league": "seriea",
+        "kickoff": "2026-12-06T17:00:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401882782",
+        "league": "laliga",
+        "kickoff": "2026-12-06T17:30:00+00:00",
+        "initial": true,
+        "final": false,
+        "initialMessage": "开赛前96小时自动生成",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401874995",
+        "league": "seriea",
+        "kickoff": "2026-12-06T19:45:00+00:00",
+        "initial": false,
+        "final": false,
+        "initialMessage": "等待赛程和盘口来源更新",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      },
+      {
+        "id": "401882784",
+        "league": "laliga",
+        "kickoff": "2026-12-06T20:00:00+00:00",
+        "initial": false,
+        "final": false,
+        "initialMessage": "等待赛程和盘口来源更新",
+        "finalMessage": "开赛前120分钟开始准备并检查，双方正式首发确认后生成"
+      }
+    ]
+  },
+  "videos": {
+    "existingPublishedIndex": 17,
+    "queued": 10,
+    "newGenerated": 0,
+    "newPublished": 0,
+    "paidGenerationCalls": 0,
+    "blocked": [
+      {
+        "jobId": "e9752993dc445b5ec837be3a297ebed6bae3e2511a2f116720211a968f74372e",
+        "event": "401879213",
+        "kickoff": "2026-12-05T12:30:00Z",
+        "receiptIdentity": "e0bb79d37b19b972dcf7f79a933e25f0210f4873cad3a8167b5f0279efcb5441",
+        "issuedAt": "2026-12-01T12:30:52.039555Z",
+        "provider": "DraftKings",
+        "quoteAt": "2026-12-02T17:39:21.860134+00:00",
+        "quoteAgeSeconds": 59119,
+        "unchangedLineInLastSnapshot": true,
+        "reason": "Latest same-channel quote is older than the existing 3600-second publication limit; cannot verify current line.",
+        "production": "Not generated; no paid calls; original queue retained",
+        "published": false
+      },
+      {
+        "jobId": "0adc20aabeb0a0fe8ade8c29a2d94f5db81b7002f5e0eef09fefe195eb53621b",
+        "event": "401874975",
+        "kickoff": "2026-12-05T14:00:00Z",
+        "receiptIdentity": "b7358b6ecd58c3a9ccf7b70e20b417b573ecd84eed89fb54bc5f42f86fd3c62c",
+        "issuedAt": "2026-12-01T14:00:20.313105Z",
+        "provider": "DraftKings",
+        "quoteAt": "2026-12-02T17:39:21.860134+00:00",
+        "quoteAgeSeconds": 59119,
+        "unchangedLineInLastSnapshot": true,
+        "reason": "Latest same-channel quote is older than the existing 3600-second publication limit; cannot verify current line.",
+        "production": "Not generated; no paid calls; original queue retained",
+        "published": false
+      },
+      {
+        "jobId": "17d5aa405604cc37de071ad1978dae04a4e8405f0056d1af3a0bd12d4e7346e3",
+        "event": "401884715",
+        "kickoff": "2026-12-05T14:30:00Z",
+        "receiptIdentity": "23e55729c55f5e016146cc940401ca8a1bf5cf0c581639e3a6912c3294a70d84",
+        "issuedAt": "2026-12-01T14:31:24.810748Z",
+        "provider": "DraftKings",
+        "quoteAt": "2026-12-02T17:39:21.860134+00:00",
+        "quoteAgeSeconds": 59119,
+        "unchangedLineInLastSnapshot": true,
+        "reason": "Latest same-channel quote is older than the existing 3600-second publication limit; cannot verify current line.",
+        "production": "Not generated; no paid calls; original queue retained",
+        "published": false
+      },
+      {
+        "jobId": "c243edab1c883eba7dbe88832eb9eed8937a5ab9afc8c25feb345d0ac41a2e8e",
+        "event": "401884716",
+        "kickoff": "2026-12-05T14:30:00Z",
+        "receiptIdentity": "612f43532e7dcc78d0ca3740f39dbf4cefc27130d60466e4446a692a6dec20b8",
+        "issuedAt": "2026-12-01T14:31:27.351576Z",
+        "provider": "DraftKings",
+        "quoteAt": "2026-12-02T17:39:21.860134+00:00",
+        "quoteAgeSeconds": 59119,
+        "unchangedLineInLastSnapshot": true,
+        "reason": "Latest same-channel quote is older than the existing 3600-second publication limit; cannot verify current line.",
+        "production": "Not generated; no paid calls; original queue retained",
+        "published": false
+      },
+      {
+        "jobId": "86e741bb1e14d19be70cd6fe5b17357213f7a3c3243dad4b0207f0e0416a08cf",
+        "event": "401879216",
+        "kickoff": "2026-12-05T15:00:00Z",
+        "receiptIdentity": "2d871f99b4ae7e5164f955ddbe4bd2b5884f54a3edd2d1ea1c43a9c4e631cbfc",
+        "issuedAt": "2026-12-01T15:01:46.071859Z",
+        "provider": "DraftKings",
+        "quoteAt": "2026-12-02T17:39:21.860134+00:00",
+        "quoteAgeSeconds": 59119,
+        "unchangedLineInLastSnapshot": true,
+        "reason": "Latest same-channel quote is older than the existing 3600-second publication limit; cannot verify current line.",
+        "production": "Not generated; no paid calls; original queue retained",
+        "published": false
+      },
+      {
+        "jobId": "d9eb2b91cf3b97997347a6d4437c808ac44e7e0d7cd85707c097b9861271a69d",
+        "event": "401879215",
+        "kickoff": "2026-12-05T15:00:00Z",
+        "receiptIdentity": "98815a6108609fd40379aaad28b56706fd2142cab7401f07187c579b88f4e0b2",
+        "issuedAt": "2026-12-01T15:01:37.385424Z",
+        "provider": "DraftKings",
+        "quoteAt": "2026-12-02T17:39:21.860134+00:00",
+        "quoteAgeSeconds": 59119,
+        "unchangedLineInLastSnapshot": true,
+        "reason": "Latest same-channel quote is older than the existing 3600-second publication limit; cannot verify current line.",
+        "production": "Not generated; no paid calls; original queue retained",
+        "published": false
+      },
+      {
+        "jobId": "3ea8daabb1deaed92a2fbbba43412b18028b583dd468ad742a92ed9887536a5e",
+        "event": "401882779",
+        "kickoff": "2026-12-05T15:15:00Z",
+        "receiptIdentity": "929d171d882de0086699712762bff8fb3dbc73b9e9bab803d3fad649b6a133d1",
+        "issuedAt": "2026-12-01T15:15:37.255729Z",
+        "provider": "DraftKings",
+        "quoteAt": "2026-12-02T17:39:21.860134+00:00",
+        "quoteAgeSeconds": 59119,
+        "unchangedLineInLastSnapshot": true,
+        "reason": "Latest same-channel quote is older than the existing 3600-second publication limit; cannot verify current line.",
+        "production": "Not generated; no paid calls; original queue retained",
+        "published": false
+      },
+      {
+        "jobId": "7f7c55a2245ad616b7ec64b271aa27e411580778b1b16f838480dcd8f41e2649",
+        "event": "401875023",
+        "kickoff": "2026-12-05T17:00:00Z",
+        "receiptIdentity": "db186f762c56a1473f25f0539c40d68b3a94dc5e024546b72545a9db99da44e4",
+        "issuedAt": "2026-12-01T17:00:58.542768Z",
+        "provider": "DraftKings",
+        "quoteAt": "2026-12-02T17:39:21.860134+00:00",
+        "quoteAgeSeconds": 59119,
+        "unchangedLineInLastSnapshot": true,
+        "reason": "Latest same-channel quote is older than the existing 3600-second publication limit; cannot verify current line.",
+        "production": "Not generated; no paid calls; original queue retained",
+        "published": false
+      },
+      {
+        "jobId": "75da1dac4385502a861d7fcf099c978afcc87f8c3c72a485e6a474d6e41aa501",
+        "event": "401882777",
+        "kickoff": "2026-12-05T17:30:00Z",
+        "receiptIdentity": "97c624b32c0eb55f7bb70556823744abf520f01b05c316b43db97303a0518548",
+        "issuedAt": "2026-12-01T17:30:58.995052Z",
+        "provider": "DraftKings",
+        "quoteAt": "2026-12-02T17:39:21.860134+00:00",
+        "quoteAgeSeconds": 59119,
+        "unchangedLineInLastSnapshot": true,
+        "reason": "Latest same-channel quote is older than the existing 3600-second publication limit; cannot verify current line.",
+        "production": "Not generated; no paid calls; original queue retained",
+        "published": false
+      },
+      {
+        "jobId": "4415111fd3e1a4c84f9ee08c2b159f537a753ed879efde3dcaa5cc6419c3127c",
+        "event": "401882783",
+        "kickoff": "2026-12-05T20:00:00Z",
+        "receiptIdentity": "28abb0eacdddd039df9d25e751a838444feb7ac2745632114230ccd2a2bbf169",
+        "issuedAt": "2026-12-01T20:01:10.532204Z",
+        "provider": "DraftKings",
+        "quoteAt": "2026-12-02T17:39:21.860134+00:00",
+        "quoteAgeSeconds": 59119,
+        "unchangedLineInLastSnapshot": true,
+        "reason": "Latest same-channel quote is older than the existing 3600-second publication limit; cannot verify current line.",
+        "production": "Not generated; no paid calls; original queue retained",
+        "published": false
+      }
+    ],
+    "holds": {
+      "401882796": {
+        "reason": "User reports Real Betis now gives one goal, replacing the half-goal snapshot; verify current handicap and retain original forecast.",
+        "reportedLine": -1.0,
+        "publish": false
+      }
+    }
+  },
+  "racing": {
+    "nextMeeting": "2026-12-06-ST",
+    "expectedRaces": 11,
+    "confirmedPrePublished": 0,
+    "races": [
+      {
+        "raceId": "2026-12-06-ST-1",
+        "offTime": "2026-12-06T12:45:00+08:00",
+        "status": "scheduled",
+        "sourceStatus": "DECLARED",
+        "activeRunners": 12,
+        "prePublished": false,
+        "deadline": "2026-12-05T18:00:00+08:00",
+        "state": "pending",
+        "overdue": false
+      },
+      {
+        "raceId": "2026-12-06-ST-10",
+        "offTime": "2026-12-06T17:45:00+08:00",
+        "status": "scheduled",
+        "sourceStatus": "DECLARED",
+        "activeRunners": 14,
+        "prePublished": false,
+        "deadline": "2026-12-05T18:00:00+08:00",
+        "state": "pending",
+        "overdue": false
+      },
+      {
+        "raceId": "2026-12-06-ST-11",
+        "offTime": "2026-12-06T18:20:00+08:00",
+        "status": "scheduled",
+        "sourceStatus": "DECLARED",
+        "activeRunners": 14,
+        "prePublished": false,
+        "deadline": "2026-12-05T18:00:00+08:00",
+        "state": "pending",
+        "overdue": false
+      },
+      {
+        "raceId": "2026-12-06-ST-2",
+        "offTime": "2026-12-06T13:15:00+08:00",
+        "status": "scheduled",
+        "sourceStatus": "DECLARED",
+        "activeRunners": 14,
+        "prePublished": false,
+        "deadline": "2026-12-05T18:00:00+08:00",
+        "state": "pending",
+        "overdue": false
+      },
+      {
+        "raceId": "2026-12-06-ST-3",
+        "offTime": "2026-12-06T13:45:00+08:00",
+        "status": "scheduled",
+        "sourceStatus": "DECLARED",
+        "activeRunners": 12,
+        "prePublished": false,
+        "deadline": "2026-12-05T18:00:00+08:00",
+        "state": "pending",
+        "overdue": false
+      },
+      {
+        "raceId": "2026-12-06-ST-4",
+        "offTime": "2026-12-06T14:15:00+08:00",
+        "status": "scheduled",
+        "sourceStatus": "DECLARED",
+        "activeRunners": 12,
+        "prePublished": false,
+        "deadline": "2026-12-05T18:00:00+08:00",
+        "state": "pending",
+        "overdue": false
+      },
+      {
+        "raceId": "2026-12-06-ST-5",
+        "offTime": "2026-12-06T15:05:00+08:00",
+        "status": "scheduled",
+        "sourceStatus": "DECLARED",
+        "activeRunners": 14,
+        "prePublished": false,
+        "deadline": "2026-12-05T18:00:00+08:00",
+        "state": "pending",
+        "overdue": false
+      },
+      {
+        "raceId": "2026-12-06-ST-6",
+        "offTime": "2026-12-06T15:35:00+08:00",
+        "status": "scheduled",
+        "sourceStatus": "DECLARED",
+        "activeRunners": 14,
+        "prePublished": false,
+        "deadline": "2026-12-05T18:00:00+08:00",
+        "state": "pending",
+        "overdue": false
+      },
+      {
+        "raceId": "2026-12-06-ST-7",
+        "offTime": "2026-12-06T16:05:00+08:00",
+        "status": "scheduled",
+        "sourceStatus": "DECLARED",
+        "activeRunners": 14,
+        "prePublished": false,
+        "deadline": "2026-12-05T18:00:00+08:00",
+        "state": "pending",
+        "overdue": false
+      },
+      {
+        "raceId": "2026-12-06-ST-8",
+        "offTime": "2026-12-06T16:35:00+08:00",
+        "status": "scheduled",
+        "sourceStatus": "DECLARED",
+        "activeRunners": 14,
+        "prePublished": false,
+        "deadline": "2026-12-05T18:00:00+08:00",
+        "state": "pending",
+        "overdue": false
+      },
+      {
+        "raceId": "2026-12-06-ST-9",
+        "offTime": "2026-12-06T17:10:00+08:00",
+        "status": "scheduled",
+        "sourceStatus": "DECLARED",
+        "activeRunners": 11,
+        "prePublished": false,
+        "deadline": "2026-12-05T18:00:00+08:00",
+        "state": "pending",
+        "overdue": false
+      }
+    ],
+    "executionWindow": "Server default auto_generate_pre includes today and tomorrow HK cards; 2026-12-06 enters on Dec 5; deadline Dec 5 18:00 HK",
+    "sourceReadiness": "All 11 race cards declared; historical runner coverage not yet certified by generation. Do not label predictions complete.",
+    "knownMissed": [
+      "2026-11-25-HV-1",
+      "2026-11-25-HV-2",
+      "2026-11-29-ST-1",
+      "2026-11-29-ST-10",
+      "2026-11-29-ST-11",
+      "2026-11-29-ST-2",
+      "2026-11-29-ST-3",
+      "2026-11-29-ST-4",
+      "2026-11-29-ST-5",
+      "2026-11-29-ST-6",
+      "2026-11-29-ST-7",
+      "2026-11-29-ST-8",
+      "2026-11-29-ST-9"
+    ],
+    "newMissed": [],
+    "previousProviderIssue": "Nov 29 path still depended on external AI before the Nov 30 local-engine repair; exact historic provider response unverified",
+    "retroactiveForecastsAdded": 0
+  },
+  "worker": {
+    "running": true,
+    "paused": false,
+    "heartbeat": "2026-12-03T09:59:43.235235+00:00"
+  },
+  "scope": "Read-only live audit. No production forecasts, quotes, holds, or media indexes changed. Known ESPN 403 is retried by worker; score fallback does not manufacture fresh odds."
+}
