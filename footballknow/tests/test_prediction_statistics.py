@@ -156,3 +156,39 @@ def test_brief_uses_saved_evidence_and_does_not_request_a_model(tmp_path,monkeyp
     result=brief.read_briefs('football')
     assert len(result.records)==1 and result.records[0].identity=='epl:abc'
     assert result.records[0].sources[0].title=='赛事记录'
+
+
+def backup_result(ledger, row, **changes):
+    from football.football_rounds import RoundEntry
+    record = RoundEntry(id='backup-1', league='epl', season='2026/27', round=11,
+        home='Manchester City', away='Fulham', date='2026-11-21',
+        kickoff=row['kickoff'], status='FT', homeGoals=2, awayGoals=1,
+        updatedAt='2026-11-21T15:00:00Z', source='https://www.thesportsdb.com/api/v1/json/123/eventsround.php')
+    (ledger/'football-rounds.json').write_text(json.dumps({'records':[record.model_copy(update=changes).model_dump()]}))
+
+
+def test_source_outage_settles_frozen_forecast_from_confirmed_backup(ledger):
+    row = save_football(ledger)
+    (ledger/'daily-football.json').write_text(json.dumps({'matches':[row]}))
+    before = (ledger/'football-forecasts.sqlite3').read_bytes()
+    assert fs.read_statistics().records[0].status == 'pending'
+    backup_result(ledger, row)
+    receipt = fs.read_statistics().records[0]
+    assert receipt.status == 'settled' and receipt.exactHit and receipt.asianResult == '赢半'
+    assert receipt.round == '第11轮' and 'thesportsdb.com' in receipt.source
+    assert (ledger/'football-forecasts.sqlite3').read_bytes() == before
+    assert len(fs.read_statistics().records) == 1
+
+
+def test_backup_never_overwrites_confirmed_primary_or_extra_time_result(ledger):
+    row = save_football(ledger); backup_result(ledger, row)
+    (ledger/'daily-football.json').write_text(json.dumps({'matches':[result(row, (1,1))]}))
+    assert fs.read_statistics().records[0].actual == (1,1)
+    (ledger/'daily-football.json').write_text(json.dumps({'matches':[result(row,scope='含加时或点球阶段')]}))
+    assert fs.read_statistics().records[0].status == 'pending'
+
+
+def test_backup_does_not_create_valid_prediction_after_kickoff(ledger):
+    row = save_football(ledger, issued='2026-11-21T12:30:00Z')
+    backup_result(ledger, row)
+    assert fs.read_statistics().records[0].status == 'excluded'

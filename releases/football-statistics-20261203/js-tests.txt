@@ -1,0 +1,1192 @@
+TAP version 13
+# Subtest: seven shoes reconcile settled stakes, returns and net; pending wagers and skipped hands add no money
+ok 1 - seven shoes reconcile settled stakes, returns and net; pending wagers and skipped hands add no money
+  ---
+  duration_ms: 17.2718
+  ...
+# Subtest: current snapshots and reopened runs replace prior summaries without double counting
+ok 2 - current snapshots and reopened runs replace prior summaries without double counting
+  ---
+  duration_ms: 2.7038
+  ...
+# Subtest: cumulative summaries survive the twenty-shoe and twenty-run full-record limits
+ok 3 - cumulative summaries survive the twenty-shoe and twenty-run full-record limits
+  ---
+  duration_ms: 39.2975
+  ...
+# Subtest: legacy and retrospective wagers are included once and retrospective edits recalculate
+ok 4 - legacy and retrospective wagers are included once and retrospective edits recalculate
+  ---
+  duration_ms: 0.7897
+  ...
+# Subtest: unused shoes and viewed prefixes do not count as simulated shoes
+ok 5 - unused shoes and viewed prefixes do not count as simulated shoes
+  ---
+  duration_ms: 0.599
+  ...
+# Subtest: corrupt totals, duplicate identifiers and unsafe monetary sums cannot silently become zero
+ok 6 - corrupt totals, duplicate identifiers and unsafe monetary sums cannot silently become zero
+  ---
+  duration_ms: 0.9441
+  ...
+# Subtest: reset starts a new accounting period while old shoes and runs remain available
+ok 7 - reset starts a new accounting period while old shoes and runs remain available
+  ---
+  duration_ms: 3.486
+  ...
+# Subtest: reset excludes historical retrospective stakes and counts only new additions and newly opened pending bets
+ok 8 - reset excludes historical retrospective stakes and counts only new additions and newly opened pending bets
+  ---
+  duration_ms: 1.8465
+  ...
+# Subtest: explicit whole-shoe review shows 70 hands; entries settle and retain reasoning on reload
+ok 9 - explicit whole-shoe review shows 70 hands; entries settle and retain reasoning on reload
+  ---
+  duration_ms: 1209.9247
+  ...
+# Subtest: shuffle from whole-shoe review returns to a blank manual shoe and preserves previous results
+ok 10 - shuffle from whole-shoe review returns to a blank manual shoe and preserves previous results
+  ---
+  duration_ms: 488.0429
+  ...
+# Subtest: previous sequential wagers and pending drafts survive migration separately from retrospective statistics
+ok 11 - previous sequential wagers and pending drafts survive migration separately from retrospective statistics
+  ---
+  duration_ms: 432.0818
+  ...
+# Subtest: past context excludes the selected and future hands; notes are escaped and rate snapshots stay immutable
+ok 12 - past context excludes the selected and future hands; notes are escaped and rate snapshots stay immutable
+  ---
+  duration_ms: 247.418
+  ...
+# Subtest: the first complete shoe is saved before any wager or selection
+ok 13 - the first complete shoe is saved before any wager or selection
+  ---
+  duration_ms: 248.8892
+  ...
+# Subtest: 26-hand prefix hides future results, skips 27 without a wager, settles 28, and survives reload
+ok 14 - 26-hand prefix hides future results, skips 27 without a wager, settles 28, and survives reload
+  ---
+  duration_ms: 382.5739
+  ...
+# Subtest: changing replay start preserves previous run and retrospective records; last hand stops cleanly
+ok 15 - changing replay start preserves previous run and retrospective records; last hand stops cleanly
+  ---
+  duration_ms: 694.211
+  ...
+# Subtest: a restored review opens as a blank road; manual opening follows the selected shoe and never reveals future hands
+ok 16 - a restored review opens as a blank road; manual opening follows the selected shoe and never reveals future hands
+  ---
+  duration_ms: 174.2169
+  ...
+# Subtest: seven-shoe cumulative panel survives switching, blank new shoes and reload without duplication
+ok 17 - seven-shoe cumulative panel survives switching, blank new shoes and reload without duplication
+  ---
+  duration_ms: 107.5689
+  ...
+# Subtest: damaged or unwritable cumulative storage keeps its original data and blocks discarding the current shoe
+ok 18 - damaged or unwritable cumulative storage keeps its original data and blocks discarding the current shoe
+  ---
+  duration_ms: 46.8668
+  ...
+# Subtest: another tab cumulative update refreshes the panel without writing its older local snapshots back
+ok 19 - another tab cumulative update refreshes the panel without writing its older local snapshots back
+  ---
+  duration_ms: 43.481
+  ...
+# Subtest: reset needs confirmation, retains fixed shoe and progress, then counts subsequent settlements from zero
+ok 20 - reset needs confirmation, retains fixed shoe and progress, then counts subsequent settlements from zero
+  ---
+  duration_ms: 191.6336
+  ...
+# Subtest: prefix counts all hands including ties; skips never enter wager totals and payout rates stay fixed
+ok 21 - prefix counts all hands including ties; skips never enter wager totals and payout rates stay fixed
+  ---
+  duration_ms: 13.0333
+  ...
+# Subtest: invalid starts, damaged records and actions past 70 are rejected without changing the deck
+ok 22 - invalid starts, damaged records and actions past 70 are rejected without changing the deck
+  ---
+  duration_ms: 2.9274
+  ...
+# Subtest: a tie advances exactly one numbered hand even though the big road does not advance
+ok 23 - a tie advances exactly one numbered hand even though the big road does not advance
+  ---
+  duration_ms: 1.3449
+  ...
+# Subtest: 8 decks contain each suit/rank eight times and deals never replace a card
+ok 24 - 8 decks contain each suit/rank eight times and deals never replace a card
+  ---
+  duration_ms: 9.6267
+  ...
+# Subtest: third card table agrees with all 88 banker/player-third combinations
+ok 25 - third card table agrees with all 88 banker/player-third combinations
+  ---
+  duration_ms: 0.2305
+  ...
+# Subtest: naturals, rank pairs and Lucky 6/7 use dealt cards and final winner
+ok 26 - naturals, rank pairs and Lucky 6/7 use dealt cards and final winner
+  ---
+  duration_ms: 0.5861
+  ...
+# Subtest: settlement includes returned principal, commission, tie pushes and independent side bets
+ok 27 - settlement includes returned principal, commission, tie pushes and independent side bets
+  ---
+  duration_ms: 1.0216
+  ...
+# Subtest: big road ignores tie advancement, retains initial ties and turns at six rows without collisions
+ok 28 - big road ignores tie advancement, retains initial ties and turns at six rows without collisions
+  ---
+  duration_ms: 0.5388
+  ...
+# Subtest: derived roads compare logical streak depths, including dragon tails, rather than banker/player colors
+ok 29 - derived roads compare logical streak depths, including dragon tails, rather than banker/player colors
+  ---
+  duration_ms: 1.4806
+  ...
+# Subtest: saved shoe preserves pending bets and historical rates and rejects corrupted cards
+ok 30 - saved shoe preserves pending bets and historical rates and rejects corrupted cards
+  ---
+  duration_ms: 5.6531
+  ...
+# Subtest: pedigrees distinguish paternal and maternal-grandsire branches and reject unverified links
+ok 31 - pedigrees distinguish paternal and maternal-grandsire branches and reject unverified links
+  ---
+  duration_ms: 5.296
+  ...
+# Subtest: cyclic or conflicting ancestry never creates a family match
+ok 32 - cyclic or conflicting ancestry never creates a family match
+  ---
+  duration_ms: 0.4256
+  ...
+# Subtest: scenario positions stay bounded, lack of history stays absent and fast pace alters conditions
+ok 33 - scenario positions stay bounded, lack of history stays absent and fast pace alters conditions
+  ---
+  duration_ms: 1.0906
+  ...
+# Subtest: match research cannot cross leagues, legs or home-away identity
+ok 34 - match research cannot cross leagues, legs or home-away identity
+  ---
+  duration_ms: 0.4074
+  ...
+# Subtest: appointment inclusive, successor exclusive, chronological live and expected fixture numbers
+ok 35 - appointment inclusive, successor exclusive, chronological live and expected fixture numbers
+  ---
+  duration_ms: 4.1007
+  ...
+# Subtest: departure alone gives no new coach sequence; earlier appointment uses collected ordinal
+ok 36 - departure alone gives no new coach sequence; earlier appointment uses collected ordinal
+  ---
+  duration_ms: 0.9971
+  ...
+# Subtest: deduplicates aliases transitively; excludes other competitions and unplayed cancelled/postponed games
+ok 37 - deduplicates aliases transitively; excludes other competitions and unplayed cancelled/postponed games
+  ---
+  duration_ms: 1.207
+  ...
+# Subtest: same day fixtures follow kickoff order and fixture ids do not merge different seasons
+ok 38 - same day fixtures follow kickoff order and fixture ids do not merge different seasons
+  ---
+  duration_ms: 0.6936
+  ...
+# Subtest: overdue scheduled game stays provisional and does not shift the next expected number
+ok 39 - overdue scheduled game stays provisional and does not shift the next expected number
+  ---
+  duration_ms: 0.5653
+  ...
+# Subtest: Espanyol real snapshots and rendered links expose first win and every tenure match by default
+ok 40 - Espanyol real snapshots and rendered links expose first win and every tenure match by default
+  ---
+  duration_ms: 271.2526
+  ...
+# Subtest: all tenure results and concise lineup changes are rendered with sources
+ok 41 - all tenure results and concise lineup changes are rendered with sources
+  ---
+  duration_ms: 3.5345
+  ...
+# Subtest: 30-day filter includes exact boundary and excludes future and missing dates
+ok 42 - 30-day filter includes exact boundary and excludes future and missing dates
+  ---
+  duration_ms: 0.9958
+  ...
+# Subtest: lineup changes use stable player identities and actual adjacent match
+ok 43 - lineup changes use stable player identities and actual adjacent match
+  ---
+  duration_ms: 1.8812
+  ...
+# Subtest: wrong fixture and other league lineups never supply a comparison
+ok 44 - wrong fixture and other league lineups never supply a comparison
+  ---
+  duration_ms: 0.1833
+  ...
+# Subtest: postponements excluded; an overdue unknown result remains the immediate baseline
+ok 45 - postponements excluded; an overdue unknown result remains the immediate baseline
+  ---
+  duration_ms: 0.3916
+  ...
+# Subtest: all known club competitions join without league team ID collisions
+ok 46 - all known club competitions join without league team ID collisions
+  ---
+  duration_ms: 0.586
+  ...
+# Subtest: same coach change appears once across domestic and Champions League views
+ok 47 - same coach change appears once across domestic and Champions League views
+  ---
+  duration_ms: 0.4113
+  ...
+# Subtest: decimal stake and odds produce exact cent-level returns
+ok 48 - decimal stake and odds produce exact cent-level returns
+  ---
+  duration_ms: 1.3419
+  ...
+# Subtest: pending stakes are reserved and voids do not inflate ROI
+ok 49 - pending stakes are reserved and voids do not inflate ROI
+  ---
+  duration_ms: 0.3667
+  ...
+# Subtest: invalid numerical inputs cannot poison the account
+ok 50 - invalid numerical inputs cannot poison the account
+  ---
+  duration_ms: 1.9278
+  ...
+# Subtest: backup validation rejects duplicate records and impossible balances
+ok 51 - backup validation rejects duplicate records and impossible balances
+  ---
+  duration_ms: 1.9917
+  ...
+# Subtest: calendar dates cannot roll into another month during backup import
+ok 52 - calendar dates cannot roll into another month during backup import
+  ---
+  duration_ms: 0.4041
+  ...
+# Subtest: finished matches compare saved pregame prices without substituting live odds
+ok 53 - finished matches compare saved pregame prices without substituting live odds
+  ---
+  duration_ms: 1.9996
+  ...
+# Subtest: handicap alerts require comparable providers and exclude live and manual prices
+ok 54 - handicap alerts require comparable providers and exclude live and manual prices
+  ---
+  duration_ms: 1.2447
+  ...
+# Subtest: historical handicap alerts keep home-away direction and require two samples
+ok 55 - historical handicap alerts keep home-away direction and require two samples
+  ---
+  duration_ms: 14.688
+  ...
+# Subtest: global fixtures sort chronologically within the Hong Kong calendar day
+ok 56 - global fixtures sort chronologically within the Hong Kong calendar day
+  ---
+  duration_ms: 16.5563
+  ...
+# Subtest: matching Chinese labels merge source name aliases only at the exact kickoff
+ok 57 - matching Chinese labels merge source name aliases only at the exact kickoff
+  ---
+  duration_ms: 2.9201
+  ...
+# Subtest: alerts cover retreat, direction reversal and price movements with an unchanged line
+ok 58 - alerts cover retreat, direction reversal and price movements with an unchanged line
+  ---
+  duration_ms: 0.8308
+  ...
+# Subtest: totals and three-way prices use their own market and selection
+ok 59 - totals and three-way prices use their own market and selection
+  ---
+  duration_ms: 0.5831
+  ...
+# Subtest: legacy motivation shows objective facts by default and retains unsupported guesses only in closed audit
+ok 60 - legacy motivation shows objective facts by default and retains unsupported guesses only in closed audit
+  ---
+  duration_ms: 132.4959
+  ...
+# Subtest: new motivation and absent snapshots use actual context and separate conditional scenarios from goals
+ok 61 - new motivation and absent snapshots use actual context and separate conditional scenarios from goals
+  ---
+  duration_ms: 34.592
+  ...
+# Subtest: newer league final replaces stale global scheduled score without duplicate cards
+ok 62 - newer league final replaces stale global scheduled score without duplicate cards
+  ---
+  duration_ms: 27.4597
+  ...
+# Subtest: a newer global correction keeps its result instead of an older league score
+ok 63 - a newer global correction keeps its result instead of an older league score
+  ---
+  duration_ms: 0.6367
+  ...
+# Subtest: confirmed final scores are not labelled delayed just because the feed is old
+ok 64 - confirmed final scores are not labelled delayed just because the feed is old
+  ---
+  duration_ms: 0.3864
+  ...
+# Subtest: a historical date still selects local fixtures independently of real now
+ok 65 - a historical date still selects local fixtures independently of real now
+  ---
+  duration_ms: 0.4398
+  ...
+# Subtest: entity links retain prose, avoid nested links and handle both spellings
+ok 66 - entity links retain prose, avoid nested links and handle both spellings
+  ---
+  duration_ms: 125.9969
+  ...
+# Subtest: canonical identity prevents cross-league id collisions and ambiguous aliases
+ok 67 - canonical identity prevents cross-league id collisions and ambiguous aliases
+  ---
+  duration_ms: 1.025
+  ...
+# Subtest: HTML-looking and regex-special entity names remain safe text
+ok 68 - HTML-looking and regex-special entity names remain safe text
+  ---
+  duration_ms: 11.7679
+  ...
+# Subtest: quote layout puts stock price and change first without losing following controls
+ok 69 - quote layout puts stock price and change first without losing following controls
+  ---
+  duration_ms: 27.7514
+  ...
+# Subtest: detailed review exposes timeline, exact claims, causal limits, odds and prospective checks
+ok 70 - detailed review exposes timeline, exact claims, causal limits, odds and prospective checks
+  ---
+  duration_ms: 153.5415
+  ...
+# Subtest: all user-provided text is escaped and malformed links cannot inject executable content
+ok 71 - all user-provided text is escaped and malformed links cannot inject executable content
+  ---
+  duration_ms: 28.4375
+  ...
+# Subtest: generated prose shows readable evidence numbers rather than storage identifiers
+ok 72 - generated prose shows readable evidence numbers rather than storage identifiers
+  ---
+  duration_ms: 17.4126
+  ...
+# Subtest: source href allows HTTP(S) and safe single-slash paths only
+ok 73 - source href allows HTTP(S) and safe single-slash paths only
+  ---
+  duration_ms: 170.8902
+  ...
+# Subtest: awaiting and limited reports show facts without implying finished reasoning
+ok 74 - awaiting and limited reports show facts without implying finished reasoning
+  ---
+  duration_ms: 20.9764
+  ...
+# Subtest: missing original never renders invented claim audits or method omissions
+ok 75 - missing original never renders invented claim audits or method omissions
+  ---
+  duration_ms: 10.3028
+  ...
+# Subtest: citation clicks open evidence and focus the matching fact without changing the SPA route
+ok 76 - citation clicks open evidence and focus the matching fact without changing the SPA route
+  ---
+  duration_ms: 23.6023
+  ...
+# Subtest: revision-prefixed anchors remain distinct across reports and invalid references are omitted
+ok 77 - revision-prefixed anchors remain distinct across reports and invalid references are omitted
+  ---
+  duration_ms: 21.8952
+  ...
+# Subtest: empty input returns no fake review and stocks use the market comparison label
+ok 78 - empty input returns no fake review and stocks use the market comparison label
+  ---
+  duration_ms: 15.911
+  ...
+# Subtest: football and stock panels render factual reviews for empty originals and never score null as failure
+ok 79 - football and stock panels render factual reviews for empty originals and never score null as failure
+  ---
+  duration_ms: 113.2027
+  ...
+# Subtest: automatic football and racing settlement surfaces use detailed review while forecasts remain brief
+ok 80 - automatic football and racing settlement surfaces use detailed review while forecasts remain brief
+  ---
+  duration_ms: 77.5664
+  ...
+# Subtest: compact opt-in preserves content and visible summary and turning points while collapsing details
+ok 81 - compact opt-in preserves content and visible summary and turning points while collapsing details
+  ---
+  duration_ms: 53.3636
+  ...
+# Subtest: combined feed accepts the original EPL archive and all four named competitions
+ok 82 - combined feed accepts the original EPL archive and all four named competitions
+  ---
+  duration_ms: 355.4895
+  ...
+# Subtest: financial displays distinguish absent values, zero and reporting units
+ok 83 - financial displays distinguish absent values, zero and reporting units
+  ---
+  duration_ms: 13.0141
+  ...
+# Subtest: opening and closing comparison never mixes providers or treats early CSV odds as opening
+ok 84 - opening and closing comparison never mixes providers or treats early CSV odds as opening
+  ---
+  duration_ms: 1.6038
+  ...
+# Subtest: manual correct-score records require a real score key and past quote time
+ok 85 - manual correct-score records require a real score key and past quote time
+  ---
+  duration_ms: 0.8433
+  ...
+# Subtest: event order preserves periods and stoppage time
+ok 86 - event order preserves periods and stoppage time
+  ---
+  duration_ms: 0.4741
+  ...
+# Subtest: rivals require repeated confirmed games and transfer range belongs to the club
+ok 87 - rivals require repeated confirmed games and transfer range belongs to the club
+  ---
+  duration_ms: 0.6047
+  ...
+# Subtest: deliberately paused synchronization is explicitly labelled
+ok 88 - deliberately paused synchronization is explicitly labelled
+  ---
+  duration_ms: 0.3254
+  ...
+# Subtest: per-share earnings retain their reported scale
+ok 89 - per-share earnings retain their reported scale
+  ---
+  duration_ms: 0.3067
+  ...
+# Subtest: industry, exchange scope and bilingual search combine independently
+ok 90 - industry, exchange scope and bilingual search combine independently
+  ---
+  duration_ms: 4.0119
+  ...
+# Subtest: category totals include unclassified stocks without inventing an industry
+ok 91 - category totals include unclassified stocks without inventing an industry
+  ---
+  duration_ms: 0.7328
+  ...
+# Subtest: other industry includes classified sectors outside the four shortcuts and combines with scope and search
+ok 92 - other industry includes classified sectors outside the four shortcuts and combines with scope and search
+  ---
+  duration_ms: 2.4446
+  ...
+# Subtest: both fixed slots appear before prediction exists for supported competitions
+ok 93 - both fixed slots appear before prediction exists for supported competitions
+  ---
+  duration_ms: 19.341
+  ...
+# Subtest: reports retain their score timestamp handicap and escaped evidence
+ok 94 - reports retain their score timestamp handicap and escaped evidence
+  ---
+  duration_ms: 47.693
+  ...
+# Subtest: rescheduling and opponent changes prevent stale report reuse
+ok 95 - rescheduling and opponent changes prevent stale report reuse
+  ---
+  duration_ms: 0.3158
+  ...
+# Subtest: forecast analysis scope is only Champions League and four major leagues
+ok 96 - forecast analysis scope is only Champions League and four major leagues
+  ---
+  duration_ms: 0.8356
+  ...
+# Subtest: dated fallback quotes are visibly distinguished from live quotes
+ok 97 - dated fallback quotes are visibly distinguished from live quotes
+  ---
+  duration_ms: 10.2969
+  ...
+# Subtest: both forecast stages keep conclusions visible with distinct stable disclosure keys
+ok 98 - both forecast stages keep conclusions visible with distinct stable disclosure keys
+  ---
+  duration_ms: 26.5623
+  ...
+# Subtest: score scenario separates match winner from handicap result including quarter lines
+ok 99 - score scenario separates match winner from handicap result including quarter lines
+  ---
+  duration_ms: 22.0885
+  ...
+# Subtest: pre-game amendment shows corrected evidence while preserving original forecast in closed audit
+ok 100 - pre-game amendment shows corrected evidence while preserving original forecast in closed audit
+  ---
+  duration_ms: 6.3634
+  ...
+# Subtest: match tabs retain live controls and support direct selection and keyboard navigation
+ok 101 - match tabs retain live controls and support direct selection and keyboard navigation
+  ---
+  duration_ms: 31.6763
+  ...
+# Subtest: library league switches stay in database rather than redirecting to fixtures
+ok 102 - library league switches stay in database rather than redirecting to fixtures
+  ---
+  duration_ms: 13.8672
+  ...
+# Subtest: pre-match form excludes the current game future games missing scores and same-day date-only records
+ok 103 - pre-match form excludes the current game future games missing scores and same-day date-only records
+  ---
+  duration_ms: 23.4098
+  ...
+# Subtest: only four leagues and Champions League carry analysis
+ok 104 - only four leagues and Champions League carry analysis
+  ---
+  duration_ms: 0.8083
+  ...
+# Subtest: real three-season sample reconciles to league and signed handicap totals
+ok 105 - real three-season sample reconciles to league and signed handicap totals
+  ---
+  duration_ms: 2.0669
+  ...
+# Subtest: half-ball example distinguishes preselected two-score coverage from conditional share
+ok 106 - half-ball example distinguishes preselected two-score coverage from conditional share
+  ---
+  duration_ms: 215.8288
+  ...
+# Subtest: league and season filters actually change denominators and survive rerender
+ok 107 - league and season filters actually change denominators and survive rerender
+  ---
+  duration_ms: 232.501
+  ...
+# Subtest: unmounted loading cannot replace another page
+ok 108 - unmounted loading cannot replace another page
+  ---
+  duration_ms: 18.2304
+  ...
+# Subtest: failed fetch offers functional retry and sources cannot become script links
+ok 109 - failed fetch offers functional retry and sources cannot become script links
+  ---
+  duration_ms: 116.8729
+  ...
+# Subtest: unknown filters cannot silently show combined data
+ok 110 - unknown filters cannot silently show combined data
+  ---
+  duration_ms: 1.059
+  ...
+# Subtest: trend is chronological, preserves missing gaps and excludes duplicate and incomplete fixtures
+ok 111 - trend is chronological, preserves missing gaps and excludes duplicate and incomplete fixtures
+  ---
+  duration_ms: 22.2025
+  ...
+# Subtest: away chart reverses home handicap and half outcomes
+ok 112 - away chart reverses home handicap and half outcomes
+  ---
+  duration_ms: 0.4342
+  ...
+# Subtest: scope limit counts finished fixtures, including missing prices, without promoting stale results
+ok 113 - scope limit counts finished fixtures, including missing prices, without promoting stale results
+  ---
+  duration_ms: 0.4377
+  ...
+# Subtest: startup: home-success
+ok 114 - startup: home-success
+  ---
+  duration_ms: 4100.5373
+  ...
+# Subtest: startup: home-failure
+ok 115 - startup: home-failure
+  ---
+  duration_ms: 1674.8441
+  ...
+# Subtest: startup: teams-deeplink
+ok 116 - startup: teams-deeplink
+  ---
+  duration_ms: 1239.0883
+  ...
+# Subtest: startup: navigate-sponsors
+ok 117 - startup: navigate-sponsors
+  ---
+  duration_ms: 1127.4836
+  ...
+# Subtest: startup: navigate-teams
+ok 118 - startup: navigate-teams
+  ---
+  duration_ms: 1088.8237
+  ...
+# Subtest: startup: navigate-sponsors-failure
+ok 119 - startup: navigate-sponsors-failure
+  ---
+  duration_ms: 1050.5189
+  ...
+# Subtest: odds convert to margin-free probabilities and reject incomplete quotes
+ok 120 - odds convert to margin-free probabilities and reject incomplete quotes
+  ---
+  duration_ms: 5.5049
+  ...
+# Subtest: season figures count only confirmed results of the chosen competition
+ok 121 - season figures count only confirmed results of the chosen competition
+  ---
+  duration_ms: 17.1759
+  ...
+# Subtest: countdown wording
+ok 122 - countdown wording
+  ---
+  duration_ms: 0.397
+  ...
+# Subtest: comparison marks the better side per metric
+ok 123 - comparison marks the better side per metric
+  ---
+  duration_ms: 0.9999
+  ...
+# Subtest: job names and overall sync health
+ok 124 - job names and overall sync health
+  ---
+  duration_ms: 0.93
+  ...
+# Subtest: team season record splits home and away
+ok 125 - team season record splits home and away
+  ---
+  duration_ms: 0.5599
+  ...
+# Subtest: age, ranked boards and radar geometry
+ok 126 - age, ranked boards and radar geometry
+  ---
+  duration_ms: 0.9142
+  ...
+# Subtest: kelly index needs two bookmakers and price movement keeps opening and latest
+ok 127 - kelly index needs two bookmakers and price movement keeps opening and latest
+  ---
+  duration_ms: 1.0171
+  ...
+# Subtest: alerts fire for followed clubs only
+ok 128 - alerts fire for followed clubs only
+  ---
+  duration_ms: 1.121
+  ...
+# Subtest: quality report counts coverage and flags suspicious records
+ok 129 - quality report counts coverage and flags suspicious records
+  ---
+  duration_ms: 1.4986
+  ...
+# Subtest: event sentences are composed from structured fields
+ok 130 - event sentences are composed from structured fields
+  ---
+  duration_ms: 0.4782
+  ...
+# Subtest: dialogue posts a JSON object, carries followup history and clears local conversation
+ok 131 - dialogue posts a JSON object, carries followup history and clears local conversation
+  ---
+  duration_ms: 286.9421
+  ...
+# Subtest: all published editorials have sources and actual local photographs
+ok 132 - all published editorials have sources and actual local photographs
+  ---
+  duration_ms: 32.6806
+  ...
+# Subtest: club search, manual odds, locked simulation, two-step settlement and backup restoration
+ok 133 - club search, manual odds, locked simulation, two-step settlement and backup restoration
+  ---
+  duration_ms: 3072.9425
+  ...
+# Subtest: all ten volumes preserve source text, verses, mantra and final conclusion
+ok 134 - all ten volumes preserve source text, verses, mantra and final conclusion
+  ---
+  duration_ms: 3.8623
+  ...
+# Subtest: home has left-side categories and omits removed shortcuts and copy
+ok 135 - home has left-side categories and omits removed shortcuts and copy
+  ---
+  duration_ms: 353.7518
+  ...
+# Subtest: new categories and all ten chapters can be opened and searched
+ok 136 - new categories and all ten chapters can be opened and searched
+  ---
+  duration_ms: 1555.9717
+  ...
+# Subtest: Mandarin and Cantonese recordings work without installed speech voices
+ok 137 - Mandarin and Cantonese recordings work without installed speech voices
+  ---
+  duration_ms: 364.3263
+  ...
+# Subtest: exactly 108 complete original segments stop and reset safely
+ok 138 - exactly 108 complete original segments stop and reset safely
+  ---
+  duration_ms: 781.2309
+  ...
+# Subtest: pause resumes the same original segment without adding a count
+ok 139 - pause resumes the same original segment without adding a count
+  ---
+  duration_ms: 79.3028
+  ...
+# Subtest: seeking past the chant never counts an incomplete round
+ok 140 - seeking past the chant never counts an incomplete round
+  ---
+  duration_ms: 99.1162
+  ...
+# Subtest: pause during buffering stays paused when the player becomes ready
+ok 141 - pause during buffering stays paused when the player becomes ready
+  ---
+  duration_ms: 85.8878
+  ...
+# Original recording playback error MthStAd4YKI 100
+# Subtest: errors, source changes, close and leaving discard unfinished audio
+ok 142 - errors, source changes, close and leaving discard unfinished audio
+  ---
+  duration_ms: 147.022
+  ...
+# Subtest: saved completion does not autoplay, and a blocked player can be started directly
+ok 143 - saved completion does not autoplay, and a blocked player can be started directly
+  ---
+  duration_ms: 101.1785
+  ...
+# Subtest: collapsing reading options stops original audio and discards pending playback
+ok 144 - collapsing reading options stops original audio and discards pending playback
+  ---
+  duration_ms: 159.113
+  ...
+# Subtest: ysz: exactly 108 complete readings, then stop and reset
+ok 145 - ysz: exactly 108 complete readings, then stop and reset
+  ---
+  duration_ms: 752.0596
+  ...
+# Subtest: dbz: exactly 108 complete readings, then stop and reset
+ok 146 - dbz: exactly 108 complete readings, then stop and reset
+  ---
+  duration_ms: 1087.9574
+  ...
+# Subtest: pause and language changes keep completed rounds and reject canceled callbacks
+ok 147 - pause and language changes keep completed rounds and reject canceled callbacks
+  ---
+  duration_ms: 49.1483
+  ...
+# Subtest: partial preview, errors, stop and navigation do not falsely finish a reading
+ok 148 - partial preview, errors, stop and navigation do not falsely finish a reading
+  ---
+  duration_ms: 109.4511
+  ...
+# Subtest: refresh restores only full rounds and finished sessions never autoplay
+ok 149 - refresh restores only full rounds and finished sessions never autoplay
+  ---
+  duration_ms: 109.7335
+  ...
+# Subtest: unavailable Cantonese never silently falls back to Mandarin
+ok 150 - unavailable Cantonese never silently falls back to Mandarin
+  ---
+  duration_ms: 55.9125
+  ...
+# Subtest: empty voices do not schedule delayed speech after leaving the reader
+ok 151 - empty voices do not schedule delayed speech after leaving the reader
+  ---
+  duration_ms: 71.2725
+  ...
+# Subtest: invalid saved counts are rejected and failed saving is visible
+ok 152 - invalid saved counts are rejected and failed saving is visible
+  ---
+  duration_ms: 30.5793
+  ...
+# Subtest: ordinary books retain single-reading controls without repetition
+ok 153 - ordinary books retain single-reading controls without repetition
+  ---
+  duration_ms: 31.8861
+  ...
+# Subtest: reading starts silent, text taps stay silent, and closing cancels speech
+ok 154 - reading starts silent, text taps stay silent, and closing cancels speech
+  ---
+  duration_ms: 104.6434
+  ...
+# Subtest: original playback requests 2x and reports only confirmed playback speed
+ok 155 - original playback requests 2x and reports only confirmed playback speed
+  ---
+  duration_ms: 186.9691
+  ...
+# Original recording playback error DgI1TFjxUBQ undefined
+# Subtest: unavailable rates and playback errors expose accurate status and original link
+ok 156 - unavailable rates and playback errors expose accurate status and original link
+  ---
+  duration_ms: 44.3069
+  ...
+# Subtest: changing editions destroys the current player and updates the source
+ok 157 - changing editions destroys the current player and updates the source
+  ---
+  duration_ms: 56.6089
+  ...
+# Subtest: closing while the API loads prevents delayed playback
+ok 158 - closing while the API loads prevents delayed playback
+  ---
+  duration_ms: 35.9666
+  ...
+# Subtest: verified catalogue selects the matching volume and leaves lectures unpromoted
+ok 159 - verified catalogue selects the matching volume and leaves lectures unpromoted
+  ---
+  duration_ms: 26.4231
+  ...
+# Subtest: Medicine Buddha ending retains the sutra ending followed by the verified dedication
+ok 160 - Medicine Buddha ending retains the sutra ending followed by the verified dedication
+  ---
+  duration_ms: 4.4275
+  ...
+# Subtest: Medicine Buddha recitation includes the verified middle passages in source order
+ok 161 - Medicine Buddha recitation includes the verified middle passages in source order
+  ---
+  duration_ms: 5.9055
+  ...
+# Subtest: league links preserve selected league and restrict snapshot directories
+ok 162 - league links preserve selected league and restrict snapshot directories
+  ---
+  duration_ms: 2.1406
+  ...
+# Subtest: live snapshot must belong to the selected league
+ok 163 - live snapshot must belong to the selected league
+  ---
+  duration_ms: 8.5355
+  ...
+# Subtest: postponed fixtures keep old record aliases and historical odds without crossing seasons
+ok 164 - postponed fixtures keep old record aliases and historical odds without crossing seasons
+  ---
+  duration_ms: 24.0502
+  ...
+# Subtest: unavailable or old live snapshots are visibly stale
+ok 165 - unavailable or old live snapshots are visibly stale
+  ---
+  duration_ms: 4.6392
+  ...
+# Subtest: loading and matching failure are visible outside folded evidence
+ok 166 - loading and matching failure are visible outside folded evidence
+  ---
+  duration_ms: 60.679
+  ...
+# Subtest: missing research and unavailable forecast never leave an empty prediction panel
+ok 167 - missing research and unavailable forecast never leave an empty prediction panel
+  ---
+  duration_ms: 47.3928
+  ...
+# Subtest: a temporary forecast failure retains the last verified forecast with a visible status
+ok 168 - a temporary forecast failure retains the last verified forecast with a visible status
+  ---
+  duration_ms: 60.9285
+  ...
+# Subtest: refresh preserves opened prediction evidence while other details stay folded
+ok 169 - refresh preserves opened prediction evidence while other details stay folded
+  ---
+  duration_ms: 42.9659
+  ...
+# Subtest: a player profile opens before match facts have been published
+ok 170 - a player profile opens before match facts have been published
+  ---
+  duration_ms: 1.5353
+  ...
+# Subtest: adopted selects confirmed final once; versions remain independently comparable
+ok 171 - adopted selects confirmed final once; versions remain independently comparable
+  ---
+  duration_ms: 2.4273
+  ...
+# Subtest: pushes passes pending and void do not inflate Asian hit denominator
+ok 172 - pushes passes pending and void do not inflate Asian hit denominator
+  ---
+  duration_ms: 0.4582
+  ...
+# Subtest: simulation follows the fixed 660 stake and includes losing pairs
+ok 173 - simulation follows the fixed 660 stake and includes losing pairs
+  ---
+  duration_ms: 0.8964
+  ...
+# Subtest: pending stake not declared lost; withdrawals refunded and removed from denominator
+ok 174 - pending stake not declared lost; withdrawals refunded and removed from denominator
+  ---
+  duration_ms: 0.6071
+  ...
+# Subtest: homepage celebrations remain disabled even for winning high-dividend meetings
+ok 175 - homepage celebrations remain disabled even for winning high-dividend meetings
+  ---
+  duration_ms: 17.7454
+  ...
+# Subtest: start at this round including already finished games; retain future seasons
+ok 176 - start at this round including already finished games; retain future seasons
+  ---
+  duration_ms: 0.8514
+  ...
+# Subtest: new finals update a partial round without waiting for round closure
+ok 177 - new finals update a partial round without waiting for round closure
+  ---
+  duration_ms: 0.3173
+  ...
+# Subtest: football 100 handicap and 50 exact score use saved prices and quarter settlement
+ok 178 - football 100 handicap and 50 exact score use saved prices and quarter settlement
+  ---
+  duration_ms: 1.0955
+  ...
+# Subtest: missing pregame prices cannot be used to fabricate money or losses
+ok 179 - missing pregame prices cannot be used to fabricate money or losses
+  ---
+  duration_ms: 0.6523
+  ...
+# Subtest: win coverage is per race while place and pair hit rates count every valid selection
+ok 180 - win coverage is per race while place and pair hit rates count every valid selection
+  ---
+  duration_ms: 1.3891
+  ...
+# Subtest: two score candidates share the fixed 50 budget and settle independently
+ok 181 - two score candidates share the fixed 50 budget and settle independently
+  ---
+  duration_ms: 1.6564
+  ...
+# Subtest: unknown rounds within the tracking period stay visible and are not counted twice when mapped
+ok 182 - unknown rounds within the tracking period stay visible and are not counted twice when mapped
+  ---
+  duration_ms: 0.4564
+  ...
+# Subtest: horse details expose dated evidence without executing source text
+ok 183 - horse details expose dated evidence without executing source text
+  ---
+  duration_ms: 53.0147
+  ...
+# Subtest: race summary escapes names and links the correct horse
+ok 184 - race summary escapes names and links the correct horse
+  ---
+  duration_ms: 14.8759
+  ...
+# Subtest: withdrawn horses are removed and retrospective observations have no validation table
+ok 185 - withdrawn horses are removed and retrospective observations have no validation table
+  ---
+  duration_ms: 3.015
+  ...
+# Subtest: post-race comparison distinguishes pending ratings and withdrawals
+ok 186 - post-race comparison distinguishes pending ratings and withdrawals
+  ---
+  duration_ms: 5.4887
+  ...
+# Subtest: replay points to official Chinese video for the exact completed race
+ok 187 - replay points to official Chinese video for the exact completed race
+  ---
+  duration_ms: 5.5001
+  ...
+# Subtest: future cancelled and invalid races have no replay link
+ok 188 - future cancelled and invalid races have no replay link
+  ---
+  duration_ms: 0.3875
+  ...
+# Subtest: a horse past run links to the replay of that exact race
+ok 189 - a horse past run links to the replay of that exact race
+  ---
+  duration_ms: 3.343
+  ...
+# Subtest: withdrawn, overseas, future and mismatched past runs have no replay
+ok 190 - withdrawn, overseas, future and mismatched past runs have no replay
+  ---
+  duration_ms: 0.647
+  ...
+# Subtest: place summary prominently shows one of three horses, the losing whole stake and no false full hit rate
+ok 191 - place summary prominently shows one of three horses, the losing whole stake and no false full hit rate
+  ---
+  duration_ms: 64.3324
+  ...
+# Subtest: legacy homepage caller clears a previous celebration without making a statistics request
+ok 192 - legacy homepage caller clears a previous celebration without making a statistics request
+  ---
+  duration_ms: 1.6074
+  ...
+# Subtest: daily trainer grouping retains race order and counts only official non-withdrawn places
+ok 193 - daily trainer grouping retains race order and counts only official non-withdrawn places
+  ---
+  duration_ms: 2.973
+  ...
+# Subtest: portal includes Chinese only and sorts across categories by publication time
+ok 194 - portal includes Chinese only and sorts across categories by publication time
+  ---
+  duration_ms: 0.6087
+  ...
+# Subtest: pool view separates recorded prices from official dividends and escapes horse names
+ok 195 - pool view separates recorded prices from official dividends and escapes horse names
+  ---
+  duration_ms: 27.6792
+  ...
+# Subtest: race fact amendments retain the pick and original narrative with dated quote and training evidence
+ok 196 - race fact amendments retain the pick and original narrative with dated quote and training evidence
+  ---
+  duration_ms: 62.7957
+  ...
+# Subtest: forecast coverage exposes missing races separately from accuracy
+ok 197 - forecast coverage exposes missing races separately from accuracy
+  ---
+  duration_ms: 8.567
+  ...
+# Subtest: blocked forecasts display the saved failure instead of a generic waiting message
+ok 198 - blocked forecasts display the saved failure instead of a generic waiting message
+  ---
+  duration_ms: 7.6634
+  ...
+# Subtest: tables reject cross-competition data and inconsistent counts
+ok 199 - tables reject cross-competition data and inconsistent counts
+  ---
+  duration_ms: 1.3992
+  ...
+# Subtest: team metrics do not mix an older discipline sample into goals per game
+ok 200 - team metrics do not mix an older discipline sample into goals per game
+  ---
+  duration_ms: 17.5036
+  ...
+# Subtest: follows stay within the selected league and h2h excludes future games
+ok 201 - follows stay within the selected league and h2h excludes future games
+  ---
+  duration_ms: 2.5699
+  ...
+# Subtest: a recommendation video is tied to the original event and horse, with silent on-demand playback
+ok 202 - a recommendation video is tied to the original event and horse, with silent on-demand playback
+  ---
+  duration_ms: 14.6614
+  ...
+# Subtest: football clip must match frozen stage, issue time, handicap and both scores
+ok 203 - football clip must match frozen stage, issue time, handicap and both scores
+  ---
+  duration_ms: 0.4909
+  ...
+# Subtest: verified daily final updates a pending club fixture despite a newer provisional feed
+ok 204 - verified daily final updates a pending club fixture despite a newer provisional feed
+  ---
+  duration_ms: 1.6551
+  ...
+# Subtest: kickoff, competition, season and both opponents must agree
+ok 205 - kickoff, competition, season and both opponents must agree
+  ---
+  duration_ms: 0.293
+  ...
+# Subtest: unconfirmed, extra-time or missing scores never become settled finals
+ok 206 - unconfirmed, extra-time or missing scores never become settled finals
+  ---
+  duration_ms: 0.204
+  ...
+# Subtest: a final survives stale scheduled data and newer finals can correct scores
+ok 207 - a final survives stale scheduled data and newer finals can correct scores
+  ---
+  duration_ms: 0.5556
+  ...
+# Subtest: quarter lines split negative and positive handicaps correctly
+ok 208 - quarter lines split negative and positive handicaps correctly
+  ---
+  duration_ms: 1.2974
+  ...
+# Subtest: home and away perspectives invert the result and the line
+ok 209 - home and away perspectives invert the result and the line
+  ---
+  duration_ms: 0.4789
+  ...
+# Subtest: all quarter total outcomes and null unfinished scores
+ok 210 - all quarter total outcomes and null unfinished scores
+  ---
+  duration_ms: 0.2363
+  ...
+# Subtest: closing beats opening and a live-only quote is not a prematch settlement line
+ok 211 - closing beats opening and a live-only quote is not a prematch settlement line
+  ---
+  duration_ms: 0.1702
+  ...
+# Subtest: aliases, home-away filters and denominator exclude missing lines
+ok 212 - aliases, home-away filters and denominator exclude missing lines
+  ---
+  duration_ms: 0.8512
+  ...
+# Subtest: automatic tick and returning to the page refresh settlement without losing filters or counting twice
+ok 213 - automatic tick and returning to the page refresh settlement without losing filters or counting twice
+  ---
+  duration_ms: 180.9318
+  ...
+# Subtest: stock follows survive a fresh read, merge the latest list and can be removed
+ok 214 - stock follows survive a fresh read, merge the latest list and can be removed
+  ---
+  duration_ms: 7.0211
+  ...
+# Subtest: invalid or inaccessible storage is never overwritten or reported as saved
+ok 215 - invalid or inaccessible storage is never overwritten or reported as saved
+  ---
+  duration_ms: 1.3281
+  ...
+# Subtest: legacy device lists merge and later removal propagates without replacing other stocks
+ok 216 - legacy device lists merge and later removal propagates without replacing other stocks
+  ---
+  duration_ms: 8.4826
+  ...
+# Subtest: offline accepted writes are retry safe and never erase unsent changes
+ok 217 - offline accepted writes are retry safe and never erase unsent changes
+  ---
+  duration_ms: 2.6565
+  ...
+# Subtest: repeated refresh does not rewrite unchanged browser state or create another migration
+ok 218 - repeated refresh does not rewrite unchanged browser state or create another migration
+  ---
+  duration_ms: 0.9546
+  ...
+# Subtest: malformed saved lists remain untouched and are never uploaded
+ok 219 - malformed saved lists remain untouched and are never uploaded
+  ---
+  duration_ms: 0.4995
+  ...
+# Subtest: MA5 and MA10 use matching closing prices with no future data and full warm-up
+ok 220 - MA5 and MA10 use matching closing prices with no future data and full warm-up
+  ---
+  duration_ms: 21.0194
+  ...
+# Subtest: missing prices break the average window; missing OHLC and volume are not fabricated
+ok 221 - missing prices break the average window; missing OHLC and volume are not fabricated
+  ---
+  duration_ms: 0.8033
+  ...
+# Subtest: dates are ordered and deduplicated without accepting invalid calendar dates
+ok 222 - dates are ordered and deduplicated without accepting invalid calendar dates
+  ---
+  duration_ms: 0.6526
+  ...
+# Subtest: corrupt personal records remain untouched and can be exported
+ok 223 - corrupt personal records remain untouched and can be exported
+  ---
+  duration_ms: 1.8628
+  ...
+# Subtest: auto settlement accepts one confirmed alias and rejects ambiguous matches
+ok 224 - auto settlement accepts one confirmed alias and rejects ambiguous matches
+  ---
+  duration_ms: 4.488
+  ...
+# Subtest: UCL has 36 clubs and a complete phase plus future knockout fixtures
+ok 225 - UCL has 36 clubs and a complete phase plus future knockout fixtures
+  ---
+  duration_ms: 5.3686
+  ...
+# Subtest: repeated opponents in league phase and knockouts remain separate
+ok 226 - repeated opponents in league phase and knockouts remain separate
+  ---
+  duration_ms: 15.4275
+  ...
+# Subtest: one centre supports both daily and full-season schedules and keeps analysis collapsed
+ok 227 - one centre supports both daily and full-season schedules and keeps analysis collapsed
+  ---
+  duration_ms: 2609.2457
+  ...
+# Subtest: season and team filters include archive results even when live feed is unavailable
+ok 228 - season and team filters include archive results even when live feed is unavailable
+  ---
+  duration_ms: 0.7477
+  ...
+# Subtest: team categories retain controls and support keyboard navigation
+ok 229 - team categories retain controls and support keyboard navigation
+  ---
+  duration_ms: 10.8046
+  ...
+# Subtest: source status codes are displayed in Chinese without hiding special states
+ok 230 - source status codes are displayed in Chinese without hiding special states
+  ---
+  duration_ms: 0.1681
+  ...
+# Subtest: Kelly comparisons use distinct providers within the same price phase
+ok 231 - Kelly comparisons use distinct providers within the same price phase
+  ---
+  duration_ms: 2.3639
+  ...
+# Subtest: price movements do not mix opening, closing or different feeds
+ok 232 - price movements do not mix opening, closing or different feeds
+  ---
+  duration_ms: 1.3558
+  ...
+# Subtest: a match page rejects another fixture, league or lineup
+ok 233 - a match page rejects another fixture, league or lineup
+  ---
+  duration_ms: 0.3969
+  ...
+# Subtest: download uses the current site and requests an attachment for a published media file
+ok 234 - download uses the current site and requests an attachment for a published media file
+  ---
+  duration_ms: 2.274
+  ...
+# Subtest: external and non-media addresses do not get a misleading local download button
+ok 235 - external and non-media addresses do not get a misleading local download button
+  ---
+  duration_ms: 1.107
+  ...
+# Subtest: owned video and poster files stay on the current site without loosening media security
+ok 236 - owned video and poster files stay on the current site without loosening media security
+  ---
+  duration_ms: 0.5454
+  ...
+1..236
+# tests 236
+# suites 0
+# pass 236
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11501.8688

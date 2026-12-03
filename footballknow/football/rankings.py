@@ -18,7 +18,7 @@ OFFICIAL_TABLES = {
     'bundesliga': 'https://www.bundesliga.com/en/bundesliga/table',
 }
 EPL_NAMES = {
-    'Brighton & Hove Albion': 'Brighton', 'Manchester City': 'Man City',
+    'Brighton & Hove Albion': 'Brighton', 'Brighton and Hove Albion': 'Brighton', 'Manchester City': 'Man City',
     'Manchester United': 'Man Utd', 'AFC Bournemouth': 'Bournemouth',
     'Leeds United': 'Leeds', 'Tottenham Hotspur': 'Spurs',
     'Newcastle United': 'Newcastle', 'Nottingham Forest': "Nott'm Forest",

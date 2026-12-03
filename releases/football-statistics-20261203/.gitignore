@@ -1,0 +1,10 @@
+*
+!.gitignore
+!README.md
+!manifest.json
+!evidence-before.json
+!evidence-after.json
+!deployment-receipt.json
+!python-tests.txt
+!js-tests.txt
+!statistics-page.png

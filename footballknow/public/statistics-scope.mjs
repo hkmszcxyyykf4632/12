@@ -11,3 +11,7 @@ export function scopedRecords(records,domain){
   return year>startSeason||(year===startSeason&&number>=startRounds[r.league]);
  });
 }
+
+export function unassignedRecords(records){
+ return records.filter(r=>r.league in startRounds&&(!r.round||!r.season)&&r.day>=startDay);
+}

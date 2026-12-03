@@ -25,7 +25,7 @@ test('homepage celebrations remain disabled even for winning high-dividend meeti
  assert.deepEqual(celebrations([football('a')],[{...race,meetingComplete:true}]),[]);
  assert.equal(byRound([football('a'),football('b',true,{round:'第12轮'})]).length,2);
 });
-import {scopedRecords} from '../public/statistics-scope.mjs';
+import {scopedRecords,unassignedRecords} from '../public/statistics-scope.mjs';
 import {footballPaper,footballPaperTotals} from '../public/prediction-stats-core.mjs';
 test('start at this round including already finished games; retain future seasons',()=>{
  const old=football('old',true,{round:'第10轮'}),current=football('now'),future=football('future',true,{season:'2027/28',round:'第1轮'});
@@ -67,4 +67,14 @@ test('two score candidates share the fixed 50 budget and settle independently',(
  const bets=footballPaper(r);assert.equal(bets.length,3);assert.deepEqual(bets.map(b=>b.stake),[100,25,25]);assert.deepEqual(bets.map(b=>b.returned),[190,0,250]);
  const t=footballPaperTotals([r]);assert.equal(t.planned,150);assert.equal(t.net,290);
  const missing=footballPaper({...r,scorePrices:{'1:1':7}});assert.equal(missing[2].status,'unpriced');
+});
+
+test('unknown rounds within the tracking period stay visible and are not counted twice when mapped',()=>{
+ const pending=football('unmapped',true,{day:'2026-12-03',round:'',season:''});
+ assert.equal(scopedRecords([pending],'football').length,0);
+ assert.equal(unassignedRecords([pending]).length,1);
+ assert.match(byRound([pending])[0][0],/轮次尚未核实/);
+ const resolved={...pending,season:'2026/27',round:'第23轮'};
+ assert.equal(footballTotals(scopedRecords([resolved],'football')).total,1);
+ assert.equal(footballTotals(scopedRecords([resolved],'football')).settled,1);
 });

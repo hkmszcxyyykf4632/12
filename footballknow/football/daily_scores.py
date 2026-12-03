@@ -280,6 +280,8 @@ def refresh_daily(at=None, fetcher=fetch_day):
                 source_days[day] = {**source_days.get(day, {}), 'ok': False}
                 errors.append({'day': day, 'message': '来源暂时不可用，保留最近成功资料'})
     ordered = sorted(rows.values(), key=lambda row: (row['kickoff'], row['id']))
+    from .football_rounds import read_entries, recover_daily_results
+    recovered = recover_daily_results(ordered, read_entries(PUBLIC / 'football-rounds.json'))
     for row in ordered:
         if supports_research(row):
             attach_research(row, ordered, contexts, at, STATE / 'daily-motivation')
@@ -297,6 +299,7 @@ def refresh_daily(at=None, fetcher=fetch_day):
     result = {'version': 1, 'timezone': 'Asia/Hong_Kong', 'refreshSeconds': 60,
               'updatedAt': stamp if success else previous.get('updatedAt'), 'checkedAt': stamp,
               'window': {'from': first, 'to': last}, 'sourceDays': source_days, 'errors': errors,
+              'recoveredResults': recovered,
               'provider': 'ESPN 全球足球比分', 'matches': ordered,
               'coverage': '全球主要赛事持续更新即场赛果；四大联赛及欧冠提前收录未来5天，远期赛程每5分钟检查，已收录记录保留30天。'}
     publish(OUTPUT, result)

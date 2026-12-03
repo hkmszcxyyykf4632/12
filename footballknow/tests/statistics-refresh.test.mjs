@@ -1,0 +1,36 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {JSDOM} from 'jsdom';
+const dom=new JSDOM('<main id="main"></main>',{url:'https://example.test/',pretendToBeVisual:true});
+Object.assign(globalThis,{document:dom.window.document,window:dom.window,location:dom.window.location,localStorage:dom.window.localStorage});
+const {renderPredictionStats}=await import('../public/prediction-stats-page.mjs');
+const flush=()=>new Promise(resolve=>setImmediate(resolve));
+const record={identity:'epl:1',eventId:'1',league:'epl',day:'2026-12-03',season:'2026/27',round:'第13轮',stage:'initial',issuedAt:'2026-12-02T12:00:00Z',kickoff:'2026-12-02T20:00:00Z',home:'主队',away:'客队',homeName:'Home',awayName:'Away',score:[2,1],asianSide:'H',line:-.5,status:'pending'};
+test('automatic tick and returning to the page refresh settlement without losing filters or counting twice',async t=>{
+ let tick,requests=0,fail=false;
+ let rows=[record,{...record,identity:'laliga:2',eventId:'2',league:'laliga',round:'',status:'settled',actual:[2,1],exactHit:true,asianResult:'赢盘'}];
+ t.mock.method(globalThis,'setInterval',(fn,ms)=>{assert.equal(ms,60000);tick=fn;return 11;});
+ t.mock.method(globalThis,'clearInterval',id=>assert.equal(id,11));
+ t.mock.method(globalThis,'fetch',async url=>{
+  if(url.includes('review-briefs'))return {ok:true,json:async()=>({records:[]})};
+  requests++;if(fail)throw Error('来源暂时不可用');
+  return {ok:true,json:async()=>({records:structuredClone(rows),unreadable:0,updatedAt:'2026-12-03T10:00:00Z'})};
+ });
+ const stop=renderPredictionStats('football');await flush();
+ assert.match(document.querySelector('[aria-label="累计总账"]').textContent,/累计分析1 场已结算 0/);
+ assert.match(document.querySelector('#main').textContent,/待确认轮次的比赛/);
+ const filter=document.querySelector('#ps-filter');filter.value='epl';filter.dispatchEvent(new dom.window.Event('change'));
+ rows=[{...record,status:'settled',actual:[2,1],exactHit:true,asianResult:'赢盘'},rows[1]];
+ tick();await flush();
+ assert.equal(document.querySelector('#ps-filter').value,'epl');
+ assert.match(document.querySelector('[aria-label="累计总账"]').textContent,/累计分析1 场已结算 1/);
+ fail=true;tick();await flush();
+ assert.match(document.querySelector('#ps-error').textContent,/来源暂时不可用/);
+ assert.match(document.querySelector('[aria-label="累计总账"]').textContent,/已结算 1/);
+ fail=false;rows[1].round='第23轮';
+ document.dispatchEvent(new dom.window.Event('visibilitychange'));await flush();
+ assert.equal(document.querySelector('#ps-error').textContent,'');
+ assert.doesNotMatch(document.querySelector('#main').textContent,/待确认轮次的比赛/);
+ assert.match(document.querySelector('[aria-label="累计总账"]').textContent,/累计分析2 场已结算 2/);
+ stop();const before=requests;document.dispatchEvent(new dom.window.Event('visibilitychange'));await flush();assert.equal(requests,before);
+});

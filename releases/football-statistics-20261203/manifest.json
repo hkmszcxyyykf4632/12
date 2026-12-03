@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "football/daily_scores.py",
+      "bytes": 18951,
+      "sha256": "0e4eb86bd2188acd8f671dff2feba0cf68e320d491e4b3bf3c34ef6336c05a3c",
+      "previousSha256": "a339477adf7e6752be96dc6c50c84c1d6a3478d1a91cc25bbbf6a31804805a65"
+    },
+    {
+      "path": "football/football_rounds.py",
+      "bytes": 11409,
+      "sha256": "efc328acf510fc8ee9c756fe8a295ce8d9a42a98c62282604b83beeb65b07672",
+      "previousSha256": "fc413269501e4518217fa1e9242054fa2ec33f10ccb86c95cd107c90278ec08f"
+    },
+    {
+      "path": "football/football_statistics.py",
+      "bytes": 10184,
+      "sha256": "366232a241a2d5fe9721bdcf9dbf967d40feead90dce8e59f8590177b93a83d3",
+      "previousSha256": "79cbb7c626b2454d9ed02545367b70704721829f27bf023851af0f7873f712e5"
+    },
+    {
+      "path": "football/rankings.py",
+      "bytes": 18448,
+      "sha256": "901bcb0d88e17d2ffc9cbc4d4b642eb9b0cc523699b78ddad472de1de2d3ce1f",
+      "previousSha256": "d9a2aca6f68ec386398d0f6e32262b2492085af9caff35832d4fb7cebf751a6c"
+    },
+    {
+      "path": "public/prediction-stats-page.mjs",
+      "bytes": 9120,
+      "sha256": "9ef19f1948e8b8a1f3ff141326dbdcd367fb40dd2023d16ef65f68e4f3b2abc8",
+      "previousSha256": "1715a2bbe74bc70f07dcc2f136b4ea935548ae0a67457d5b7c60dd913a89c54b"
+    },
+    {
+      "path": "public/statistics-scope.mjs",
+      "bytes": 1029,
+      "sha256": "8e3fa03430d278e3426319350c2a7a3ed1cfd16b2f9eb7f2c67f7fd051d205be",
+      "previousSha256": "216cd9c35bca264b83a72c01d277bddbad33abf53ea724a77ae7e8b0716376c7"
+    }
+  ]
+}

@@ -9,7 +9,7 @@ from typing import Final
 from pydantic import ValidationError
 
 from .files import PUBLIC, STATE
-from .football_rounds import RoundEntry, round_info
+from .football_rounds import RoundEntry, round_info, confirmed_result
 from .football_forecasts import identity, settlement
 from .match_centre_research import same_fixture
 from .match_details import match_catalogue
@@ -89,12 +89,19 @@ def read_statistics() -> Statistics:
                 continue
             score = tuple(result.get('teams', {}).get(s, {}).get('goals') for s in ('home', 'away'))
             scope, finished = result.get('scoreScope') or '', result.get('state') == 'finished' and result.get('finished')
+            receipt = receipt.model_copy(update={'source': result.get('scoreSource') or result.get('source') or receipt.source})
             if (match and match.get('finished') and not match.get('provisional')
                     and (match.get('scoreScope') or '').replace(' ', '') == '90分钟含补时'
                     and all(type(match.get(k)) is int and match[k] >= 0 for k in ('homeGoals', 'awayGoals'))):
                 score = (match.get('homeGoals'), match.get('awayGoals'))
                 scope, finished = match.get('scoreScope', ''), True
-                receipt = receipt.model_copy(update={'source': match.get('source') or receipt.source})
+                receipt = receipt.model_copy(update={'source': match.get('scoreSource') or match.get('source') or receipt.source})
+            if not finished or (scope.replace(' ', '') == '90分钟含补时' and not all(type(n) is int for n in score)):
+                fallback = confirmed_result(league, home.name, away.name, fixture.kickoff, rounds)
+                if fallback:
+                    score = (fallback.homeGoals, fallback.awayGoals)
+                    scope, finished = '90分钟含补时', True
+                    receipt = receipt.model_copy(update={'source': fallback.source})
             quote = report.quote or {}
             line, stamp = quote.get('line'), dt(quote.get('fetchedAt'))
             valid_quote = (type(line) in (int, float) and math.isfinite(line) and abs(line) <= 10

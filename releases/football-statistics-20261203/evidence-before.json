@@ -1,0 +1,556 @@
+{
+  "updatedAt": "2026-12-03T09:07:58.054764Z",
+  "records": 192,
+  "settled": 149,
+  "pending": 43,
+  "lastNight": [
+    {
+      "identity": "68bf0889153a36f9fb0fcde59f7fcbea064f1ae2bd163a3efd3c835c5717b601",
+      "eventId": "401882698",
+      "matchId": "2026-12-02|Sociedad|Real Madrid",
+      "league": "laliga",
+      "kickoff": "2026-12-02T18:00:00Z",
+      "day": "2026-12-03",
+      "home": "皇家社会",
+      "away": "皇家马德里",
+      "season": "",
+      "round": "",
+      "roundSource": "",
+      "roundComplete": false,
+      "homeName": "Sociedad",
+      "awayName": "Real Madrid",
+      "stage": "final",
+      "issuedAt": "2026-12-02T17:02:30.018797Z",
+      "score": [
+        1,
+        3
+      ],
+      "scoreCandidates": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "scorePrices": {},
+      "asianSide": "A",
+      "line": 1.5,
+      "asianPrice": 1.9523809523809523,
+      "scorePrice": null,
+      "scoreQuoteAt": "",
+      "scoreProvider": "",
+      "scoreSource": "",
+      "provider": "DraftKings",
+      "quoteAt": "2026-12-02T17:01:48.727727+00:00",
+      "status": "settled",
+      "reason": "",
+      "actual": [
+        0,
+        4
+      ],
+      "exactHit": false,
+      "resultHit": true,
+      "asianResult": "赢盘",
+      "source": "https://www.laliga.com/laliga-easports/resultados"
+    },
+    {
+      "identity": "3b6f1747a4a18347e6880e4eead62d434c4c0e2a61067fff41860f376518b095",
+      "eventId": "401882700",
+      "matchId": "2026-12-02|Barcelona|Ath Madrid",
+      "league": "laliga",
+      "kickoff": "2026-12-02T20:30:00Z",
+      "day": "2026-12-03",
+      "home": "巴塞罗那",
+      "away": "马德里竞技",
+      "season": "",
+      "round": "",
+      "roundSource": "",
+      "roundComplete": false,
+      "homeName": "Barcelona",
+      "awayName": "Atlético Madrid",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T20:30:33.090647Z",
+      "score": [
+        2,
+        1
+      ],
+      "scoreCandidates": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "scorePrices": {},
+      "asianSide": "A",
+      "line": -1.5,
+      "asianPrice": 1.8,
+      "scorePrice": null,
+      "scoreQuoteAt": "",
+      "scoreProvider": "",
+      "scoreSource": "",
+      "provider": "DraftKings",
+      "quoteAt": "2026-11-28T20:25:12.481127+00:00",
+      "status": "settled",
+      "reason": "",
+      "actual": [
+        2,
+        1
+      ],
+      "exactHit": true,
+      "resultHit": true,
+      "asianResult": "赢盘",
+      "source": "https://www.laliga.com/laliga-easports/resultados"
+    },
+    {
+      "identity": "7541f0446f15d28f6f628f6f8ffc8569d61397248f5861ae95fa1fdaedbdb2fc",
+      "eventId": "401879223",
+      "matchId": "2026-12-02|Bournemouth|Brighton",
+      "league": "epl",
+      "kickoff": "2026-12-02T20:15:00Z",
+      "day": "2026-12-03",
+      "home": "伯恩茅斯",
+      "away": "布莱顿",
+      "season": "",
+      "round": "",
+      "roundSource": "",
+      "roundComplete": false,
+      "homeName": "Bournemouth",
+      "awayName": "Brighton",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T20:17:10.764206Z",
+      "score": [
+        1,
+        1
+      ],
+      "scoreCandidates": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scorePrices": {},
+      "asianSide": "A",
+      "line": -0.5,
+      "asianPrice": 1.526315789473684,
+      "scorePrice": null,
+      "scoreQuoteAt": "",
+      "scoreProvider": "",
+      "scoreSource": "",
+      "provider": "DraftKings",
+      "quoteAt": "2026-11-28T20:14:35.682844+00:00",
+      "status": "pending",
+      "reason": "",
+      "actual": null,
+      "exactHit": null,
+      "resultHit": null,
+      "asianResult": "pending",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879223"
+    },
+    {
+      "identity": "b06e5970b8e2f792532502bf169b46f79dd2ef3cfaa09eafbb3a2ef3aa483f0d",
+      "eventId": "401879217",
+      "matchId": "2026-12-02|Newcastle|Man Utd",
+      "league": "epl",
+      "kickoff": "2026-12-02T20:15:00Z",
+      "day": "2026-12-03",
+      "home": "纽卡斯尔联",
+      "away": "曼联",
+      "season": "2026/27",
+      "round": "第13轮",
+      "roundSource": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=13&s=2026-2027",
+      "roundComplete": false,
+      "homeName": "Newcastle",
+      "awayName": "Manchester United",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T20:16:49.209775Z",
+      "score": [
+        2,
+        1
+      ],
+      "scoreCandidates": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "scorePrices": {},
+      "asianSide": "H",
+      "line": -0.5,
+      "asianPrice": 2.15,
+      "scorePrice": null,
+      "scoreQuoteAt": "",
+      "scoreProvider": "",
+      "scoreSource": "",
+      "provider": "DraftKings",
+      "quoteAt": "2026-11-28T20:14:35.682844+00:00",
+      "status": "pending",
+      "reason": "",
+      "actual": null,
+      "exactHit": null,
+      "resultHit": null,
+      "asianResult": "pending",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879217"
+    },
+    {
+      "identity": "80e17fd88d1659899ded28ff5483822e13eaec951ae661ca423d7386806365a4",
+      "eventId": "401878751",
+      "matchId": "2026-12-02|Aston Villa|Everton",
+      "league": "epl",
+      "kickoff": "2026-12-02T20:15:00Z",
+      "day": "2026-12-03",
+      "home": "阿斯顿维拉",
+      "away": "埃弗顿",
+      "season": "2026/27",
+      "round": "第13轮",
+      "roundSource": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=13&s=2026-2027",
+      "roundComplete": false,
+      "homeName": "Aston Villa",
+      "awayName": "Everton",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T20:16:01.048403Z",
+      "score": [
+        1,
+        1
+      ],
+      "scoreCandidates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "scorePrices": {},
+      "asianSide": "A",
+      "line": -0.5,
+      "asianPrice": 1.7692307692307692,
+      "scorePrice": null,
+      "scoreQuoteAt": "",
+      "scoreProvider": "",
+      "scoreSource": "",
+      "provider": "DraftKings",
+      "quoteAt": "2026-11-28T20:14:35.682844+00:00",
+      "status": "pending",
+      "reason": "",
+      "actual": null,
+      "exactHit": null,
+      "resultHit": null,
+      "asianResult": "pending",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401878751"
+    },
+    {
+      "identity": "78163797099a3c3f24f5d4707386682a472eec850e120cfb40e0e6660c91a8f9",
+      "eventId": "401878750",
+      "matchId": "2026-12-02|Brentford|Arsenal",
+      "league": "epl",
+      "kickoff": "2026-12-02T20:15:00Z",
+      "day": "2026-12-03",
+      "home": "布伦特福德",
+      "away": "阿森纳",
+      "season": "2026/27",
+      "round": "第13轮",
+      "roundSource": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=13&s=2026-2027",
+      "roundComplete": false,
+      "homeName": "Brentford",
+      "awayName": "Arsenal",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T20:15:56.607533Z",
+      "score": [
+        1,
+        1
+      ],
+      "scoreCandidates": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "scorePrices": {},
+      "asianSide": "H",
+      "line": 0.5,
+      "asianPrice": 1.9090909090909092,
+      "scorePrice": null,
+      "scoreQuoteAt": "",
+      "scoreProvider": "",
+      "scoreSource": "",
+      "provider": "DraftKings",
+      "quoteAt": "2026-11-28T20:14:35.682844+00:00",
+      "status": "pending",
+      "reason": "",
+      "actual": null,
+      "exactHit": null,
+      "resultHit": null,
+      "asianResult": "pending",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401878750"
+    },
+    {
+      "identity": "21cd0132ae88efa935612170f44ed4ed9025fa2ab299e61b1b7f4fe7819d5951",
+      "eventId": "401879222",
+      "matchId": "2026-12-02|Chelsea|Crystal Palace",
+      "league": "epl",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "day": "2026-12-03",
+      "home": "切尔西",
+      "away": "水晶宫",
+      "season": "2026/27",
+      "round": "第13轮",
+      "roundSource": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=13&s=2026-2027",
+      "roundComplete": false,
+      "homeName": "Chelsea",
+      "awayName": "Crystal Palace",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T19:32:20.553285Z",
+      "score": [
+        2,
+        1
+      ],
+      "scoreCandidates": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "scorePrices": {},
+      "asianSide": "H",
+      "line": -0.5,
+      "asianPrice": 1.5882352941176472,
+      "scorePrice": null,
+      "scoreQuoteAt": "",
+      "scoreProvider": "",
+      "scoreSource": "",
+      "provider": "DraftKings",
+      "quoteAt": "2026-11-28T19:28:59.098175+00:00",
+      "status": "pending",
+      "reason": "",
+      "actual": null,
+      "exactHit": null,
+      "resultHit": null,
+      "asianResult": "pending",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879222"
+    },
+    {
+      "identity": "84d0089f4faa7f79274eb584d7c97dbf3423bcb77723c9263f8e4f95eb2a9e42",
+      "eventId": "401879220",
+      "matchId": "2026-12-02|Hull City|Nott'm Forest",
+      "league": "epl",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "day": "2026-12-03",
+      "home": "赫尔城",
+      "away": "诺丁汉森林",
+      "season": "2026/27",
+      "round": "第13轮",
+      "roundSource": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=13&s=2026-2027",
+      "roundComplete": false,
+      "homeName": "Hull City",
+      "awayName": "Nott'm Forest",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T19:32:04.656171Z",
+      "score": [
+        0,
+        1
+      ],
+      "scoreCandidates": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "scorePrices": {},
+      "asianSide": "A",
+      "line": 0.5,
+      "asianPrice": 1.8,
+      "scorePrice": null,
+      "scoreQuoteAt": "",
+      "scoreProvider": "",
+      "scoreSource": "",
+      "provider": "DraftKings",
+      "quoteAt": "2026-11-28T19:28:59.098175+00:00",
+      "status": "pending",
+      "reason": "",
+      "actual": null,
+      "exactHit": null,
+      "resultHit": null,
+      "asianResult": "pending",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879220"
+    },
+    {
+      "identity": "b3836080e4ee9cc5a69be9910c53c781dcb2337c1283abcdc46ba7db8d40b7d3",
+      "eventId": "401879219",
+      "matchId": "2026-12-02|Liverpool|Sunderland",
+      "league": "epl",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "day": "2026-12-03",
+      "home": "利物浦",
+      "away": "桑德兰",
+      "season": "2026/27",
+      "round": "第13轮",
+      "roundSource": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=13&s=2026-2027",
+      "roundComplete": false,
+      "homeName": "Liverpool",
+      "awayName": "Sunderland",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T19:31:24.837916Z",
+      "score": [
+        2,
+        0
+      ],
+      "scoreCandidates": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "scorePrices": {},
+      "asianSide": "H",
+      "line": -1.5,
+      "asianPrice": 2.05,
+      "scorePrice": null,
+      "scoreQuoteAt": "",
+      "scoreProvider": "",
+      "scoreSource": "",
+      "provider": "DraftKings",
+      "quoteAt": "2026-11-28T19:28:59.098175+00:00",
+      "status": "pending",
+      "reason": "",
+      "actual": null,
+      "exactHit": null,
+      "resultHit": null,
+      "asianResult": "pending",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879219"
+    },
+    {
+      "identity": "f3693061d2d86ea43f02aa682510e9a9f7fceafc33d74eaa13ea946495189b15",
+      "eventId": "401879218",
+      "matchId": "2026-12-02|Man City|Leeds",
+      "league": "epl",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "day": "2026-12-03",
+      "home": "曼城",
+      "away": "利兹联",
+      "season": "2026/27",
+      "round": "第13轮",
+      "roundSource": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4328&r=13&s=2026-2027",
+      "roundComplete": false,
+      "homeName": "Manchester City",
+      "awayName": "Leeds",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T19:31:10.284880Z",
+      "score": [
+        1,
+        1
+      ],
+      "scoreCandidates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "scorePrices": {},
+      "asianSide": "A",
+      "line": -0.5,
+      "asianPrice": 2.3,
+      "scorePrice": null,
+      "scoreQuoteAt": "",
+      "scoreProvider": "",
+      "scoreSource": "",
+      "provider": "DraftKings",
+      "quoteAt": "2026-11-28T19:28:59.098175+00:00",
+      "status": "pending",
+      "reason": "",
+      "actual": null,
+      "exactHit": null,
+      "resultHit": null,
+      "asianResult": "pending",
+      "source": "https://www.espn.com/soccer/match/_/gameId/401879218"
+    },
+    {
+      "identity": "68bf0889153a36f9fb0fcde59f7fcbea064f1ae2bd163a3efd3c835c5717b601",
+      "eventId": "401882698",
+      "matchId": "2026-12-02|Sociedad|Real Madrid",
+      "league": "laliga",
+      "kickoff": "2026-12-02T18:00:00Z",
+      "day": "2026-12-03",
+      "home": "皇家社会",
+      "away": "皇家马德里",
+      "season": "",
+      "round": "",
+      "roundSource": "",
+      "roundComplete": false,
+      "homeName": "Sociedad",
+      "awayName": "Real Madrid",
+      "stage": "initial",
+      "issuedAt": "2026-11-28T18:00:17.514227Z",
+      "score": [
+        1,
+        3
+      ],
+      "scoreCandidates": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "scorePrices": {},
+      "asianSide": "A",
+      "line": 1.5,
+      "asianPrice": 1.9090909090909092,
+      "scorePrice": null,
+      "scoreQuoteAt": "",
+      "scoreProvider": "",
+      "scoreSource": "",
+      "provider": "DraftKings",
+      "quoteAt": "2026-11-28T17:58:20.090507+00:00",
+      "status": "settled",
+      "reason": "",
+      "actual": [
+        0,
+        4
+      ],
+      "exactHit": false,
+      "resultHit": true,
+      "asianResult": "赢盘",
+      "source": "https://www.laliga.com/laliga-easports/resultados"
+    }
+  ]
+}
