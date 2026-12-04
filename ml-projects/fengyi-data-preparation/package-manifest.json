@@ -1,0 +1,12 @@
+{
+  "packagedAt": "2026-12-04T12:05:05.722126+00:00",
+  "archive": "fengyi-training-candidates-20261204.zip",
+  "bytes": 18723803,
+  "sha256": "31242f9679b32060793b926c5dbcf6657adbe1bccdfc659091c842f3494c9ae5",
+  "files": 38,
+  "secretFieldScan": "passed for JSON and JSONL candidates",
+  "trainingStarted": false,
+  "websiteChanged": false,
+  "sourceCacheCopiedInFull": false,
+  "sourceCachePolicy": "Public source caches are indexed; normalized references and 12 original historical CSVs are packaged."
+}

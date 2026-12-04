@@ -1,0 +1,291 @@
+{
+  "version": "fengyi-data-preparation-1",
+  "preparedAt": "2026-12-04T12:00:51.645335+00:00",
+  "trainingStarted": false,
+  "uniqueSourceFiles": 4638,
+  "sourceLocations": 8102,
+  "uniqueSourceBytes": 475424713,
+  "sourceDomains": {
+    "racing": 1502,
+    "football": 2715,
+    "markets": 416,
+    "operations": 3,
+    "media_or_recommendations": 2
+  },
+  "records": {
+    "football/managers": {
+      "recordVariants": 100,
+      "logicalEntities": 0
+    },
+    "football/matches": {
+      "recordVariants": 6577,
+      "logicalEntities": 6297
+    },
+    "football/players": {
+      "recordVariants": 3693,
+      "logicalEntities": 3693
+    },
+    "football/postmatch_details": {
+      "recordVariants": 1485,
+      "logicalEntities": 1485
+    },
+    "football/quotes": {
+      "recordVariants": 57082,
+      "logicalEntities": 0
+    },
+    "football/teams": {
+      "recordVariants": 114,
+      "logicalEntities": 114
+    },
+    "football/transfers": {
+      "recordVariants": 4609,
+      "logicalEntities": 0
+    },
+    "markets/company_profiles": {
+      "recordVariants": 98,
+      "logicalEntities": 97
+    },
+    "markets/price_bars": {
+      "recordVariants": 24927,
+      "logicalEntities": 24927
+    },
+    "markets/security_directory": {
+      "recordVariants": 16099,
+      "logicalEntities": 8062
+    },
+    "racing/directory": {
+      "recordVariants": 1466,
+      "logicalEntities": 1466
+    },
+    "racing/horse_profiles": {
+      "recordVariants": 1466,
+      "logicalEntities": 1466
+    },
+    "racing/meetings": {
+      "recordVariants": 101,
+      "logicalEntities": 71
+    },
+    "racing/races": {
+      "recordVariants": 20,
+      "logicalEntities": 20
+    },
+    "racing/starts": {
+      "recordVariants": 15745,
+      "logicalEntities": 15745
+    },
+    "reviews/outcome_status": {
+      "recordVariants": 192,
+      "logicalEntities": 192
+    },
+    "reviews/prediction_receipts": {
+      "recordVariants": 192,
+      "logicalEntities": 192
+    }
+  },
+  "historicalFootball": {
+    "matches": 4338,
+    "shallowClosingMatches": 2450,
+    "splitCounts": {
+      "historical_train": 1446,
+      "historical_validation": 1446,
+      "retrospective_test": 1446
+    },
+    "bySeasonLeague": {
+      "2023-24/bundesliga/all": 306,
+      "2023-24/bundesliga/shallow": 156,
+      "2023-24/epl/all": 380,
+      "2023-24/epl/shallow": 174,
+      "2023-24/laliga/all": 380,
+      "2023-24/laliga/shallow": 220,
+      "2023-24/seriea/all": 380,
+      "2023-24/seriea/shallow": 224,
+      "2024-25/bundesliga/all": 306,
+      "2024-25/bundesliga/shallow": 171,
+      "2024-25/epl/all": 380,
+      "2024-25/epl/shallow": 187,
+      "2024-25/laliga/all": 380,
+      "2024-25/laliga/shallow": 224,
+      "2024-25/seriea/all": 380,
+      "2024-25/seriea/shallow": 212,
+      "2025-26/bundesliga/all": 306,
+      "2025-26/bundesliga/shallow": 188,
+      "2025-26/epl/all": 380,
+      "2025-26/epl/shallow": 224,
+      "2025-26/laliga/all": 380,
+      "2025-26/laliga/shallow": 253,
+      "2025-26/seriea/all": 380,
+      "2025-26/seriea/shallow": 217
+    },
+    "validationFlags": 0,
+    "untouchedTestSet": false,
+    "quoteTimestampKnown": 0,
+    "macauQuoteRows": 0,
+    "reasonNotUntouched": "All three seasons were previously examined in the shallow-handicap research; a new prospective test is required."
+  },
+  "excluded": {
+    "unrelated_or_private_namespace": 354
+  },
+  "parseErrors": [],
+  "liveRetrieval": [
+    {
+      "name": "daily-football",
+      "url": "https://inwesting.shop/daily-football.json",
+      "ok": true,
+      "retrievedAt": "2026-12-04T11:54:29.064337+00:00",
+      "sha256": "88ea7ef8f4eb54a9f38ccd3ff437010db87bd24be287b9cc28b1f616e6107fe2",
+      "bytes": 5312026,
+      "updatedAt": "2026-12-02T17:41:22.044668+00:00",
+      "shape": {
+        "window": 2,
+        "sourceDays": 22,
+        "errors": 8,
+        "matches": 1557
+      },
+      "initialAttempt": {
+        "ok": false,
+        "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>"
+      }
+    },
+    {
+      "name": "recommendations",
+      "url": "https://inwesting.shop/api/recommendations",
+      "ok": false,
+      "error": "RemoteDisconnected: Remote end closed connection without response",
+      "retryError": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "initialAttempt": {
+        "ok": false,
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      }
+    },
+    {
+      "name": "racing-meetings",
+      "url": "https://inwesting.shop/racing/meetings.json",
+      "ok": true,
+      "retrievedAt": "2026-12-04T11:49:25.593210+00:00",
+      "sha256": "65bbe3abb68a84b7162af5c449e61bb2c274789315683a62109d3ec9b7ed8091",
+      "bytes": 77555,
+      "updatedAt": "2026-12-04T11:47:47.888122+00:00",
+      "shape": {
+        "races": 71,
+        "failed": 0
+      }
+    },
+    {
+      "name": "racing-forecast-status",
+      "url": "https://inwesting.shop/racing/forecast-status.json",
+      "ok": false,
+      "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "retryError": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "initialAttempt": {
+        "ok": false,
+        "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>"
+      }
+    },
+    {
+      "name": "football-forecasts",
+      "url": "https://inwesting.shop/api/football-forecasts",
+      "ok": false,
+      "error": "RemoteDisconnected: Remote end closed connection without response",
+      "retryError": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "initialAttempt": {
+        "ok": false,
+        "error": "RemoteDisconnected: Remote end closed connection without response"
+      }
+    },
+    {
+      "name": "racing-directory",
+      "url": "https://inwesting.shop/racing/directory.json",
+      "ok": false,
+      "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "retryError": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "initialAttempt": {
+        "ok": false,
+        "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>"
+      }
+    },
+    {
+      "name": "finance-stocks",
+      "url": "https://inwesting.shop/finance/stocks.json",
+      "ok": true,
+      "retrievedAt": "2026-12-04T11:49:26.460573+00:00",
+      "sha256": "094a6083c9db45e2f5aa64631802959af7f3cba22dabf22eea1ecd1e3f648a8b",
+      "bytes": 966062,
+      "updatedAt": "2026-12-04T07:16:54.969204+00:00",
+      "shape": {
+        "stocks": 2823
+      }
+    },
+    {
+      "name": "finance-us-reference",
+      "url": "https://inwesting.shop/finance/us-reference.json",
+      "ok": false,
+      "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "retryError": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "initialAttempt": {
+        "ok": false,
+        "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>"
+      }
+    },
+    {
+      "name": "finance-history-status",
+      "url": "https://inwesting.shop/finance/history-status.json",
+      "ok": false,
+      "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "retryError": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "initialAttempt": {
+        "ok": false,
+        "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>"
+      }
+    },
+    {
+      "name": "shallow-handicap",
+      "url": "https://inwesting.shop/research/shallow-handicap.json",
+      "ok": true,
+      "retrievedAt": "2026-12-04T11:54:43.729479+00:00",
+      "sha256": "08f90abc08305cd391a6a8793e149c844ba3f36a1cadf34d901c94fa8c16e4be",
+      "bytes": 347819,
+      "updatedAt": null,
+      "shape": {
+        "basis": 10,
+        "sources": 12,
+        "all": 6,
+        "seasons": 3
+      },
+      "initialAttempt": {
+        "ok": false,
+        "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>"
+      }
+    },
+    {
+      "name": "sync-status",
+      "url": "https://inwesting.shop/sync-status.json",
+      "ok": false,
+      "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "retryError": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>",
+      "initialAttempt": {
+        "ok": false,
+        "error": "URLError: <urlopen error [WinError 10054] 遠端主機已強制關閉一個現存的連線。>"
+      }
+    },
+    {
+      "name": "finance-cn-stocks",
+      "url": "https://inwesting.shop/finance/cn-stocks.json",
+      "ok": true,
+      "retrievedAt": "2026-12-04T11:49:27.030739+00:00",
+      "sha256": "e249b2882b1d456def65fccf7954c20639bb828c2b395a05532df2886be829b0",
+      "bytes": 1465926,
+      "updatedAt": "2026-12-04T11:48:28.078428+00:00",
+      "shape": {
+        "stocks": 5221
+      }
+    }
+  ],
+  "constraints": [
+    "Local snapshots are not a complete mirror of production databases.",
+    "Source collection timestamps do not establish historical availability.",
+    "Current active horses/security lists may contain survivorship bias.",
+    "Generated predictions and reviews are not verified training answers.",
+    "No Colab session, GPU allocation, training, or production change was performed.",
+    "No credentials, user accounts, private chats or watchlists are read or exported."
+  ]
+}

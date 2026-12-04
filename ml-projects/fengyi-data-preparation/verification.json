@@ -1,0 +1,40 @@
+{
+  "verifiedAt": "2026-12-04T12:04:18.023444+00:00",
+  "status": "passed_preparation_checks_not_model_validation",
+  "checks": [
+    {
+      "check": "artifact_checksums",
+      "files": 36,
+      "ok": true
+    },
+    {
+      "check": "source_index_unique_and_private_namespaces_excluded",
+      "sources": 4638,
+      "ok": true
+    },
+    {
+      "check": "historical_source_coverage_and_feature_label_separation",
+      "matches": 4338,
+      "ok": true
+    },
+    {
+      "check": "whole_half_and_quarter_handicap_known_results",
+      "cases": 9,
+      "ok": true
+    },
+    {
+      "check": "reference_record_deduplication_traceability_and_usage_flags",
+      "records": 133966,
+      "ok": true
+    },
+    {
+      "check": "prediction_and_review_separation",
+      "timing": {
+        "pre_kickoff": 192
+      },
+      "ok": true
+    }
+  ],
+  "priceSeriesCount": 99,
+  "scope": "Integrity and preparation checks only; no model trained, no accuracy claim, source facts not independently re-audited."
+}
