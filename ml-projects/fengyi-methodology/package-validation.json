@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-04",
+  "package": "峰弈方法与微调准备包-20261204.zip",
+  "sha256": "07c4b12034653f9d5f147c26fe3fc65688a87f447ca82f8e21dcc9d872c77cb5",
+  "bytes": 160744,
+  "entries": 15,
+  "zip_integrity": true,
+  "manifest_hashes_verified": true,
+  "excludes_full_chat_credentials_and_internal_renders": true
+}

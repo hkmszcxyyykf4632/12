@@ -1,0 +1,77 @@
+{
+  "version": "1.0",
+  "date": "2026-12-04",
+  "scope": "Methodology and fine-tuning preparation only; no trained model.",
+  "files": [
+    {
+      "path": "acceptance-cases.json",
+      "bytes": 3554,
+      "sha256": "43c5ef551bb372da1e2ab1f8c2e53c8219c378214f86040f4639d178864592a0"
+    },
+    {
+      "path": "build_document.py",
+      "bytes": 10455,
+      "sha256": "3ed050363d1e47f78d55b5adbc4d47964aeb081adb3bc1991b70d183c464789c"
+    },
+    {
+      "path": "build_training_materials.py",
+      "bytes": 33255,
+      "sha256": "76723ddb1e0452d3f96d45700b22a8ea917003acdf6dabef23dbd6efd53edc45"
+    },
+    {
+      "path": "delivery-notes.md",
+      "bytes": 1282,
+      "sha256": "61c47472ff9fcf555030c6831f891755f62af48442a485b7bd69fe62103b257e"
+    },
+    {
+      "path": "export_word.ps1",
+      "bytes": 908,
+      "sha256": "e77dfbdc666272e5b23770fed7c5376e9deedff6e6b7076bdd9706efe370b2ca"
+    },
+    {
+      "path": "method-rules.json",
+      "bytes": 18960,
+      "sha256": "33a3ba52c8204111581161be379f0ff2969c9ef16095ca848603c5f4cd4b714d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2783,
+      "sha256": "ca995afb8a627cddd340f1acab9fd7150e5cb9965179e3dc9155c2efccb91cf3"
+    },
+    {
+      "path": "teaching-examples.jsonl",
+      "bytes": 16056,
+      "sha256": "764dfbc3cf89ac7053b8d4da8cc76a6d5f7a6814c84ab20712ff99b11871dc6c"
+    },
+    {
+      "path": "user-method-evidence.json",
+      "bytes": 36452,
+      "sha256": "00a2dfe38dd2c1c07f729d0c55d34058b43884602bde15e45e208f6e3b2318d1"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 2042,
+      "sha256": "12b435df62693ac30558e83c9eee8437b41816cbac27ca33e16ed5f0be796969"
+    },
+    {
+      "path": "verify_materials.py",
+      "bytes": 5261,
+      "sha256": "100d3e5209f854918a2f6d67631bb1bade8c3d90b508c479fd65bf2c514c4b0a"
+    },
+    {
+      "path": "峰弈分析预测与复盘方法总纲.docx",
+      "bytes": 83513,
+      "sha256": "53589423601b8c8827e8826d7f9e7c07570c928fab24990e43e3cffddb37cb75"
+    },
+    {
+      "path": "峰弈分析预测与复盘方法总纲.md",
+      "bytes": 64357,
+      "sha256": "7092e456a12736e0a3ef864a52069b3b7f10111b1b77bb54e186e84f43da1196"
+    },
+    {
+      "path": "用户原话索引.md",
+      "bytes": 19190,
+      "sha256": "df0e0d9c85405bdf7c3ee05752988680fdec1b0c8c2916f901c9e7307b9c31e5"
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "version": "1.0",
+  "status": "specification_not_trained_model",
+  "precedence": "最新用户纠正优先；用户假设须验证；工程建议不冒充用户原话。",
+  "rules": [
+    {
+      "id": "R01",
+      "domain": "general",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "用实际过程解释错误与遗漏，不只报告命中或失败。",
+      "evidenceIds": [
+        "U01",
+        "U02",
+        "U03",
+        "U42"
+      ]
+    },
+    {
+      "id": "R02",
+      "domain": "general",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "区分偶发事件与重复出现的方法问题。",
+      "evidenceIds": [
+        "U04"
+      ]
+    },
+    {
+      "id": "R03",
+      "domain": "general",
+      "authority": "user_hypothesis",
+      "status": "to_test",
+      "rule": "复盘提出的改进须经后续独立数据检验，不能承诺准确率必然上升。",
+      "evidenceIds": [
+        "U05",
+        "U09",
+        "U22"
+      ]
+    },
+    {
+      "id": "R04",
+      "domain": "general",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "预测简洁明确，复盘详细，数据可以展开查看。",
+      "evidenceIds": [
+        "U07",
+        "U08"
+      ]
+    },
+    {
+      "id": "R05",
+      "domain": "data",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "主动补充事实，已核实部分分批发布，不能猜数填空。",
+      "evidenceIds": [
+        "U10",
+        "U11"
+      ]
+    },
+    {
+      "id": "R06",
+      "domain": "data",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "对象与赛事统一身份，站内状态贯通，关注名单跨设备一致。",
+      "evidenceIds": [
+        "U12"
+      ]
+    },
+    {
+      "id": "R07",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "变盘策略仅对有效赔率变化产生预测，记录无信号和无法比较。",
+      "evidenceIds": [
+        "U13"
+      ]
+    },
+    {
+      "id": "R08",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "同时研究本场连续变化与同队、同对手跨场可比变化。",
+      "evidenceIds": [
+        "U14",
+        "U15",
+        "U18"
+      ]
+    },
+    {
+      "id": "R09",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "半球升球半是例子，不能写成唯一触发条件。",
+      "evidenceIds": [
+        "U16"
+      ]
+    },
+    {
+      "id": "R10",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "澳门彩票报价是主要参考，其他来源不得冒名替换。",
+      "evidenceIds": [
+        "U17"
+      ]
+    },
+    {
+      "id": "R11",
+      "domain": "football",
+      "authority": "engineering_guardrail",
+      "status": "proposed",
+      "rule": "同源时间变化与不同公司横截面差异分别定义。",
+      "evidenceIds": [
+        "U17",
+        "U18"
+      ]
+    },
+    {
+      "id": "R12",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "追查盘口变化的原因并在赛后检验真正价值。",
+      "evidenceIds": [
+        "U19"
+      ]
+    },
+    {
+      "id": "R13",
+      "domain": "football",
+      "authority": "user_hypothesis",
+      "status": "to_test",
+      "rule": "球队争胜与平局接受度可由证据研究，不无依据断言想输。",
+      "evidenceIds": [
+        "U20"
+      ]
+    },
+    {
+      "id": "R14",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "正式阵容与上一场、上次同对手阵容分别比较。",
+      "evidenceIds": [
+        "U21"
+      ]
+    },
+    {
+      "id": "R15",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "阵容和换人作为教练战术取证，须结合比赛状态。",
+      "evidenceIds": [
+        "U23"
+      ]
+    },
+    {
+      "id": "R16",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "跟踪新援融合，标记重要位置离队、伤停和重要球员。",
+      "evidenceIds": [
+        "U24"
+      ]
+    },
+    {
+      "id": "R17",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "换帅后全赛程列出并编号，提供30日筛选与阵容变化说明。",
+      "evidenceIds": [
+        "U25"
+      ]
+    },
+    {
+      "id": "R18",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "研究连胜连败、主客场盘路与历史交锋倾向。",
+      "evidenceIds": [
+        "U26",
+        "U27",
+        "U28"
+      ]
+    },
+    {
+      "id": "R19",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "天气、俱乐部背景和新闻进入有证据的条件分析。",
+      "evidenceIds": [
+        "U29",
+        "U30"
+      ]
+    },
+    {
+      "id": "R20",
+      "domain": "football",
+      "authority": "user_hypothesis",
+      "status": "to_test",
+      "rule": "亚洲盘口可用于收窄净胜球与比分候选，但不唯一决定比分。",
+      "evidenceIds": [
+        "U31",
+        "U33"
+      ]
+    },
+    {
+      "id": "R21",
+      "domain": "football",
+      "authority": "user_hypothesis",
+      "status": "to_test",
+      "rule": "半球下盘的平局候选价值需按真实频率检验，不能排除客胜等结果。",
+      "evidenceIds": [
+        "U32"
+      ]
+    },
+    {
+      "id": "R22",
+      "domain": "research",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "按三季四大联赛、半球以内、赛前盘、逐季分组研究。",
+      "evidenceIds": [
+        "U34",
+        "U35"
+      ]
+    },
+    {
+      "id": "R23",
+      "domain": "research",
+      "authority": "open_parameter",
+      "status": "unresolved",
+      "rule": "盘口范围的数学定义与变化阈值尚未由用户固定。",
+      "evidenceIds": [
+        "U16",
+        "U34"
+      ]
+    },
+    {
+      "id": "R24",
+      "domain": "football",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "明确亚洲盘方向，允许两个比分，结算含义须一致。",
+      "evidenceIds": [
+        "U36"
+      ]
+    },
+    {
+      "id": "R25",
+      "domain": "recommendation",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "每个重点联赛及欧冠每轮各选三场，赛马日重点推荐一场。",
+      "evidenceIds": [
+        "U37"
+      ]
+    },
+    {
+      "id": "R26",
+      "domain": "recommendation",
+      "authority": "engineering_guardrail",
+      "status": "proposed",
+      "rule": "合格信号不足时不为凑三场制造预测，明确不足。",
+      "evidenceIds": [
+        "U13",
+        "U37"
+      ]
+    },
+    {
+      "id": "R27",
+      "domain": "publishing",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "推荐提前准备，必须在开赛开跑前留档。",
+      "evidenceIds": [
+        "U06",
+        "U38",
+        "U46"
+      ]
+    },
+    {
+      "id": "R28",
+      "domain": "publishing",
+      "authority": "engineering_guardrail",
+      "status": "proposed",
+      "rule": "正式阵容版以实际公布为触发，不伪造提前两小时已有首发。",
+      "evidenceIds": [
+        "U21",
+        "U39"
+      ]
+    },
+    {
+      "id": "R29",
+      "domain": "operations",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "后台自动运行与异常处理不依赖人持续登录控制台。",
+      "evidenceIds": [
+        "U40"
+      ]
+    },
+    {
+      "id": "R30",
+      "domain": "model",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "统计模型承担自动基础预测，不依赖DeepSeek余额。",
+      "evidenceIds": [
+        "U41"
+      ]
+    },
+    {
+      "id": "R31",
+      "domain": "review",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "完整复盘生成短评，关联足球和马匹往绩。",
+      "evidenceIds": [
+        "U43"
+      ]
+    },
+    {
+      "id": "R32",
+      "domain": "racing",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "马匹血统、往绩、场地与人物分类资料可相互关联。",
+      "evidenceIds": [
+        "U44",
+        "U47"
+      ]
+    },
+    {
+      "id": "R33",
+      "domain": "racing",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "提供湿地适应、晨操备战、跑法步速与模拟情景。",
+      "evidenceIds": [
+        "U45",
+        "U48",
+        "U49"
+      ]
+    },
+    {
+      "id": "R34",
+      "domain": "racing",
+      "authority": "engineering_guardrail",
+      "status": "proposed",
+      "rule": "晨操少不直接推断故意减分，跑法模拟不冒充真实结果。",
+      "evidenceIds": [
+        "U48",
+        "U49"
+      ]
+    },
+    {
+      "id": "R35",
+      "domain": "racing",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "保留各玩法赔率与大热标识，赛后核对真实派彩。",
+      "evidenceIds": [
+        "U50"
+      ]
+    },
+    {
+      "id": "R36",
+      "domain": "racing",
+      "authority": "open_parameter",
+      "status": "unresolved",
+      "rule": "大热定义和三匹两两组合覆盖方式须配置明确。",
+      "evidenceIds": [
+        "U50",
+        "U61"
+      ]
+    },
+    {
+      "id": "R37",
+      "domain": "stocks",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "自动股票预测与收盘复盘只新增到有效关注名单。",
+      "evidenceIds": [
+        "U51"
+      ]
+    },
+    {
+      "id": "R38",
+      "domain": "stocks",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "覆盖港股、沪深与精选美股，包含其他行业分类。",
+      "evidenceIds": [
+        "U52"
+      ]
+    },
+    {
+      "id": "R39",
+      "domain": "stocks",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "核验公司业务、股东、主席和资产负债，现金与债务分类。",
+      "evidenceIds": [
+        "U53"
+      ]
+    },
+    {
+      "id": "R40",
+      "domain": "stocks",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "使用5/10日均线、K线、成交量、52周高低与涨跌榜。",
+      "evidenceIds": [
+        "U54"
+      ]
+    },
+    {
+      "id": "R41",
+      "domain": "stocks",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "跟踪长期低成交股票的突然放量。",
+      "evidenceIds": [
+        "U55"
+      ]
+    },
+    {
+      "id": "R42",
+      "domain": "stocks",
+      "authority": "open_parameter",
+      "status": "unresolved",
+      "rule": "预测期限、低量窗口和放量阈值未由用户固定。",
+      "evidenceIds": [
+        "U51",
+        "U55"
+      ]
+    },
+    {
+      "id": "R43",
+      "domain": "markets",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "商品走势、美元指数、利率与宏观专题按证据分析。",
+      "evidenceIds": [
+        "U56",
+        "U57"
+      ]
+    },
+    {
+      "id": "R44",
+      "domain": "statistics",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "分赛事、分轮或赛马日统计，列出数量并累计。",
+      "evidenceIds": [
+        "U58",
+        "U59"
+      ]
+    },
+    {
+      "id": "R45",
+      "domain": "statistics",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "场次覆盖与逐匹逐注命中分开，不能夸大位置命中率。",
+      "evidenceIds": [
+        "U60"
+      ]
+    },
+    {
+      "id": "R46",
+      "domain": "simulation",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "赛马独赢位置每匹各100，连赢位置Q每注10。",
+      "evidenceIds": [
+        "U61"
+      ]
+    },
+    {
+      "id": "R47",
+      "domain": "simulation",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "足球亚洲盘100、比分50，保留逐场与逐轮结果。",
+      "evidenceIds": [
+        "U62"
+      ]
+    },
+    {
+      "id": "R48",
+      "domain": "simulation",
+      "authority": "open_parameter",
+      "status": "unresolved",
+      "rule": "两个比分下50元的总额或逐项分配尚未明确。",
+      "evidenceIds": [
+        "U36",
+        "U62"
+      ]
+    },
+    {
+      "id": "R49",
+      "domain": "publishing",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "原庆祝条按用户后续纠正删除。",
+      "evidenceIds": [
+        "U63"
+      ]
+    },
+    {
+      "id": "R50",
+      "domain": "publishing",
+      "authority": "user_requirement",
+      "status": "superseded",
+      "rule": "早期八成、独赢10倍与连赢50倍庆祝规则仅作为历史记录。",
+      "evidenceIds": [
+        "U63"
+      ]
+    },
+    {
+      "id": "R51",
+      "domain": "baccarat",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "8副牌预先固定一靴，默认空白路单按顺序揭示，不逐口重随机。",
+      "evidenceIds": [
+        "U64"
+      ]
+    },
+    {
+      "id": "R52",
+      "domain": "baccarat",
+      "authority": "user_requirement",
+      "status": "historical_optional",
+      "rule": "第26口后研究是可选回放，不能默认泄漏未来结果。",
+      "evidenceIds": [
+        "U65"
+      ]
+    },
+    {
+      "id": "R53",
+      "domain": "baccarat",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "允许跳过不投注，逐靴与多靴累计盈亏，刷新建立新统计会话。",
+      "evidenceIds": [
+        "U65",
+        "U66"
+      ]
+    },
+    {
+      "id": "R54",
+      "domain": "baccarat",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "幸运7采用闲家三张牌7点获胜，其他玩法按声明规则。",
+      "evidenceIds": [
+        "U67"
+      ]
+    },
+    {
+      "id": "R55",
+      "domain": "baccarat",
+      "authority": "engineering_guardrail",
+      "status": "proposed",
+      "rule": "固定牌靴用于可复现研究，不证明图形能够预测，使用未看过牌靴验证。",
+      "evidenceIds": [
+        "U68"
+      ]
+    },
+    {
+      "id": "R56",
+      "domain": "model",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "预测与复盘优先轻量，视频另行安排。",
+      "evidenceIds": [
+        "U69"
+      ]
+    },
+    {
+      "id": "R57",
+      "domain": "delivery",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "每轮成果和核验记录保存到GitHub 12，不包含密钥。",
+      "evidenceIds": [
+        "U70"
+      ]
+    },
+    {
+      "id": "R58",
+      "domain": "training",
+      "authority": "engineering_guardrail",
+      "status": "proposed",
+      "rule": "方法文档、事实数据与虚构教学样例分开；文档不等于已训练权重。",
+      "evidenceIds": [
+        "U05",
+        "U22",
+        "U69"
+      ]
+    },
+    {
+      "id": "R59",
+      "domain": "training",
+      "authority": "engineering_guardrail",
+      "status": "proposed",
+      "rule": "保持时间先后和事件分组，禁止结果泄漏及跨版本重复计数。",
+      "evidenceIds": [
+        "U06",
+        "U59"
+      ]
+    },
+    {
+      "id": "R60",
+      "domain": "training",
+      "authority": "engineering_guardrail",
+      "status": "proposed",
+      "rule": "旧AI复盘审校后才作正样本，未证实原因不作真值。",
+      "evidenceIds": [
+        "U01",
+        "U02",
+        "U03"
+      ]
+    },
+    {
+      "id": "R61",
+      "domain": "training",
+      "authority": "engineering_guardrail",
+      "status": "proposed",
+      "rule": "规则教学验收题不是独立预测回测，不能以通过规则题宣传命中率。",
+      "evidenceIds": [
+        "U05",
+        "U22"
+      ]
+    },
+    {
+      "id": "R62",
+      "domain": "data",
+      "authority": "engineering_guardrail",
+      "status": "proposed",
+      "rule": "缺失、零值、过时和来源冲突分别标记，财报公告日与报告期区分。",
+      "evidenceIds": [
+        "U10",
+        "U53"
+      ]
+    },
+    {
+      "id": "R63",
+      "domain": "statistics",
+      "authority": "engineering_guardrail",
+      "status": "proposed",
+      "rule": "累积按分子分母汇总，列收益与成本，走盘和未到期另列。",
+      "evidenceIds": [
+        "U58",
+        "U60"
+      ]
+    },
+    {
+      "id": "R64",
+      "domain": "history",
+      "authority": "user_requirement",
+      "status": "historical_target",
+      "rule": "早期至少38%的目标指90分钟胜平负，非已实现成绩或其他市场目标。",
+      "evidenceIds": [
+        "A95",
+        "A97"
+      ]
+    },
+    {
+      "id": "R65",
+      "domain": "data",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "早期资料要求最近二十场与多家正式来源，前台简短、详情可展开。",
+      "evidenceIds": [
+        "A1",
+        "A93",
+        "A171"
+      ]
+    },
+    {
+      "id": "R66",
+      "domain": "scope",
+      "authority": "user_requirement",
+      "status": "active",
+      "rule": "分析复盘重点限四大联赛与欧冠，其余主要出赛果。",
+      "evidenceIds": [
+        "U71"
+      ]
+    },
+    {
+      "id": "R67",
+      "domain": "statistics",
+      "authority": "open_parameter",
+      "status": "unresolved",
+      "rule": "原要求的当轮与当天起点须追溯原发布记录，不用本文日期替换。",
+      "evidenceIds": [
+        "U59"
+      ]
+    }
+  ]
+}
