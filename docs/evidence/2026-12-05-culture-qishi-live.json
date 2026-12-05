@@ -1,0 +1,71 @@
+{
+  "verifiedAt": "2026-12-05T08:09:09.315Z",
+  "site": "https://tripitaka.shop/",
+  "readingUrl": "https://tripitaka.shop/#b-qsj-1",
+  "revision": "624b6f9a0cb9bb88b532a13feadae3e1cc660cc0",
+  "publishedAt": "2026-12-05T08:06:31.393472+00:00",
+  "previousRevision": "feb794a66ab53dec378c5936ec992e5999f39648",
+  "publicFiles": [
+    {
+      "path": "index.json",
+      "status": 200,
+      "bytes": 221077,
+      "sha256": "0aac701cbf3dd13d915c34467ad8b198b4649fb8ed78396b4af5f9ec437522ef",
+      "matched": true
+    },
+    {
+      "path": "jingzang.js",
+      "status": 200,
+      "bytes": 81264,
+      "sha256": "3990151401e91fc76c44b6f69de7daabd951f15e802e2df05400a12c332d43d9",
+      "matched": true
+    },
+    {
+      "path": "books/qsj.json",
+      "status": 200,
+      "bytes": 265353,
+      "sha256": "fe3ba8bcd55cb9804547da2bac6164f4567286b2a527f7df2f97dfc588dae7bd",
+      "matched": true
+    },
+    {
+      "path": "qishi-sources.json",
+      "status": 200,
+      "bytes": 12153,
+      "sha256": "38c0f7f938e1e3b8e07fd46aa26ecc97dee1afae00983d668bc2c06b9eac654b",
+      "matched": true
+    }
+  ],
+  "totalReleaseFiles": 209,
+  "unchangedPreviousFileHashes": 205,
+  "unchangedExistingBooks": 57,
+  "totalBooks": 58,
+  "volumes": 10,
+  "paragraphs": 498,
+  "charactersWithPunctuation": 88066,
+  "browser": {
+    "surface": "Chrome production",
+    "categoryEntry": true,
+    "allTenVolumesOpened": true,
+    "paragraphCounts": [
+      29,
+      39,
+      34,
+      109,
+      50,
+      43,
+      30,
+      102,
+      23,
+      39
+    ],
+    "firstAndLastNavigationBoundariesCorrect": true,
+    "readingOptionsInitiallyCollapsed": true,
+    "finalConclusion": "佛說經已。諸比丘等。歡喜奉行。"
+  },
+  "deployment": {
+    "consoleExitCode": 0,
+    "result": "CULTURE_QISHI_UPDATED",
+    "caddyUnchanged": true,
+    "server": "lhins-66drfydl"
+  }
+}
