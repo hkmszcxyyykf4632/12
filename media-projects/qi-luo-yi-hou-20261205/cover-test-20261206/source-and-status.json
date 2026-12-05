@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Taipei",
+  "source": "Apple public preview",
+  "source_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/e8/e0/25e8e073-c8b5-6582-02cd-a10b7d3380e9/mzaf_2257835727057296771.plus.aac.p.m4a",
+  "duration_seconds": 30.003991,
+  "bytes": 1083928,
+  "original_audio_in_repository": false,
+  "generated_audio_exists": false,
+  "status": "Anonymous ZeroGPU quota exhausted. Browser has no signed-in Hugging Face account.",
+  "paid_purchase": false
+}

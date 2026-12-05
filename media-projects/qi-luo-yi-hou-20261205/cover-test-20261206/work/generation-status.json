@@ -1,0 +1,6 @@
+{
+  "state": "failed",
+  "updated_at": 1796493891.6026313,
+  "error": "You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens",
+  "error_type": "AppError"
+}
