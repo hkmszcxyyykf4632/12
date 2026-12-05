@@ -1,0 +1,14 @@
+{
+  "file": "98a69145-c5fb-5c10-05fb-5f850d4455d1.flac",
+  "duration_seconds": 29.96,
+  "sample_rate": 48000,
+  "channels": 2,
+  "finite_samples": true,
+  "peak_dbfs": -0.9998544876801003,
+  "rms_dbfs": -16.640454812230345,
+  "silent_100ms_fraction": 0.0,
+  "clipped_sample_fraction": 0.0,
+  "sha256": "2fe21d51ca9315d3b6548d134d1a1bb7edbc14699f57976740804a59b496a593",
+  "perceptual_listening_performed": false,
+  "note": "Signal checks only; lyric pronunciation and melody require separate review."
+}

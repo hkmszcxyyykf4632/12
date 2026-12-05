@@ -1,0 +1,20 @@
+{
+  "language": "zh",
+  "duration": 29.96,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "text": "彈符 雲頭 積極這樣習慣的",
+      "no_speech_prob": 0.5951223373413086,
+      "avg_logprob": -0.9267032514600193
+    },
+    {
+      "start": 10.0,
+      "end": 25.0,
+      "text": "三號 中微星 我微星過關",
+      "no_speech_prob": 0.5951223373413086,
+      "avg_logprob": -0.9267032514600193
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "engine": "ACE-Music/ACE-Step-1.5",
+  "engine_revision": "ca1e85fe9430179831e6bc6be790c332190a3866",
+  "checkpoint": "ACE-Step/Ace-Step1.5",
+  "checkpoint_revision": "19671f406d603126926c1b7e2adc169acbcade22",
+  "device": "CPU",
+  "downloaded_components": [
+    "acestep-v15-turbo",
+    "vae",
+    "Qwen3-Embedding-0.6B"
+  ],
+  "planner_model_used": false,
+  "source_kind": "30-second Apple public preview, local only",
+  "purchase_or_signup": false,
+  "state": "lyrics_drafted_singing_not_accepted",
+  "lyrics": "Original Cantonese v3 draft saved; syllable-count check only, sung tones not fully verified.",
+  "updated": "2026-12-05T19:17:48.501352+00:00",
+  "voice_requested": "generic adult female Cantonese singing",
+  "voice_verified": false,
+  "perceptual_listening_performed": false,
+  "autoplay_performed": false,
+  "attempts": [
+    {
+      "name": "female-cover-v3",
+      "state": "generated_but_not_approved",
+      "audio": "test-audio/female-cover-v3-UNAPPROVED.mp3",
+      "sha256": "73e2634ea2e645ab0ddf39a855196d024200eaff9e67b28fa767553c734d84a0",
+      "source_flac_sha256": "6334fb603faa6d3878869f54b21686967dc82e6d578a3a5af37d39848a8bdc7f",
+      "perceptual_listening_performed": false,
+      "lyric_check": "Automated transcription did not establish an intelligible match to the requested lyrics."
+    },
+    {
+      "name": "female-cover-v3b",
+      "state": "generated_but_not_approved",
+      "audio": "test-audio/female-cover-v3b-UNAPPROVED.mp3",
+      "sha256": "e0e55b2078c80c63f8d3902533a8d5dc931934a99b6359b0a55f82362c2c9f59",
+      "source_flac_sha256": "2fe21d51ca9315d3b6548d134d1a1bb7edbc14699f57976740804a59b496a593",
+      "perceptual_listening_performed": false,
+      "lyric_check": "Automated transcription did not establish an intelligible match to the requested lyrics."
+    },
+    {
+      "name": "female-cover-v3c",
+      "state": "generated_but_not_approved",
+      "audio": "test-audio/female-cover-v3c-UNAPPROVED.mp3",
+      "sha256": "972b6f92cda54d259d810bfc0f97792ab35b5ef26df2e45ae6e16d3bce68bc7b",
+      "source_flac_sha256": "2ee3b297338a16c29344f9a1f3de305d51a12bd21c0e10486d2133779f5789c3",
+      "perceptual_listening_performed": false,
+      "lyric_check": "Automated transcription did not establish an intelligible match to the requested lyrics."
+    },
+    {
+      "name": "female-cover-v3d",
+      "state": "generated_but_not_approved",
+      "audio": "test-audio/female-cover-v3d-UNAPPROVED.mp3",
+      "sha256": "e5bddd6fa9c8541c3ec4ea4993f36ba58ea97f3d493672b9645d07acb22c66a7",
+      "source_flac_sha256": "e013ff9b05b82b3185a996778e51a218730182dcdf9dfd31267668c994c9c465",
+      "perceptual_listening_performed": false,
+      "lyric_check": "Automated transcription did not establish an intelligible match to the requested lyrics."
+    },
+    {
+      "name": "female-cover-v3e",
+      "state": "generated_but_not_approved",
+      "audio": "test-audio/female-cover-v3e-UNAPPROVED.mp3",
+      "sha256": "02e00fe8d744c7cdcf83d99eebf49d3c35a711bdeeceac90f6cc701609840d3c",
+      "source_flac_sha256": "54913bb65cd372e866fec770da9f751d8e4a58e861839706039fca6d443280ab",
+      "perceptual_listening_performed": false,
+      "lyric_check": "Automated transcription did not establish an intelligible match to the requested lyrics."
+    },
+    {
+      "name": "female-cover-v3f",
+      "state": "generated_but_not_approved",
+      "audio": "test-audio/female-cover-v3f-UNAPPROVED.mp3",
+      "sha256": "6e7d6eb1be79b3704fb1424004ff4447cbb8e3644d0e8f2b8e8a0c442edd1049",
+      "source_flac_sha256": "16515d36581136158e609e0f6084fab2b2f5219054eecb86d4a335025f301b77",
+      "perceptual_listening_performed": false,
+      "lyric_check": "Automated transcription did not establish an intelligible match to the requested lyrics."
+    }
+  ],
+  "limitations": [
+    "Only the approximately 30-second preview was used, not the full song.",
+    "Automated transcription is unreliable for singing and may hallucinate text. It is a screening aid, not a listening review.",
+    "No version is approved as a faithful Cantonese female performance of the new lyrics.",
+    "No paid service, new account, or subscription was used."
+  ]
+}

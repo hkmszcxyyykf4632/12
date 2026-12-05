@@ -1,0 +1,7 @@
+local/
+input/
+results/
+__pycache__/
+*.pyc
+work/*.log
+work/source-*

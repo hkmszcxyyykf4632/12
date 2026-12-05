@@ -1,0 +1,20 @@
+{
+  "language": "zh",
+  "duration": 29.96,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.84,
+      "text": "Zither Harp",
+      "no_speech_prob": 0.6099535226821899,
+      "avg_logprob": -0.843730665743351
+    },
+    {
+      "start": 29.84,
+      "end": 31.84,
+      "text": "字幕by索兰娅",
+      "no_speech_prob": 0.7443767189979553,
+      "avg_logprob": -0.6792924503485361
+    }
+  ]
+}

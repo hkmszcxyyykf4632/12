@@ -1,0 +1,13 @@
+{
+  "language": "zh",
+  "duration": 29.96,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 29.0,
+      "text": "Zither Harp",
+      "no_speech_prob": 0.6564520001411438,
+      "avg_logprob": -0.7808085680007935
+    }
+  ]
+}
