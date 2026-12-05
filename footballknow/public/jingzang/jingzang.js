@@ -296,7 +296,7 @@ const CARDS=list=>`${list.map(b=>`<a class="book" href="${href(b,0)}"><div class
 const CATEGORIES=[['dao','道','道家经典'],['sishu','四书','四书'],['wujing','五经','五经'],['history','史','史传'],['histories','正史','二十四史'],['novels','小说','四大名著'],['notes','注','古注']];
 const TRADITIONS=[
   {id:'nanchuan',name:'南传佛教',short:'南传',sub:'上座部 · 巴利三藏',intro:'以巴利三藏为经典根基，重视戒、定、慧的修学。由此了解长部、中部、相应部、增支部与小部的经藏结构。'},
-  {id:'hanchuan',name:'北传佛教（汉传）',short:'北传',sub:'汉译经典 · 经论与诵读',intro:'从汉译经典走近大乘佛教的思想与修行。经文、古注与日常诵读分列，便于循序阅读。'},
+  {id:'hanchuan',name:'北传佛教（汉传）',short:'北传',sub:'汉译经典 · 经论与诵读',intro:'从汉译经典走近佛教的思想与修行。经文、古注与日常诵读分列，便于循序阅读。'},
   {id:'zangchuan',name:'藏传佛教',short:'藏传',sub:'藏文大藏经 · 传承与艺术',intro:'了解藏传佛教的经典、传承与造像艺术。从甘珠尔、丹珠尔的文献体系，延伸至唐卡中的人物与象征。'}
 ];
 function renderNavigation(){

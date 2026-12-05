@@ -1,0 +1,129 @@
+{
+  "book": "qsj",
+  "canonicalNumber": "T0024",
+  "source": "维基文库贡献者",
+  "retrievedOn": "2026-12-05",
+  "extraction": "维基文库《起世經》十卷电子本。保留原文、品名、偈颂及底本附注；移除网页导航和重复卷名，译者题署列于页首。偈颂按原行分段，卷一第二品的行内标题另起一段。每卷附固定版本链接。",
+  "volumes": [
+    {
+      "volume": 1,
+      "url": "https://zh.wikisource.org/wiki/起世經/01",
+      "permalink": "https://zh.wikisource.org/w/index.php?title=%E8%B5%B7%E4%B8%96%E7%B6%93%2F01&oldid=1515015",
+      "revision": 1515015,
+      "sourceHtmlSha256": "b954c8f04a699e95ab4d19f1189cebcd50a30df98fe744d620c31261ef0edcbd",
+      "textSha256": "958aab36b36c5e8fae8773886ada4e2ec30bcaf26f644afb1cbb3740702ee3bd",
+      "paragraphs": 29,
+      "charactersWithPunctuation": 10217,
+      "start": "閻浮洲品第一如是我聞。一時婆伽婆在舍婆提城迦利羅石室。時諸比丘。食後皆集常說法堂。一時坐已。各各生念。便共議言。是諸長老。未曾有也。今此世間。眾生所居國土天地。云何成立。云何散壞。云何壞已而復成立。云",
+      "end": "已抱持。東西遊戲。欲彈則彈。欲舞則舞。欲歌則歌。隨情所樂。受種種樂。其事訖已。各隨所好。或去或留。此經宋藏題為起世因本經。闍那崛多譯。却之為後經。編入取凾。丹藏題為起世經。進之為前經。今檢開元錄。丹藏為正。故今題中除因本二字。進之為澄函焉。"
+    },
+    {
+      "volume": 2,
+      "url": "https://zh.wikisource.org/wiki/起世經/02",
+      "permalink": "https://zh.wikisource.org/w/index.php?title=%E8%B5%B7%E4%B8%96%E7%B6%93%2F02&oldid=1515016",
+      "revision": 1515016,
+      "sourceHtmlSha256": "359ae350b7192ac47fb86a5ae02dcd547277855299804288e8d37e33e036bad9",
+      "textSha256": "f1fa1bed65b9a95b70c504586d1e474fe4afdb346804aa367767676534c9d591",
+      "paragraphs": 39,
+      "charactersWithPunctuation": 9122,
+      "start": "欝單越洲品第二之餘諸比丘。欝單越人。髮紺青色。長齊八指。人皆一類。一形一色。無別形色可知其異。諸比丘。欝單越人。悉有衣服。無有裸形及半露者。親疎平等無所適莫。齒皆齊密。不缺不疎。美妙淨潔。色白如珂。鮮",
+      "end": "生。脣口應時悉皆燋爛。唇口爛已。次燒其舌。如是燒腭。燒喉燒心。燒胸燒腸。燒胃。直過小腸。從下部出。彼諸眾生。各於是時。受極重苦。受極重痛。其苦特異。難可思議。然彼壽命。未終未盡。略說如前。乃至若人非人所造惡業。未滅未離。如是次第。具足受之。"
+    },
+    {
+      "volume": 3,
+      "url": "https://zh.wikisource.org/wiki/起世經/03",
+      "permalink": "https://zh.wikisource.org/w/index.php?title=%E8%B5%B7%E4%B8%96%E7%B6%93%2F03&oldid=1515018",
+      "revision": 1515018,
+      "sourceHtmlSha256": "dced83eac68719ad22336ca89e97b57d2b57bdf8ca2a6dc06ee4bd0d14e4b3ef",
+      "textSha256": "2209d99f436d5859a30af517b82effe85b355895c050dbc6847c8bf640e8803b",
+      "paragraphs": 34,
+      "charactersWithPunctuation": 8641,
+      "start": "地獄品第四之二復次諸比丘。彼地獄中。諸眾生等。經無量時。受極苦已。然後從此五百由旬燋渴獄出。奔走如前。略說乃至。求救護處。即復往詣膿血地獄。其地獄亦廣五百由旬。膿血遍滿。深至咽喉。悉皆熱沸。地獄眾生。",
+      "end": "略說如前。乃至命終。如是次第具受眾苦。諸比丘。彼地獄中諸眾生等。經無量時。長遠道中。受諸苦已。乃從如是熾燃猛盛極大熱惱大地獄出。出已馳走。乃至略說。欲求救護歸依之處。於是復詣黑雲沙等小地獄中。乃至最後寒氷地獄。命若未盡。受諸苦惱。次第如前。"
+    },
+    {
+      "volume": 4,
+      "url": "https://zh.wikisource.org/wiki/起世經/04",
+      "permalink": "https://zh.wikisource.org/w/index.php?title=%E8%B5%B7%E4%B8%96%E7%B6%93%2F04&oldid=1515019",
+      "revision": 1515019,
+      "sourceHtmlSha256": "d9d5ee7985b66bd5e210810356d27d476c3efdd5045b4396df4cbfb477a2ea11",
+      "textSha256": "abefa9339b834cf7e45344c605317c602a2bfb90a8f9df41b0fc7d0133d432df",
+      "paragraphs": 109,
+      "charactersWithPunctuation": 8055,
+      "start": "地獄品第四之三復次諸比丘。彼阿毘至大地獄中。亦有十六諸小地獄。而為眷屬。以自圍繞。其獄各廣五百由旬。初黑雲沙乃至最後寒氷地獄。諸比丘。如是地獄有何因緣。名阿毘至耶。諸比丘。此阿毘至大地獄中。所有眾生。",
+      "end": "　而心放逸無覺察彼等於今長夜悔　　皆由往昔下劣心諸有智慧眾生等　　若見天使來開導應當精勤莫放逸　　此聖法王善巧說既見聞已當驚恐　　諸有生死窮盡處一切無過於涅槃　　種種患盡無有餘至彼安隱則快樂　　如是見法得寂滅所謂已度諸恐怖　　自然清淨得涅槃"
+    },
+    {
+      "volume": 5,
+      "url": "https://zh.wikisource.org/wiki/起世經/05",
+      "permalink": "https://zh.wikisource.org/w/index.php?title=%E8%B5%B7%E4%B8%96%E7%B6%93%2F05&oldid=1515020",
+      "revision": 1515020,
+      "sourceHtmlSha256": "40286513b5c6d6651fb01635d5daf4801b0ee15137f1f61e660c1767833ba6cf",
+      "textSha256": "c70769ec0ffdb3fbc4d4e325dbe7f5f705388517ad9f7e38df60e228dc982b98",
+      "paragraphs": 50,
+      "charactersWithPunctuation": 7657,
+      "start": "諸龍金翅鳥品第五復次諸比丘。一切龍類有四種生。何等為四。一者卵生。二者胎生。三者濕生。四者化生。此等名為四生龍也。諸比丘。金翅鳥類亦四種生。所謂卵生胎生濕生化生。此名四生。諸比丘。大海水下。有娑伽羅龍",
+      "end": "滿七由旬。根下入地二十一由旬。其身上出高百由旬。枝葉蔭覆五十由旬。其院周迴五百由旬。其外亦有七重垣牆。略說乃至周匝圍繞。雜色可觀。及硨磲瑪瑙等七寶所成。於四方面亦有諸門。並皆七寶之所成就。一一諸門亦有樓櫓却敵。略說乃至。種種眾鳥。各各和鳴。"
+    },
+    {
+      "volume": 6,
+      "url": "https://zh.wikisource.org/wiki/起世經/06",
+      "permalink": "https://zh.wikisource.org/w/index.php?title=%E8%B5%B7%E4%B8%96%E7%B6%93%2F06&oldid=1515021",
+      "revision": 1515021,
+      "sourceHtmlSha256": "acd10f226dcb34b9b9fcbe2278abd3420bd458f2e999918063cf517b9f9f6b21",
+      "textSha256": "6621483edfdeaa1b355bf74585823c554afed16866fea1c5ad9d4e03853104c0",
+      "paragraphs": 43,
+      "charactersWithPunctuation": 8091,
+      "start": "阿修羅品第六之餘諸比丘。彼阿修羅七頭會處。有二岐道。為通彼王往來遊戲故。鞞摩質多羅阿修羅王宮殿之處。有二岐道。亦復如是。諸小阿修羅王宮殿之處。亦二岐道。諸小阿修羅住止之處。亦二岐道。娑羅園林。亦二岐道",
+      "end": "世間種種雜類色相語言。是故稱為雜色車苑。又何因緣。名雜亂苑。諸比丘。此雜亂園。三十三天王。常以月八日十四日十五日於其宮內一切婇女。入此園中。令與三十三天眾合雜嬉戱。不生障隔。恣其歡娛。受天五欲具足功德。遊行受樂。是故諸天共稱此園。為雜亂苑。"
+    },
+    {
+      "volume": 7,
+      "url": "https://zh.wikisource.org/wiki/起世經/07",
+      "permalink": "https://zh.wikisource.org/w/index.php?title=%E8%B5%B7%E4%B8%96%E7%B6%93%2F07&oldid=1515022",
+      "revision": 1515022,
+      "sourceHtmlSha256": "efb84f2c75a713e58adda61506dc61b86167aa86a66faafa84fa9a3e250530e5",
+      "textSha256": "13c846cb8cda6eb9d23cc02bef3bc4cda45702a9708d7eb5b7536c9aad1e2ebd",
+      "paragraphs": 30,
+      "charactersWithPunctuation": 8403,
+      "start": "三十三天品第八之二諸比丘。又何因緣。彼天有園。名為歡喜。諸比丘。彼歡喜園。三十三天王。入其中已。坐於歡喜善歡喜二石之上。心受歡喜。意念歡喜。念已復念。受諸快樂。受悅樂已。復受極樂。是故諸天。共稱彼園。",
+      "end": "違順之事。爾時帝釋。若聞人間修福者少。便復慘然悵怏不樂。云何如是。天眾減少。阿修羅眾轉更增多。若聞人間如法者多心。則歡喜踊躍無量。作如是言。我諸天眾漸當增長。阿修羅眾漸當損耗。諸比丘。由此六日諸天下觀人間善惡。應修齋戒故。名此日為烏晡沙他。"
+    },
+    {
+      "volume": 8,
+      "url": "https://zh.wikisource.org/wiki/起世經/08",
+      "permalink": "https://zh.wikisource.org/w/index.php?title=%E8%B5%B7%E4%B8%96%E7%B6%93%2F08&oldid=1515023",
+      "revision": 1515023,
+      "sourceHtmlSha256": "cf8fb3f8556a666f3d37c24498f998a7046bfc34141c3316ea49105348602b96",
+      "textSha256": "699a47978e4e50ec6737e4dbd51e3618723fccd5af162b6384157b10ded17628",
+      "paragraphs": 102,
+      "charactersWithPunctuation": 9054,
+      "start": "三十三天品第八之三諸比丘。若復有時。諸外道等。或波利婆羅闍迦。或更餘者。來詣汝所。問汝等言。是諸長老。何因何緣。有一色人。為諸非人之所恐怖。有一色人。不為非人之所恐怖。彼諸外道。若作是問。汝等應當如是",
+      "end": "。於其身上。亦復不見瘡痕之迹。唯以觸因緣故受於苦痛。諸比丘。諸阿修羅所有器仗。與天鬪時。色類相似。亦是七寶之所成就。穿諸天身。亦皆徹過。而無瘢痕。唯以觸因緣故。受於痛苦。諸比丘。欲界諸天與阿修羅戰鬪之時。尚有如是種種器仗。況復世間諸人器仗。"
+    },
+    {
+      "volume": 9,
+      "url": "https://zh.wikisource.org/wiki/起世經/09",
+      "permalink": "https://zh.wikisource.org/w/index.php?title=%E8%B5%B7%E4%B8%96%E7%B6%93%2F09&oldid=1515024",
+      "revision": 1515024,
+      "sourceHtmlSha256": "cd226ad6409a780e881aec6bff5e98b0b736fe00b5e1266cc551b73d4508b685",
+      "textSha256": "56a7bb89c8c8ec882115eff44cb6db3c192cccef1a274e16bdac159f31f7c783",
+      "paragraphs": 23,
+      "charactersWithPunctuation": 8616,
+      "start": "劫住品第十諸比丘。世間別有三種中劫。何等為三。一者刀兵。二者飢饉。三者疾疫。云何名為刀兵中劫。諸比丘。刀兵劫者。爾時眾人。無有正行。不如法說。邪見顛倒。具足同行十不善業。是時眾生唯壽十歲。諸比丘。其人",
+      "end": "出。爾時眾生復見日天勝大宮殿。從東方出。各相告言。諸仁者。還是日天。光明宮殿。再從東出。右繞須彌。當於西沒。第三見已。亦相謂言。諸仁者。此是彼天光明流行。此是彼天光明流行也。是故稱日為修梨耶。修梨耶(修梨耶者隋言此是彼也)故有如是名字出生。"
+    },
+    {
+      "volume": 10,
+      "url": "https://zh.wikisource.org/wiki/起世經/10",
+      "permalink": "https://zh.wikisource.org/w/index.php?title=%E8%B5%B7%E4%B8%96%E7%B6%93%2F10&oldid=1515025",
+      "revision": 1515025,
+      "sourceHtmlSha256": "4a33f15625cf505c76f2e8ee4f6e3fb557ee38de3be3f9e5272318634f6f8946",
+      "textSha256": "b5f42017e086b8bfc1fbd6a89a4510ebb17061b4e20f02f38bab3204305548ea",
+      "paragraphs": 39,
+      "charactersWithPunctuation": 10210,
+      "start": "最勝品第十二之餘復次諸比丘。汝等應知。日天宮殿。縱廣正等五十一由旬。上下亦爾。七重牆壁。七重欄楯。多羅行樹。亦有七重。周匝圍繞。雜色間錯。以為莊嚴。彼諸垣牆。皆為金銀琉璃頗梨赤珠硨磲瑪瑙等之所成就。於",
+      "end": "為諸聲聞。所應作處。哀愍利益。而行慈悲。我已作訖。汝等當依。諸比丘。若曠野空處山林樹下閑房靜室窟穴崖龕塚間露地。離諸村落。以草木等。結為菴舍。汝等比丘。應於是處修習禪定。勿墮放逸。致令後悔。是我教示。汝諸比丘。佛說經已。諸比丘等。歡喜奉行。"
+    }
+  ]
+}
