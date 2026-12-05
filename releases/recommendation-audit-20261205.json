@@ -1,0 +1,1653 @@
+{
+  "checkedAt": "2026-12-05T10:28:50.290Z",
+  "snapshotWindow": {
+    "from": "2026-12-05T10:10:45.113Z",
+    "to": "2026-12-09T10:10:45.113Z"
+  },
+  "football": {
+    "cacheUpdatedAt": "2026-12-02T17:41:22.044668+00:00",
+    "cacheCheckedAt": "2026-12-05T10:08:46.957449+00:00",
+    "cachedUpcoming": 36,
+    "perLeague": {
+      "epl": 10,
+      "laliga": 9,
+      "seriea": 9,
+      "bundesliga": 8,
+      "ucl": 0
+    },
+    "initialPublished": 31,
+    "missingInitial": [
+      {
+        "event": "401874995",
+        "league": "seriea",
+        "kickoff": "2026-12-06T19:45:00+00:00",
+        "home": "AC米兰",
+        "away": "帕尔马",
+        "initialIssuedAt": null,
+        "initialStatus": "等待赛程和盘口来源更新",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401882784",
+        "league": "laliga",
+        "kickoff": "2026-12-06T20:00:00+00:00",
+        "home": "马德里竞技",
+        "away": "皇家贝蒂斯",
+        "initialIssuedAt": null,
+        "initialStatus": "等待赛程和盘口来源更新",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401875011",
+        "league": "seriea",
+        "kickoff": "2026-12-07T17:30:00+00:00",
+        "home": "威尼斯",
+        "away": "萨索洛",
+        "initialIssuedAt": null,
+        "initialStatus": "等待赛程和盘口来源更新",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401875107",
+        "league": "seriea",
+        "kickoff": "2026-12-07T19:45:00+00:00",
+        "home": "佛罗伦萨",
+        "away": "卡利亚里",
+        "initialIssuedAt": null,
+        "initialStatus": "等待赛程和盘口来源更新",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401882778",
+        "league": "laliga",
+        "kickoff": "2026-12-07T20:00:00+00:00",
+        "home": "塞维利亚",
+        "away": "马拉加",
+        "initialIssuedAt": null,
+        "initialStatus": "等待赛程和盘口来源更新",
+        "finalIssuedAt": null
+      }
+    ],
+    "games": [
+      {
+        "event": "401879213",
+        "league": "epl",
+        "kickoff": "2026-12-05T12:30:00+00:00",
+        "home": "切尔西",
+        "away": "利物浦",
+        "initialIssuedAt": "2026-12-01T12:30:52.039555+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401882780",
+        "league": "laliga",
+        "kickoff": "2026-12-05T13:00:00+00:00",
+        "home": "桑坦德竞技",
+        "away": "拉科鲁尼亚",
+        "initialIssuedAt": "2026-12-01T13:00:13.863153+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401874975",
+        "league": "seriea",
+        "kickoff": "2026-12-05T14:00:00+00:00",
+        "home": "蒙扎",
+        "away": "科莫",
+        "initialIssuedAt": "2026-12-01T14:00:20.313105+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401884712",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T14:30:00+00:00",
+        "home": "柏林联合",
+        "away": "汉堡",
+        "initialIssuedAt": "2026-12-01T14:30:22.679291+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401884713",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T14:30:00+00:00",
+        "home": "奥格斯堡",
+        "away": "科隆",
+        "initialIssuedAt": "2026-12-01T14:30:26.583432+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401884715",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T14:30:00+00:00",
+        "home": "弗赖堡",
+        "away": "霍芬海姆",
+        "initialIssuedAt": "2026-12-01T14:31:24.810748+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401884716",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T14:30:00+00:00",
+        "home": "勒沃库森",
+        "away": "门兴格拉德巴赫",
+        "initialIssuedAt": "2026-12-01T14:31:27.351576+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401884717",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T14:30:00+00:00",
+        "home": "RB莱比锡",
+        "away": "美因茨",
+        "initialIssuedAt": "2026-12-01T14:32:20.573023+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401879210",
+        "league": "epl",
+        "kickoff": "2026-12-05T15:00:00+00:00",
+        "home": "曼联",
+        "away": "考文垂",
+        "initialIssuedAt": "2026-12-01T15:00:35.209249+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401879211",
+        "league": "epl",
+        "kickoff": "2026-12-05T15:00:00+00:00",
+        "home": "利兹联",
+        "away": "伊普斯维奇",
+        "initialIssuedAt": "2026-12-01T15:00:38.619468+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401879215",
+        "league": "epl",
+        "kickoff": "2026-12-05T15:00:00+00:00",
+        "home": "阿斯顿维拉",
+        "away": "水晶宫",
+        "initialIssuedAt": "2026-12-01T15:01:37.385424+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401879216",
+        "league": "epl",
+        "kickoff": "2026-12-05T15:00:00+00:00",
+        "home": "伯恩茅斯",
+        "away": "赫尔城",
+        "initialIssuedAt": "2026-12-01T15:01:46.071859+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401882779",
+        "league": "laliga",
+        "kickoff": "2026-12-05T15:15:00+00:00",
+        "home": "巴列卡诺",
+        "away": "莱万特",
+        "initialIssuedAt": "2026-12-01T15:15:37.255729+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401875023",
+        "league": "seriea",
+        "kickoff": "2026-12-05T17:00:00+00:00",
+        "home": "弗罗西诺内",
+        "away": "国际米兰",
+        "initialIssuedAt": "2026-12-01T17:00:58.542768+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401878747",
+        "league": "epl",
+        "kickoff": "2026-12-05T17:30:00+00:00",
+        "home": "诺丁汉森林",
+        "away": "布莱顿",
+        "initialIssuedAt": "2026-12-01T17:30:56.550473+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401882777",
+        "league": "laliga",
+        "kickoff": "2026-12-05T17:30:00+00:00",
+        "home": "比利亚雷亚尔",
+        "away": "皇家社会",
+        "initialIssuedAt": "2026-12-01T17:30:58.995052+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401884714",
+        "league": "bundesliga",
+        "kickoff": "2026-12-05T17:30:00+00:00",
+        "home": "法兰克福",
+        "away": "云达不来梅",
+        "initialIssuedAt": "2026-12-01T17:31:54.841445+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401874788",
+        "league": "seriea",
+        "kickoff": "2026-12-05T19:45:00+00:00",
+        "home": "那不勒斯",
+        "away": "莱切",
+        "initialIssuedAt": "2026-12-01T19:45:45.070670+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401879214",
+        "league": "epl",
+        "kickoff": "2026-12-05T20:00:00+00:00",
+        "home": "布伦特福德",
+        "away": "曼城",
+        "initialIssuedAt": "2026-12-01T20:00:54.557361+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401882783",
+        "league": "laliga",
+        "kickoff": "2026-12-05T20:00:00+00:00",
+        "home": "巴塞罗那",
+        "away": "塞尔塔",
+        "initialIssuedAt": "2026-12-01T20:01:10.532204+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401875017",
+        "league": "seriea",
+        "kickoff": "2026-12-06T11:30:00+00:00",
+        "home": "热那亚",
+        "away": "都灵",
+        "initialIssuedAt": "2026-12-02T11:30:46.310245+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401882781",
+        "league": "laliga",
+        "kickoff": "2026-12-06T13:00:00+00:00",
+        "home": "奥萨苏纳",
+        "away": "埃尔切",
+        "initialIssuedAt": "2026-12-02T13:01:11.529359+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401875029",
+        "league": "seriea",
+        "kickoff": "2026-12-06T14:00:00+00:00",
+        "home": "拉齐奥",
+        "away": "亚特兰大",
+        "initialIssuedAt": "2026-12-02T14:00:13.585727+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401878748",
+        "league": "epl",
+        "kickoff": "2026-12-06T14:00:00+00:00",
+        "home": "纽卡斯尔联",
+        "away": "桑德兰",
+        "initialIssuedAt": "2026-12-02T14:00:24.352033+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401879212",
+        "league": "epl",
+        "kickoff": "2026-12-06T14:00:00+00:00",
+        "home": "埃弗顿",
+        "away": "富勒姆",
+        "initialIssuedAt": "2026-12-02T14:01:24.054512+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401884711",
+        "league": "bundesliga",
+        "kickoff": "2026-12-06T14:30:00+00:00",
+        "home": "沙尔克04",
+        "away": "多特蒙德",
+        "initialIssuedAt": "2026-12-02T14:30:18.772234+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401882785",
+        "league": "laliga",
+        "kickoff": "2026-12-06T15:15:00+00:00",
+        "home": "毕尔巴鄂竞技",
+        "away": "皇家马德里",
+        "initialIssuedAt": "2026-12-02T15:15:22.001258+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401879209",
+        "league": "epl",
+        "kickoff": "2026-12-06T16:30:00+00:00",
+        "home": "托特纳姆热刺",
+        "away": "阿森纳",
+        "initialIssuedAt": "2026-12-02T16:30:31.031113+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401884710",
+        "league": "bundesliga",
+        "kickoff": "2026-12-06T16:30:00+00:00",
+        "home": "艾禾斯堡",
+        "away": "斯图加特",
+        "initialIssuedAt": "2026-12-02T16:31:33.982381+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401875006",
+        "league": "seriea",
+        "kickoff": "2026-12-06T17:00:00+00:00",
+        "home": "尤文图斯",
+        "away": "乌迪内斯",
+        "initialIssuedAt": "2026-12-02T17:00:46.631486+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401882782",
+        "league": "laliga",
+        "kickoff": "2026-12-06T17:30:00+00:00",
+        "home": "赫塔费",
+        "away": "瓦伦西亚",
+        "initialIssuedAt": "2026-12-02T17:30:19.716836+00:00",
+        "initialStatus": "开赛前96小时自动生成",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401874995",
+        "league": "seriea",
+        "kickoff": "2026-12-06T19:45:00+00:00",
+        "home": "AC米兰",
+        "away": "帕尔马",
+        "initialIssuedAt": null,
+        "initialStatus": "等待赛程和盘口来源更新",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401882784",
+        "league": "laliga",
+        "kickoff": "2026-12-06T20:00:00+00:00",
+        "home": "马德里竞技",
+        "away": "皇家贝蒂斯",
+        "initialIssuedAt": null,
+        "initialStatus": "等待赛程和盘口来源更新",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401875011",
+        "league": "seriea",
+        "kickoff": "2026-12-07T17:30:00+00:00",
+        "home": "威尼斯",
+        "away": "萨索洛",
+        "initialIssuedAt": null,
+        "initialStatus": "等待赛程和盘口来源更新",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401875107",
+        "league": "seriea",
+        "kickoff": "2026-12-07T19:45:00+00:00",
+        "home": "佛罗伦萨",
+        "away": "卡利亚里",
+        "initialIssuedAt": null,
+        "initialStatus": "等待赛程和盘口来源更新",
+        "finalIssuedAt": null
+      },
+      {
+        "event": "401882778",
+        "league": "laliga",
+        "kickoff": "2026-12-07T20:00:00+00:00",
+        "home": "塞维利亚",
+        "away": "马拉加",
+        "initialIssuedAt": null,
+        "initialStatus": "等待赛程和盘口来源更新",
+        "finalIssuedAt": null
+      }
+    ],
+    "coverageLimitation": "Cached fixtures only; current ESPN source is HTTP 403, so missing UCL fixtures do not prove none exist.",
+    "sourceCheck": {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?dates=20261205&limit=1000",
+      "checkedAt": "2026-12-05T10:28:04.041Z",
+      "status": 403,
+      "bytes": 445,
+      "validJson": false
+    },
+    "verifiedMacauQuote": false,
+    "actualQuoteProvider": "DraftKings via ESPN",
+    "latestQuoteAt": "2026-12-02T17:39:21.860134+00:00",
+    "forecastsModified": false
+  },
+  "racing": {
+    "meeting": "2026-12-06-ST",
+    "requiredRaces": 11,
+    "publishedRaces": 11,
+    "allSealedBeforeOffTime": true,
+    "allSealedBeforeDeadline": true,
+    "rows": [
+      {
+        "raceId": "2026-12-06-ST-1",
+        "raceNo": 1,
+        "kickoff": "2026-12-06T12:45:00+08:00",
+        "issuedAt": "2026-12-04T16:04:05.222278+00:00",
+        "model": "local-racing-1",
+        "pick": "HK_2023_J532",
+        "shortlist": [
+          "HK_2023_J532",
+          "HK_2021_G368",
+          "HK_2024_K209"
+        ],
+        "validBeforeRaceAndDeadline": true
+      },
+      {
+        "raceId": "2026-12-06-ST-2",
+        "raceNo": 2,
+        "kickoff": "2026-12-06T13:15:00+08:00",
+        "issuedAt": "2026-12-04T16:04:05.436936+00:00",
+        "model": "local-racing-1",
+        "pick": "HK_2023_J508",
+        "shortlist": [
+          "HK_2023_J508",
+          "HK_2024_K143",
+          "HK_2024_K502"
+        ],
+        "validBeforeRaceAndDeadline": true
+      },
+      {
+        "raceId": "2026-12-06-ST-3",
+        "raceNo": 3,
+        "kickoff": "2026-12-06T13:45:00+08:00",
+        "issuedAt": "2026-12-04T16:04:05.555755+00:00",
+        "model": "local-racing-1",
+        "pick": "HK_2025_L443",
+        "shortlist": [
+          "HK_2025_L443",
+          "HK_2025_L278",
+          "HK_2025_L452"
+        ],
+        "validBeforeRaceAndDeadline": true
+      },
+      {
+        "raceId": "2026-12-06-ST-4",
+        "raceNo": 4,
+        "kickoff": "2026-12-06T14:15:00+08:00",
+        "issuedAt": "2026-12-04T16:04:05.731380+00:00",
+        "model": "local-racing-1",
+        "pick": "HK_2023_J039",
+        "shortlist": [
+          "HK_2023_J039",
+          "HK_2022_H108",
+          "HK_2025_L392"
+        ],
+        "validBeforeRaceAndDeadline": true
+      },
+      {
+        "raceId": "2026-12-06-ST-5",
+        "raceNo": 5,
+        "kickoff": "2026-12-06T15:05:00+08:00",
+        "issuedAt": "2026-12-04T16:04:05.920895+00:00",
+        "model": "local-racing-1",
+        "pick": "HK_2025_L326",
+        "shortlist": [
+          "HK_2025_L326",
+          "HK_2025_L132",
+          "HK_2024_K443"
+        ],
+        "validBeforeRaceAndDeadline": true
+      },
+      {
+        "raceId": "2026-12-06-ST-6",
+        "raceNo": 6,
+        "kickoff": "2026-12-06T15:35:00+08:00",
+        "issuedAt": "2026-12-04T16:04:06.063670+00:00",
+        "model": "local-racing-1",
+        "pick": "HK_2024_K485",
+        "shortlist": [
+          "HK_2024_K485",
+          "HK_2025_L003",
+          "HK_2025_L099"
+        ],
+        "validBeforeRaceAndDeadline": true
+      },
+      {
+        "raceId": "2026-12-06-ST-7",
+        "raceNo": 7,
+        "kickoff": "2026-12-06T16:05:00+08:00",
+        "issuedAt": "2026-12-04T16:04:06.468888+00:00",
+        "model": "local-racing-1",
+        "pick": "HK_2023_J146",
+        "shortlist": [
+          "HK_2023_J146",
+          "HK_2025_L294",
+          "HK_2023_J137"
+        ],
+        "validBeforeRaceAndDeadline": true
+      },
+      {
+        "raceId": "2026-12-06-ST-8",
+        "raceNo": 8,
+        "kickoff": "2026-12-06T16:35:00+08:00",
+        "issuedAt": "2026-12-04T16:04:06.641640+00:00",
+        "model": "local-racing-1",
+        "pick": "HK_2024_K582",
+        "shortlist": [
+          "HK_2024_K582",
+          "HK_2024_K487",
+          "HK_2025_L293"
+        ],
+        "validBeforeRaceAndDeadline": true
+      },
+      {
+        "raceId": "2026-12-06-ST-9",
+        "raceNo": 9,
+        "kickoff": "2026-12-06T17:10:00+08:00",
+        "issuedAt": "2026-12-04T16:04:06.853860+00:00",
+        "model": "local-racing-1",
+        "pick": "HK_2025_L210",
+        "shortlist": [
+          "HK_2025_L210",
+          "HK_2024_K107",
+          "HK_2024_K533"
+        ],
+        "validBeforeRaceAndDeadline": true
+      },
+      {
+        "raceId": "2026-12-06-ST-10",
+        "raceNo": 10,
+        "kickoff": "2026-12-06T17:45:00+08:00",
+        "issuedAt": "2026-12-04T16:04:07.042654+00:00",
+        "model": "local-racing-1",
+        "pick": "HK_2024_K157",
+        "shortlist": [
+          "HK_2024_K157",
+          "HK_2023_J533",
+          "HK_2023_J267"
+        ],
+        "validBeforeRaceAndDeadline": true
+      },
+      {
+        "raceId": "2026-12-06-ST-11",
+        "raceNo": 11,
+        "kickoff": "2026-12-06T18:20:00+08:00",
+        "issuedAt": "2026-12-04T16:04:07.214078+00:00",
+        "model": "local-racing-1",
+        "pick": "HK_2025_L013",
+        "shortlist": [
+          "HK_2025_L013",
+          "HK_2024_K363",
+          "HK_2025_L121"
+        ],
+        "validBeforeRaceAndDeadline": true
+      }
+    ],
+    "recommendation": {
+      "domain": "racing",
+      "group": "2026-12-06",
+      "event": "2026-12-06-ST-3",
+      "identity": "2026-12-06-ST-3",
+      "stage": "pre",
+      "issuedAt": "2026-12-04T16:04:05.555755Z",
+      "kickoff": "2026-12-06T13:45:00+08:00",
+      "priority": 90.2143,
+      "reasons": [
+        "本场12/12匹具备马匹资料",
+        "首选独赢报价1.6倍（入选时核对，非原预测时赔率）",
+        "首选晨操资料可核对",
+        "香港赛马会报价时间 2026-12-05T12:05:36.880+08:00；原预测内容和时间保持不变"
+      ],
+      "summary": [
+        "本地赛前首选1号八玲瓏；关注1号八玲瓏、8号烈進駒、2号晨曦鳳凰。首选最近4场有效赛绩，前三2场；同场同跑道同途程4场有效记录。",
+        "本场12匹出赛马中，10匹有可核对赛前赛绩；其余资料未知。排序来自近期名次及同条件记录，并收缩小样本影响，不是胜率。细分样本少、班次及对手差异可能改变判断；临场退出或条件变化须重核。"
+      ],
+      "receipt": {
+        "meetingComplete": false,
+        "raceId": "2026-12-06-ST-3",
+        "day": "2026-12-06",
+        "course": "ST",
+        "courseName": "沙田",
+        "raceNo": 3,
+        "issuedAt": "2026-12-04T16:04:05.555755Z",
+        "status": "pending",
+        "reason": "",
+        "pick": "HK_2025_L443",
+        "runners": [
+          {
+            "id": "HK_2025_L443",
+            "number": "1",
+            "name": "八玲瓏",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2025_L278",
+            "number": "8",
+            "name": "烈進駒",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          },
+          {
+            "id": "HK_2025_L452",
+            "number": "2",
+            "name": "晨曦鳳凰",
+            "withdrawn": false,
+            "place": null,
+            "position": ""
+          }
+        ],
+        "pools": [
+          {
+            "type": "WIN",
+            "tickets": [
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "PLA",
+            "tickets": [
+              {
+                "combination": "1",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QIN",
+            "tickets": [
+              {
+                "combination": "1,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,2",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          },
+          {
+            "type": "QPL",
+            "tickets": [
+              {
+                "combination": "1,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "1,2",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              },
+              {
+                "combination": "2,8",
+                "status": "pending",
+                "dividend": null,
+                "multiple": null
+              }
+            ]
+          }
+        ],
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F06&Racecourse=ST&RaceNo=3"
+      },
+      "selectionMarket": {
+        "raceId": "2026-12-06-ST-3",
+        "asOf": "2026-12-05T04:08:03.774860+00:00",
+        "offTime": "2026-12-06T13:45:00+08:00",
+        "source": "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026%2F12%2F06&Racecourse=ST&RaceNo=3",
+        "status": "available",
+        "pools": [
+          {
+            "type": "WIN",
+            "checkedAt": "2026-12-05T04:07:59.230266+00:00",
+            "sourceUpdatedAt": "2026-12-05T12:05:36.880+08:00",
+            "retained": false,
+            "stale": false,
+            "quotes": [
+              {
+                "combination": "1",
+                "value": "1.6",
+                "horses": [
+                  {
+                    "id": "HK_2025_L443",
+                    "number": "1",
+                    "name": "八玲瓏"
+                  }
+                ]
+              },
+              {
+                "combination": "2",
+                "value": "7.4",
+                "horses": [
+                  {
+                    "id": "HK_2025_L452",
+                    "number": "2",
+                    "name": "晨曦鳳凰"
+                  }
+                ]
+              },
+              {
+                "combination": "3",
+                "value": "13",
+                "horses": [
+                  {
+                    "id": "HK_2026_M019",
+                    "number": "3",
+                    "name": "時尚風靡"
+                  }
+                ]
+              },
+              {
+                "combination": "4",
+                "value": "87",
+                "horses": [
+                  {
+                    "id": "HK_2025_L535",
+                    "number": "4",
+                    "name": "奮鬥車王"
+                  }
+                ]
+              },
+              {
+                "combination": "5",
+                "value": "35",
+                "horses": [
+                  {
+                    "id": "HK_2025_L451",
+                    "number": "5",
+                    "name": "熊啤啤"
+                  }
+                ]
+              },
+              {
+                "combination": "6",
+                "value": "15",
+                "horses": [
+                  {
+                    "id": "HK_2025_L456",
+                    "number": "6",
+                    "name": "王者無雙"
+                  }
+                ]
+              },
+              {
+                "combination": "7",
+                "value": "14",
+                "horses": [
+                  {
+                    "id": "HK_2025_L345",
+                    "number": "7",
+                    "name": "極歡欣"
+                  }
+                ]
+              },
+              {
+                "combination": "8",
+                "value": "14",
+                "horses": [
+                  {
+                    "id": "HK_2025_L278",
+                    "number": "8",
+                    "name": "烈進駒"
+                  }
+                ]
+              },
+              {
+                "combination": "9",
+                "value": "22",
+                "horses": [
+                  {
+                    "id": "HK_2025_L385",
+                    "number": "9",
+                    "name": "乾坤圈"
+                  }
+                ]
+              },
+              {
+                "combination": "10",
+                "value": "32",
+                "horses": [
+                  {
+                    "id": "HK_2025_L156",
+                    "number": "10",
+                    "name": "傳承精神"
+                  }
+                ]
+              },
+              {
+                "combination": "11",
+                "value": "20",
+                "horses": [
+                  {
+                    "id": "HK_2025_L291",
+                    "number": "11",
+                    "name": "升升雙息"
+                  }
+                ]
+              },
+              {
+                "combination": "12",
+                "value": "96",
+                "horses": [
+                  {
+                    "id": "HK_2023_J458",
+                    "number": "12",
+                    "name": "利不可擋"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingPools": [],
+        "notes": [
+          "保存报价不是完整赔率路径；首次收录不是官方开盘价，不能据此推断资金流。"
+        ]
+      },
+      "publishedAt": "2026-12-05T04:08:06.678257+00:00",
+      "methodVersion": "evidence-priority-v1"
+    },
+    "historyStatus": {
+      "updatedAt": "2026-12-05T10:09:51.101277+00:00",
+      "model": "local-racing-1",
+      "historyFrom": "2026-11-21",
+      "target": "赛马日前一天18:00（香港时间）检查全场预测；排位未公布或有效往绩不足时记录原因并继续重试。",
+      "meetings": [
+        {
+          "id": "2026-12-06-ST",
+          "date": "2026-12-06",
+          "course": "沙田",
+          "races": [
+            {
+              "raceId": "2026-12-06-ST-1",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-12-04T16:04:05.222278+00:00",
+              "deadline": "2026-12-05T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-06-ST-10",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-12-04T16:04:07.042654+00:00",
+              "deadline": "2026-12-05T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-06-ST-11",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-12-04T16:04:07.214078+00:00",
+              "deadline": "2026-12-05T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-06-ST-2",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-12-04T16:04:05.436936+00:00",
+              "deadline": "2026-12-05T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-06-ST-3",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-12-04T16:04:05.555755+00:00",
+              "deadline": "2026-12-05T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-06-ST-4",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-12-04T16:04:05.731380+00:00",
+              "deadline": "2026-12-05T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-06-ST-5",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-12-04T16:04:05.920895+00:00",
+              "deadline": "2026-12-05T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-06-ST-6",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-12-04T16:04:06.063670+00:00",
+              "deadline": "2026-12-05T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-06-ST-7",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-12-04T16:04:06.468888+00:00",
+              "deadline": "2026-12-05T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-06-ST-8",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-12-04T16:04:06.641640+00:00",
+              "deadline": "2026-12-05T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-06-ST-9",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-12-04T16:04:06.853860+00:00",
+              "deadline": "2026-12-05T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            }
+          ],
+          "total": 11,
+          "published": 11,
+          "pending": 0,
+          "blocked": 0,
+          "missed": 0,
+          "cancelled": 0,
+          "overdue": 0
+        },
+        {
+          "id": "2026-12-02-HV",
+          "date": "2026-12-02",
+          "course": "跑马地",
+          "races": [
+            {
+              "raceId": "2026-12-02-HV-1",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-30T15:59:05.354997+00:00",
+              "deadline": "2026-12-01T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-02-HV-2",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-30T15:59:05.767596+00:00",
+              "deadline": "2026-12-01T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-02-HV-3",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-30T15:59:06.014710+00:00",
+              "deadline": "2026-12-01T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-02-HV-4",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-30T15:59:06.360333+00:00",
+              "deadline": "2026-12-01T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-02-HV-5",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-30T15:59:06.645686+00:00",
+              "deadline": "2026-12-01T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-02-HV-6",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-30T15:59:06.932337+00:00",
+              "deadline": "2026-12-01T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-02-HV-7",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-30T15:59:07.160373+00:00",
+              "deadline": "2026-12-01T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-02-HV-8",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-30T15:59:07.411983+00:00",
+              "deadline": "2026-12-01T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-12-02-HV-9",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-30T15:59:07.700667+00:00",
+              "deadline": "2026-12-01T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            }
+          ],
+          "total": 9,
+          "published": 9,
+          "pending": 0,
+          "blocked": 0,
+          "missed": 0,
+          "cancelled": 0,
+          "overdue": 0
+        },
+        {
+          "id": "2026-11-29-ST",
+          "date": "2026-11-29",
+          "course": "沙田",
+          "races": [
+            {
+              "raceId": "2026-11-29-ST-1",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-28T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-29-ST-10",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-28T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-29-ST-11",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-28T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-29-ST-2",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-28T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-29-ST-3",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-28T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-29-ST-4",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-28T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-29-ST-5",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-28T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-29-ST-6",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-28T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-29-ST-7",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-28T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-29-ST-8",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-28T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-29-ST-9",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-28T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            }
+          ],
+          "total": 11,
+          "published": 0,
+          "pending": 0,
+          "blocked": 0,
+          "missed": 11,
+          "cancelled": 0,
+          "overdue": 11
+        },
+        {
+          "id": "2026-11-25-HV",
+          "date": "2026-11-25",
+          "course": "跑马地",
+          "races": [
+            {
+              "raceId": "2026-11-25-HV-1",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-24T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-25-HV-2",
+              "status": "missed",
+              "message": "本场开跑前未发布预测，不补写赛前记录，不计入命中率。",
+              "issuedAt": null,
+              "deadline": "2026-11-24T18:00:00+08:00",
+              "overdue": true,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-25-HV-3",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-25T11:36:37.260207+00:00",
+              "deadline": "2026-11-24T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-25-HV-4",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-25T11:40:55.731943+00:00",
+              "deadline": "2026-11-24T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-25-HV-5",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-25T11:40:55.888138+00:00",
+              "deadline": "2026-11-24T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-25-HV-6",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-25T11:43:43.431643+00:00",
+              "deadline": "2026-11-24T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-25-HV-7",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-24T13:43:43.227400+00:00",
+              "deadline": "2026-11-24T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-25-HV-8",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-25T11:43:43.566336+00:00",
+              "deadline": "2026-11-24T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-25-HV-9",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-25T11:43:43.718036+00:00",
+              "deadline": "2026-11-24T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            }
+          ],
+          "total": 9,
+          "published": 7,
+          "pending": 0,
+          "blocked": 0,
+          "missed": 2,
+          "cancelled": 0,
+          "overdue": 2
+        },
+        {
+          "id": "2026-11-22-ST",
+          "date": "2026-11-22",
+          "course": "沙田",
+          "races": [
+            {
+              "raceId": "2026-11-22-ST-1",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-21T12:07:03.485597+00:00",
+              "deadline": "2026-11-21T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-22-ST-10",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-21T12:09:11.230130+00:00",
+              "deadline": "2026-11-21T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-22-ST-11",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-21T12:09:23.902642+00:00",
+              "deadline": "2026-11-21T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-22-ST-2",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-21T12:07:12.451918+00:00",
+              "deadline": "2026-11-21T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-22-ST-3",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-21T12:07:24.491395+00:00",
+              "deadline": "2026-11-21T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-22-ST-4",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-21T12:07:41.850262+00:00",
+              "deadline": "2026-11-21T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-22-ST-5",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-21T12:08:07.059984+00:00",
+              "deadline": "2026-11-21T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-22-ST-6",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-21T12:08:29.054310+00:00",
+              "deadline": "2026-11-21T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-22-ST-7",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-21T12:08:39.376550+00:00",
+              "deadline": "2026-11-21T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-22-ST-8",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-21T12:08:51.087816+00:00",
+              "deadline": "2026-11-21T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            },
+            {
+              "raceId": "2026-11-22-ST-9",
+              "status": "published",
+              "message": "赛前预测已封存。",
+              "issuedAt": "2026-11-21T12:08:59.656390+00:00",
+              "deadline": "2026-11-21T18:00:00+08:00",
+              "overdue": false,
+              "lastFailureAt": null,
+              "lastFailureCode": null
+            }
+          ],
+          "total": 11,
+          "published": 11,
+          "pending": 0,
+          "blocked": 0,
+          "missed": 0,
+          "cancelled": 0,
+          "overdue": 0
+        }
+      ]
+    }
+  },
+  "videos": {
+    "publishedIndexCount": 17,
+    "newlyGenerated": 0,
+    "newlyPublished": 0,
+    "paidGenerationCalls": 0,
+    "futureFootballRecommendationCount": 10,
+    "queueFetch": {
+      "verified": false,
+      "error": "ECONNRESET / curl 56 after bounded retries"
+    },
+    "sourceQueueDomains": [
+      "football"
+    ],
+    "racingQueueSupported": false,
+    "racingVideoPresent": false,
+    "blockers": [
+      "Football quote snapshots exceed the one-hour same-provider release check.",
+      "Public production queue could not be fetched in this run.",
+      "The existing automatic video queue only handles football; the new racing recommendation has no video in the live index."
+    ],
+    "unchangedHolds": [
+      "401882796"
+    ]
+  },
+  "productionMutations": 0,
+  "sourceSnapshots": [
+    {
+      "file": "analysis-1.json",
+      "sha256": "221e6de17b79786a6f99196f3456bef8dec7bad6f64302909b0d2a58cc65d8c7"
+    },
+    {
+      "file": "analysis-10.json",
+      "sha256": "07e0550bf1392a08b2dc1459b2d0825794a20c75423b1c42080fece55d41e000"
+    },
+    {
+      "file": "analysis-11.json",
+      "sha256": "846ffb6b9604f907b4c9956b5f3fe0d2a862fdf037fd68ab91f5cfdc95a13214"
+    },
+    {
+      "file": "analysis-2.json",
+      "sha256": "ab467557e0d407d8e03c8b8adec63496bcd062df84865b1ce65e9d2dda1da4c3"
+    },
+    {
+      "file": "analysis-3.json",
+      "sha256": "d92bbb450176244dfe00efe7f06131f36a8e8383855982767fd6b3dd80802801"
+    },
+    {
+      "file": "analysis-4.json",
+      "sha256": "ce37b40a654694a6e366e73fc4be37f4c8eea245b7316b2e8b29e648cf2c5ca5"
+    },
+    {
+      "file": "analysis-5.json",
+      "sha256": "74504787904767a83edb0817dadf13419bd5a0be0c92ea2e4a7f8a7971108e2f"
+    },
+    {
+      "file": "analysis-6.json",
+      "sha256": "7304650c33d6545c97b72368b66f2f11e34b26ac8de04c3d1b693e05e5faa821"
+    },
+    {
+      "file": "analysis-7.json",
+      "sha256": "7fb5821b10b2528b1879dff98907d95817c4147cb08e46ac615729324129299b"
+    },
+    {
+      "file": "analysis-8.json",
+      "sha256": "d4062c63838f55275a13c64294e9230bf37332e9dd6020132742b949ab84d063"
+    },
+    {
+      "file": "analysis-9.json",
+      "sha256": "421a54a3ee637440e99be943fb15c216fa0709546bbc08e7d356437f615eb322"
+    },
+    {
+      "file": "daily-football.json",
+      "sha256": "23896a447ced4fffd84e5420615df7b48d72bb76398e3e6ed52331f07ebbaac8"
+    },
+    {
+      "file": "espn-source-check.json",
+      "sha256": "6dd1deac9fde6a22d812eb54ae218c72c3bb75d9ac48f5b6e855b87de8aca13f"
+    },
+    {
+      "file": "football-forecasts.json",
+      "sha256": "dfc34f3d68887bdc44702fa4ea3fcba9f32964656edb91a8a6c73d8465dc5d86"
+    },
+    {
+      "file": "meetings.json",
+      "sha256": "05bb2e8b7f5c8b29dd9d3611f44a798a466af99d0883fbd9d5069a810563b8c7"
+    },
+    {
+      "file": "race-1.json",
+      "sha256": "6dd2e6dd0659b7fa766538eb45a46231918d07a408aebfc2121d74d889609530"
+    },
+    {
+      "file": "race-10.json",
+      "sha256": "fea7e648cff69b64fe568ec2d2f4d0f5419c392ef0b1b738975329d1a760a077"
+    },
+    {
+      "file": "race-11.json",
+      "sha256": "9507dda6b3badeeedad486d0efa3271bd299780269b340f1d050cd83ae1dc4d0"
+    },
+    {
+      "file": "race-2.json",
+      "sha256": "96431104bf0968a0bd7b76cc95fad2d640cf7a6a4e039add42a24e1836e3ca11"
+    },
+    {
+      "file": "race-3.json",
+      "sha256": "b86d563b5331499167587f9037e39c22a46401741301ded60979f309cc05dc7c"
+    },
+    {
+      "file": "race-4.json",
+      "sha256": "2166ef1e8f6a849111200d753c6ce455f8f96a4fdd5a2db312957dac1579bc32"
+    },
+    {
+      "file": "race-5.json",
+      "sha256": "1209d0d1b2bf521f87f630aba3fe0d933cf390af6be9d59c4c48d3bf148333e1"
+    },
+    {
+      "file": "race-6.json",
+      "sha256": "64d6bcc41409d9025cc5af2d74cd319460ace6fceba14d0aeaf1148d71f271de"
+    },
+    {
+      "file": "race-7.json",
+      "sha256": "9a0fcaf81bab513240be9e4a2c51cd2bd597e3677261e8e6520c92334ec61af3"
+    },
+    {
+      "file": "race-8.json",
+      "sha256": "1273182461d093bd65105dd2104efd28a22c7849e35b0c9cb8561b2dc2c82a9c"
+    },
+    {
+      "file": "race-9.json",
+      "sha256": "d09cb43eeb52c7f3c98f8e27320f02193b59dd627e0347b121ea2b42aca8b3f1"
+    },
+    {
+      "file": "racing-status.json",
+      "sha256": "a98bf1f2e1821d391a955fbd76cebedaec87f4bf7bbceb4320c48874b364c1ff"
+    },
+    {
+      "file": "recommendations.json",
+      "sha256": "b988fe6dea73a4119b61547fb20bf642e928bb5786341e48713ecc16f4cee594"
+    },
+    {
+      "file": "sync-status.json",
+      "sha256": "49dde277ea1b4cad418bc49e5ddfb758f01d6ca3aca7c560382f4f36b097994b"
+    },
+    {
+      "file": "videos.json",
+      "sha256": "72eb9f15bfdb11cfb283ced49bd4a7890759ab65f8257b425735c7ee63f5972f"
+    }
+  ]
+}
