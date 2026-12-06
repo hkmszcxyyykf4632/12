@@ -61,6 +61,11 @@ def build(snapshot):
         name = row['teams'][place]['label']
         form = team.get('form', {})
         text = f"{name}：{form.get('summary') or str(base['samples'][place]) + '场往绩纳入统计'}。"
+        current=team.get('lineup',{})
+        if snapshot.get('stage')=='final' and current.get('confirmed'):
+            players=current.get('players') or []
+            formation=current.get('formation') or ''
+            text+=f"本场已核实{len(players)}名首发" + (f'，阵型{formation}' if formation else '') + '。'
         for kind, label in [('previous', '上一场'), ('headToHead', '上次对赛')]:
             diff = team.get('comparisons', {}).get(kind, {}).get('difference', {})
             if diff.get('status') == 'available':

@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "path": "football/dongqiudi_lineups.py",
+      "bytes": 9393,
+      "sha256": "fecbcba18b759890661a9d8fdccdf42ddc03362bd16fe860fb37e9c9c1eec509",
+      "previousSha256": null
+    },
+    {
+      "path": "football/football_forecasts.py",
+      "bytes": 28912,
+      "sha256": "03d1fd0e3c9b69fce4f68c92e0b6eb934824079f392392200ac8a72391c1f15e",
+      "previousSha256": "bd86ea5750a825fd7fa0328f41ef115e1dbec9594308d6021810d593604a30a0"
+    },
+    {
+      "path": "football/match_research.py",
+      "bytes": 19394,
+      "sha256": "1573c3da78735d5add55fafd60caaf49b219577e42601cae29ebc66a96630bf8",
+      "previousSha256": "9fbfa74737eed8ee8a25dd81d5775cd423ebde8feb19afd17bced2714704018e"
+    },
+    {
+      "path": "football/odds_forecast.py",
+      "bytes": 6353,
+      "sha256": "0f13c77190bb011b101df5d3c30591fd9a181ecf3e4468031a1582a4b1e1e13a",
+      "previousSha256": "efe7f645d9ead72b31b0e200d2835b97b2d8949161853bd2a3b29fbe722854c6"
+    },
+    {
+      "path": "public/football-forecasts.mjs",
+      "bytes": 9696,
+      "sha256": "ae5c740f147e63a40483798e5ec5b7f879bdb26beb868c45c1194d303d6e2f41",
+      "previousSha256": "435fd2d997009f4cc35467b39790b2e78ac9d299df739a82b213127b6870f0fc"
+    },
+    {
+      "path": "public/match-research.mjs",
+      "bytes": 3946,
+      "sha256": "be2c7a59065e25373555ca6df307f085ed81ae106329667ab2fb3541a03cbd02",
+      "previousSha256": "2197bf6c0e6dfa0ff8b4b04173f5c90f8b9c9cf9e26e272f6fb585b4e54764dd"
+    }
+  ]
+}

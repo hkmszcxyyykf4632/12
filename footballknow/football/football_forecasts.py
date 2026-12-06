@@ -285,6 +285,9 @@ def status(row, at=None, saved=None, tries=None, paused=None, *, detailed_review
         stages[stage] = {'report': {**report, 'baselineExplanation': baseline_explanation(report), 'amendments': report.get('amendments', []),
                                    'review': review(report, row, detailed=detailed_review)} if report else None,
                          'message': message, 'retryAt': attempt.get('retry_at')}
+    sheet=load(PUBLIC/'daily-lineups'/(row['id']+'.json'))
+    if sheet.get('eventId')==row['id'] and dt(sheet.get('kickoff'))==dt(row['kickoff']) and sheet.get('teamIds')=={s:str(row['teams'][s]['id']) for s in ('home','away')}:
+        stages['final']['lineupCheck']={k:sheet.get(k) for k in ('state','checkedAt','capturedAt','source','provider','verification')}
     return {'supported': True, 'eventId': row['id'], 'kickoff': row['kickoff'],
             'teams': {s: str(row['teams'][s]['id']) for s in ['home', 'away']},
             'initialAt': (dt(row['kickoff']) - INITIAL_WINDOW).isoformat(),
@@ -398,7 +401,11 @@ def generate(row, stage):
     if stage not in {'initial', 'final'} or not read_control()['enabled'] or not pregame(row, at) or not claim(row, stage, at):
         return False
     try:
-        if not any(fresh(row.get(k), at, 10) for k in ('updatedAt', 'marketFixtureVerifiedAt')):
+        sheet = {}
+        if stage=='final':
+            from .dongqiudi_lineups import capture
+            sheet=capture(row,at)
+        if not any(fresh(row.get(k), at, 10) for k in ('updatedAt', 'marketFixtureVerifiedAt')) and not (sheet.get('state')=='confirmed' and fresh(sheet.get('capturedAt'), now(), 10)):
             defer(row, stage, '等待赛程和盘口来源更新')
             return False
         odds_signals.observe([row], at)
@@ -445,6 +452,10 @@ def generate(row, stage):
                         'quote': quote, 'snapshotHash': digest(snapshot), 'researchAt': research.get('pregame', {}).get('capturedAt'),
                         'lineupsConfirmed': confirmed(research, row, finished), 'baseline': stats,
                         'oddsReference': signal.get('referencePolicy')})
+        if stage=='final':
+            content['lineupEvidence']={'source':research.get('source'),'checkedAt':research['pregame']['capturedAt'],
+                                      'verification':research.get('lineupVerification'),
+                                      'teams':{s:{'name':research['teams'][s].get('name'),**research['teams'][s]['lineup']} for s in ('home','away')}}
         with connect() as db:
             db.execute('INSERT OR IGNORE INTO forecasts VALUES (?,?,?,?,?,?)',
                        (identity(row), stage, row['id'], finished.isoformat(), json.dumps(content, ensure_ascii=False), json.dumps(snapshot, ensure_ascii=False)))
@@ -469,7 +480,9 @@ def refresh(bootstrap_day=None):
             saved = reports_for(row, db)
             attempts = {r['stage']: dict(r) for r in db.execute('SELECT * FROM attempts WHERE identity=?', (identity(row),))}
         for stage in ['final', 'initial']:
-            if stage == 'final' and 'initial' not in saved and 'initial' not in attempts:
+            if stage=='final' and 'initial' not in saved and 'initial' not in attempts and left>timedelta(minutes=10):
+                continue
+            if stage=='initial' and left<=timedelta(minutes=10) and 'initial' not in saved and 'initial' not in attempts:
                 continue
             due = left <= FINAL_WINDOW if stage == 'final' else (
                 left <= INITIAL_WINDOW or bootstrap_day == dt(row['kickoff']).astimezone(HK).date().isoformat())
@@ -481,6 +494,7 @@ def refresh(bootstrap_day=None):
     # Rotate pending matches so one unpublished lineup cannot monopolize the queue.
     finals = [c for c in candidates if c[3] == 'final']
     initials = [c for c in candidates if c[3] == 'initial']
-    selected = finals[:1] + initials[:1] if finals and initials else candidates[:2]
+    imminent = sorted((c for c in finals if c[1]-at<=timedelta(minutes=20)),key=lambda c:(c[4],c[1]))
+    selected = imminent[:2] if len(imminent)>=2 else (finals[:1]+initials[:1] if finals and initials else candidates[:2])
     count = sum(generate(row, stage) for _, _, row, stage, _ in selected)
     return {'checked': len(selected), 'generated': count, 'queued': max(0, len(candidates) - len(selected))}

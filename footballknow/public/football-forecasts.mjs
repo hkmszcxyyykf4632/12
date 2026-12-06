@@ -38,6 +38,29 @@ function forecastNarrative(r,stage){
   return {amended:true,summary:`<div class="forecast-amendment"><p><strong>说明已更正</strong> · ${esc(timeText(latest.issuedAt))}</p><p>${esc(latest.text)}</p><p class="note">原预测比分和亚洲盘方向保留，以下补充核对依据。</p></div>`,details:`${facts}${corrections}<details class="er-disclosure" data-disclosure="forecast-${stage}-original"><summary>原始说明（已更正）</summary>${original}${details}</details>`};
 }
 
+function forecastBadge(stage,data,ended,inWindow){
+  if(data?.report)return '已发布';
+  if(ended)return '未留存赛前记录';
+  const message=data?.message||'';
+  if(/暂停/.test(message))return '同步已暂停';
+  if(!inWindow)return '未到核对时间';
+  if(/没有可核对.*变化|无.*变盘|未达到|未发现|没有.*变动|未观察到|无有效变化|未出现|未达触发/.test(message))return '本场暂不预测';
+  if(/盘口|报价|变盘|赔率/.test(message))return '核对赔率';
+  if(/往绩/.test(message))return '核对往绩';
+  if(stage==='final'){
+    if(data?.lineupCheck?.state==='confirmed')return '首发已确认';
+    if(data?.lineupCheck?.state==='unavailable')return '名单读取暂缓';
+    return '核对正式首发';
+  }
+  return '核对赛前资料';
+}
+
+function lineupProof(r){
+  const entry=r?.lineupEvidence;
+  if(!entry?.teams)return '';
+  return `<details class="er-disclosure" data-disclosure="forecast-final-lineups"><summary>查看双方正式首发</summary>${['home','away'].map(s=>{const t=entry.teams[s];return t?`<p><b>${esc(t.name||s)} ${esc(t.formation||'')}</b><br>${(t.players||[]).map(p=>esc((p.shirt?p.shirt+'号 ':'')+(p.mandarin||p.name||''))).join('、')}</p>`:''}).join('')}<p class="note">赛前核对 ${esc(timeText(entry.checkedAt))} · ${source(entry.source)}</p></details>`;
+}
+
 export function forecastsHtml(m,value,at=Date.now()){
   if(!supported(m))return '';
   const valid=forecastMatches(value,m),ended=Date.parse(m.kickoff)<=at||m.started||m.finished;
@@ -47,9 +70,12 @@ export function forecastsHtml(m,value,at=Date.now()){
     const side=r?.asianSide==='H'?'home':'away',name=m.teams?.[side]?.label||m[side+'Label']||m[side];
     const direction=r?.asianSide==='pass'?(q?'暂不选边':'盘口待更新'):q&&Number.isFinite(q.line)?`${name} ${line(side==='home'?q.line:-q.line)}`:'亚洲盘未记录';
     const message=data?.message||(ended?'本阶段没有可核对的赛前记录':stage==='initial'?`预计 ${timeText(new Date(due).toISOString())} 自动生成`:'等待双方正式首发，开赛前两小时开始检查');
+    const badge=forecastBadge(stage,data,ended,at>=Date.parse(m.kickoff)-(stage==='final'?2:96)*3600000);
+    const sheet=stage==='final'?data?.lineupCheck:null;
+    const sheetNote=sheet?`<p class="note">${sheet.state==='confirmed'?'双方各11名首发已确认':sheet.state==='unconfirmed'?'尚未核实双方完整正式名单':'上次读取未成功'} · ${esc(timeText(sheet.capturedAt||sheet.checkedAt))} · ${source(sheet.source)}</p>`:'';
     const reference=r?.reference?`<p class="note forecast-reference"><strong>赛前参考版</strong> · 报价文件更新 ${esc(timeText(r.reference.sourceUpdatedAt))}，非即时盘口。${source(r.reference.source)}</p>`:'';
-    return `<div class="forecast-card ${r?'has-forecast':''}"><h3>${label}<span>${r?'已保存':ended?'未留存赛前记录':'等待生成'}</span></h3>${r?`${reference}<div class="forecast-result"><div><span class="forecast-label">亚洲盘方向</span><strong>${esc(direction)}</strong></div><div><span class="forecast-label">比分参考</span><b>${(r.scoreCandidates?.length?r.scoreCandidates:[r.score]).map(s=>s.map(esc).join(' : ')).join(' ／ ')}</b></div></div><p class="note">比分主队在前 · ${esc(timeText(r.issuedAt))}${q?.provider?` · 预测采用 ${esc(q.provider)}`:''}</p>${narrative.amended?narrative.summary:''}<details class="er-disclosure" data-disclosure="forecast-${stage}-basis"><summary>预测依据与比分解读</summary>${scoreRelationship(m,r)}${narrative.amended?'':narrative.summary}${narrative.details}<p class="note">${esc(r.baseline?.method||'')} · ${esc(r.model)} · 资料核对 ${esc(timeText(r.researchAt))}</p>${q?`<p class="note">主队${line(q.line)} · 主 ${Number(q.prices.H).toFixed(2)} / 客 ${Number(q.prices.A).toFixed(2)} · ${esc(q.provider)} · 采集 ${esc(timeText(q.fetchedAt))} ${source(q.source)}</p>`:'<p class="note">本版没有可核对的即时亚洲盘，保留比分预测。</p>'}</details>${r.review?.status==='evaluated'?`<p class="forecast-review">${esc(r.review.text)} ${source(r.review.source)}</p>`:r.review?.text?`<p class="note">${esc(r.review.text)}</p>`:''}`:`<p class="note">${esc(message)}</p>`}</div>`;
-  }).join('')}</div><p class="note forecast-policy">初版在开赛前96小时内检查，核实有赔率变化才生成；开赛前两小时优先检查，正式首发齐全后生成临场版。两版独立留存，赛后分别对照。</p>${valid?[['initial','初步预测'],['final','首发确认后预测']].map(([stage,label])=>{const review=value.stages?.[stage]?.report?.review?.analysis;return review?`<details class="forecast-evidence-review" data-disclosure="forecast-${stage}-review-full"><summary>${label} · 赛后复盘<span>过程、原因与改进</span></summary>${evidenceReviewHtml(review,{compact:true,disclosurePrefix:`forecast-${stage}-review`})}</details>`:'';}).join(''):''}</section>`;
+    return `<div class="forecast-card ${r?'has-forecast':''}"><h3>${label}<span>${esc(badge)}</span></h3>${r?lineupProof(r):sheetNote}${r?`${reference}<div class="forecast-result"><div><span class="forecast-label">亚洲盘方向</span><strong>${esc(direction)}</strong></div><div><span class="forecast-label">比分参考</span><b>${(r.scoreCandidates?.length?r.scoreCandidates:[r.score]).map(s=>s.map(esc).join(' : ')).join(' ／ ')}</b></div></div><p class="note">比分主队在前 · ${esc(timeText(r.issuedAt))}${q?.provider?` · 预测采用 ${esc(q.provider)}`:''}</p>${narrative.amended?narrative.summary:''}<details class="er-disclosure" data-disclosure="forecast-${stage}-basis"><summary>预测依据与比分解读</summary>${scoreRelationship(m,r)}${narrative.amended?'':narrative.summary}${narrative.details}<p class="note">${esc(r.baseline?.method||'')} · ${esc(r.model)} · 资料核对 ${esc(timeText(r.researchAt))}</p>${q?`<p class="note">主队${line(q.line)} · 主 ${Number(q.prices.H).toFixed(2)} / 客 ${Number(q.prices.A).toFixed(2)} · ${esc(q.provider)} · 采集 ${esc(timeText(q.fetchedAt))} ${source(q.source)}</p>`:'<p class="note">本版没有可核对的即时亚洲盘，保留比分预测。</p>'}</details>${r.review?.status==='evaluated'?`<p class="forecast-review">${esc(r.review.text)} ${source(r.review.source)}</p>`:r.review?.text?`<p class="note">${esc(r.review.text)}</p>`:''}`:`<p class="note">${esc(message)}</p>`}</div>`;
+  }).join('')}</div><p class="note forecast-policy">初版在开赛前96小时内检查，核实有赔率变化才生成；开赛前两小时优先检查，双方正式首发确认并核实变盘后发布临场版。两版独立留存，赛后分别对照。</p>${valid?[['initial','初步预测'],['final','首发确认后预测']].map(([stage,label])=>{const review=value.stages?.[stage]?.report?.review?.analysis;return review?`<details class="forecast-evidence-review" data-disclosure="forecast-${stage}-review-full"><summary>${label} · 赛后复盘<span>过程、原因与改进</span></summary>${evidenceReviewHtml(review,{compact:true,disclosurePrefix:`forecast-${stage}-review`})}</details>`:'';}).join(''):''}</section>`;
 }
 
 export function forecastSummaryHtml(m,value){

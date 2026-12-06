@@ -92,6 +92,8 @@ def lineup(raw, team_id, translations=None):
 def lineup_diff(current, previous):
     if not current.get('confirmed') or not previous.get('confirmed'):
         return {'status': '名单尚未完整确认'}
+    if current.get('provider','ESPN') != previous.get('provider','ESPN'):
+        return {'status': '两场名单来自不同来源，球员身份尚未逐一对应'}
     old, new = ({p['id']: p for p in r['players']} for r in (previous, current))
     return {'status': 'available', 'retained': len(old.keys() & new.keys()),
             'in': [p for k, p in new.items() if k not in old], 'out': [p for k, p in old.items() if k not in new],
@@ -234,6 +236,58 @@ def build(row, at):
             'method': '首发按来源明确标注且11人不重复才确认；对比上一场及最近同对手交锋，不将首发变化直接归因为伤停。'}
 
 
+def recorded_lineup(reference, own_id):
+    if not reference or not re.fullmatch(r'\d{1,16}',str(reference.get('id') or '')):
+        return {}
+    saved = load(PUBLIC / 'daily-lineups' / (str(reference['id']) + '.json'))
+    if saved.get('state') != 'confirmed' or dt(saved.get('kickoff')) != dt(reference.get('date')):
+        return {}
+    side=reference.get('homeAway')
+    if side not in ('home','away'):
+        return {}
+    other='away' if side=='home' else 'home'
+    if saved.get('teamIds') != {side:str(own_id),other:str(reference.get('opponentId'))}:
+        return {}
+    return saved.get('teams',{}).get(side,{})
+
+
+def research_from_sheet(row, sheet, old):
+    from .local_match_history import local_history
+    before, capture = dt(row['kickoff']), dt(sheet['capturedAt'])
+    teams = {}
+    for side, other in [('home','away'),('away','home')]:
+        own=row['teams'][side]
+        team_old=old.get('teams',{}).get(side,{})
+        current=sheet['teams'][side]
+        # Use dated completed matches, including known results while ESPN is unavailable.
+        prior_rows=local_history(str(own['id']),before,load)
+        cached_rows=team_old.get('form',{}).get('matches',[])
+        events={}
+        for m in [*prior_rows,*cached_rows]:
+            when=dt(m.get('date'))
+            if when and when < before:
+                events[(when.date(),m.get('homeAway'),m.get('opponentId') or m.get('opponent'))]=m
+        rows=sorted(events.values(),key=lambda m:m['date'],reverse=True)
+        compared={}
+        for label,ref in [('previous',next(iter(rows),None)),('headToHead',next((m for m in rows if str(m.get('opponentId'))==str(row['teams'][other]['id'])),None))]:
+            historical=recorded_lineup(ref,own['id'])
+            old_ref=team_old.get('comparisons',{}).get(label,{})
+            if not historical and ref and ref.get('id') and ref['id']==(old_ref.get('match') or {}).get('id'):
+                historical=old_ref.get('lineup',{})
+            compared[label]={'status':'available' if historical.get('confirmed') else '此前比赛首发尚未核实','match':ref,
+                             'lineup':historical,'difference':lineup_diff(current,historical)}
+        teams[side]={'name':own['label'],'teamId':own['id'],'lineup':current,'comparisons':compared,'form':streak(rows),'errors':[]}
+    weather=old.get('weather') or {'status':'暂无本场赛前天气预报'}
+    pre={'eventId':row['id'],'kickoff':row['kickoff'],'capturedAt':capture.isoformat(),'teams':teams,'weather':weather,
+         'lineupSource':sheet['source'],'verification':sheet.get('verification')}
+    pre['hash']=digest(pre)
+    publish(STATE/'daily-research-before'/(row['id']+'.json'),pre)
+    return {'eventId':row['id'],'kickoff':row['kickoff'],'updatedAt':capture.isoformat(),'teams':teams,'weather':weather,
+            'message':'','source':sheet['source'],'pregame':{'capturedAt':pre['capturedAt'],'hash':pre['hash']},
+            'review':{'status':'待完场','summary':'已封存双方正式首发、往绩和核对时间。'},
+            'method':'双方各11人已核对，首发与替补分开记录。','lineupVerification':sheet.get('verification')}
+
+
 def research(ident):
     row = next((r for r in load(PUBLIC / 'daily-football.json').get('matches', []) if r.get('id') == ident), None)
     if not row or not re.fullmatch(r'\d{1,16}', ident):
@@ -253,6 +307,16 @@ def research_row(row):
                 any(old.get('teams', {}).get(s, {}).get('teamId') != row['teams'][s]['id'] for s in ('home', 'away'))):
         old = {}
     at = datetime.now(timezone.utc)
+    if nearing_kickoff(row,at) and not row.get('started') and read_control()['enabled']:
+        from .dongqiudi_lineups import capture
+        sheet=capture(row,at)
+        captured=dt(sheet.get('capturedAt'))
+        if sheet.get('state')=='confirmed' and captured and timedelta(0)<=datetime.now(timezone.utc)-captured<timedelta(minutes=10) and datetime.now(timezone.utc)<dt(row['kickoff']):
+            if old.get('pregame',{}).get('capturedAt')==sheet['capturedAt'] and old.get('source')==sheet['source']:
+                return old
+            result=research_from_sheet(row,sheet,old)
+            publish(path,result)
+            return result
     ttl = 60 if nearing_kickoff(row, at) else 120 if row['started'] and not row['finished'] else 300
     if dt(old.get('updatedAt')) and timedelta(0) <= at - dt(old['updatedAt']) < timedelta(seconds=ttl):
         return old
