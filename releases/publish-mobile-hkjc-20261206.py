@@ -48,9 +48,21 @@ def publish():
     def install(target, raw, stat):
         allowed_directories = {release.ROOT / 'public/baccarat', release.ROOT / 'football/hkjc_queries'}
         if target.parent in allowed_directories:
+            created = not target.parent.exists()
             target.parent.mkdir(exist_ok=True, mode=0o755)
+            if created or target.parent == release.ROOT / 'public/baccarat':
+                target.parent.chmod(0o755)
         original(target, raw, stat)
 
+    original_open = release.urlopen
+
+    def open_artifact(url, *args, **kwargs):
+        try:
+            return original_open(url, *args, **kwargs)
+        except OSError as error:
+            raise OSError(f'{url}: {error}') from error
+
+    release.urlopen = open_artifact
     release.replace = install
     with open('/var/lock/fengyi-official-odds-release.lock', 'w') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
