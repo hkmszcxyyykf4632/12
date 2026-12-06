@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {JSDOM} from 'jsdom';
 const dom=new JSDOM('<main id="main"></main>',{url:'https://example.test/'});
 globalThis.document=dom.window.document;
-const {forecastsHtml,forecastMatches}=await import('../public/football-forecasts.mjs');
+const {forecastsHtml,forecastMatches,forecastSummaryHtml}=await import('../public/football-forecasts.mjs');
 const row={id:'123',dailyId:'123',competitionId:'700',kickoff:'2026-11-21T16:00:00Z',day:'2026-11-22',teams:{home:{id:'1',label:'甲'},away:{id:'2',label:'乙'}}};
 const now=Date.parse('2026-11-21T08:00:00Z');
 const value={supported:true,eventId:'123',kickoff:row.kickoff,teams:{home:'1',away:'2'},stages:{initial:{report:null,message:'等待到点'},final:{report:null,message:'等待双方正式首发'}}};
@@ -46,7 +46,7 @@ test('both forecast stages keep conclusions visible with distinct stable disclos
   for(const stage of ['initial','final'])v.stages[stage].report={score:[2,1],asianSide:'pass',issuedAt:'2026-11-21T09:00:00Z',summary:['简短结论'],details:[{title:'依据',text:'较长分析资料'}],review:{status:'evaluated',text:'赛果已确认',analysis:{dossier:{domain:'football'},summary:['复盘摘要'],drivers:[{title:'关键转折',explanation:'进球改变局势'}]}}};
   document.querySelector('main').innerHTML=forecastsHtml(row,v,now);
   const details=[...document.querySelectorAll('details[data-disclosure]')];
-  assert.equal(details.length,18);assert.equal(new Set(details.map(node=>node.dataset.disclosure)).size,18);
+  assert.equal(details.length,20);assert.equal(new Set(details.map(node=>node.dataset.disclosure)).size,details.length);
   assert.ok(details.every(node=>!node.open));
   for(const stage of ['initial','final']){
     const basis=document.querySelector(`[data-disclosure="forecast-${stage}-basis"]`);
@@ -82,4 +82,11 @@ test('pre-game amendment shows corrected evidence while preserving original fore
   assert.equal(audit.open,false);assert.match(audit.textContent,/原始错误说明/);assert.match(audit.textContent,/原文保留/);
   assert.match(card.textContent,/较上一场保留 8 名首发/);
   assert.equal(report.summary[0],'原始错误说明');
+});
+
+test('summary identifies settlement separately from a full review and shows the sealed source',()=>{
+  const v=structuredClone(value);
+  v.stages.initial.report={score:[2,1],asianSide:'H',quote:{line:-.5,provider:'澳门彩票有限公司'},review:{status:'evaluated'}};
+  const html=forecastSummaryHtml({...row,finished:true},v);
+  assert.match(html,/已核对赛果/);assert.doesNotMatch(html,/已复盘/);assert.match(html,/澳门彩票有限公司/);
 });

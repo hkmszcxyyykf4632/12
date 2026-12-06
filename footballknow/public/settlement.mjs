@@ -27,6 +27,17 @@ export function selectQuote(quotes,market,phases=['closing','preclosing','openin
   }
   return null;
 }
+export function centreHandicap(match,now=Date.now()){
+  const quotes=match.quotes||[];
+  if(match.finished||match.started)return selectQuote(quotes,'asian-handicap',
+    match.finished?['closing','latest','preclosing','opening']:['latest','preclosing','opening']);
+  const isBackup=q=>q.provider==='香港赛马会'&&q.via==='HKJC official football'&&q.source==='https://bet.hkjc.com/ch/football/hdc';
+  const current=quotes.filter(q=>{
+    const age=now-Date.parse(q.fetchedAt);
+    return q.market==='asian-handicap'&&q.phase==='latest'&&!q.manual&&!q.inPlay&&age>=0&&age<=900000&&(isMacau(q)||isBackup(q));
+  });
+  return selectQuote(current,'asian-handicap',['latest']);
+}
 export function matchSettlement(match,teamName,quotes){
   const score=regulationScore(match),home=match.home===teamName;
   if(!score||![match.home,match.away].includes(teamName))return {handicap:null,total:null};

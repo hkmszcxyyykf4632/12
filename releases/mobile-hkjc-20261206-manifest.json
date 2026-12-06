@@ -1,0 +1,197 @@
+{
+  "baseline": "bfa4af16eca509e9e2a81d94e8f14d47829c2ce1",
+  "files": [
+    {
+      "path": "football/football_forecasts.py",
+      "bytes": 27519,
+      "sha256": "d8c23add63ddbdd6b6887efbfc55a14fdd2e215ec1b2a5cf74fb0b4f295992ea",
+      "previousSha256": "676f13422f0e24544968c7c28097ef02f6197c6a1bcec36c28dfc2c565e24c0c"
+    },
+    {
+      "path": "football/hkjc_football_odds.py",
+      "bytes": 7097,
+      "sha256": "47bdffcab8b0a34e7f0732e09c52668bf6e27f3cc3a713af7e337e39d5d9e49c",
+      "previousSha256": null
+    },
+    {
+      "path": "football/hkjc_queries/football-handicap.graphql",
+      "bytes": 2354,
+      "sha256": "8703666a342a4ae41d1c2c896e8b96dbe2697c695344c45ae43c033c195661be",
+      "previousSha256": null
+    },
+    {
+      "path": "football/macau_odds.py",
+      "bytes": 12965,
+      "sha256": "b46148004396a32f4f7034404d51a9d052610952b713628027e141664ed3941f",
+      "previousSha256": "18890520b977b3f9504f8ab7a9176f3c5ada6230678953b3e2d128794efb51a7"
+    },
+    {
+      "path": "football/odds_forecast.py",
+      "bytes": 6024,
+      "sha256": "efe7f645d9ead72b31b0e200d2835b97b2d8949161853bd2a3b29fbe722854c6",
+      "previousSha256": "faf03692c7c27ed5779d4763c7ce581f2adad27cad98c377a7c49ebf5facbd8e"
+    },
+    {
+      "path": "football/odds_reference.py",
+      "bytes": 2053,
+      "sha256": "4a5eddcbf5e5eb5ccd4fb261491207b102b7e3f50ac87c0318babb280ae809cc",
+      "previousSha256": "4cf002d2bc44f66f6b1e770f4048f9aeb6f360ab4bbad928fe162af3241fe339"
+    },
+    {
+      "path": "football/recommendation_candidates.py",
+      "bytes": 8134,
+      "sha256": "4e81ad5072db0711de9520ed134b92e7624d172ad872295f326c9b98e27e462f",
+      "previousSha256": "b68c8d5d46fe1fd76b72255e5897d77cca0242f3c1ce153f3441625557969420"
+    },
+    {
+      "path": "football/recommendation_explanation.py",
+      "bytes": 6225,
+      "sha256": "2ba6c0102783983f90cd411cc3fdfbaa9162275215b6e69742ef8dfe35e03b57",
+      "previousSha256": "ae4a520e7d786342864e731f4ffe5eff1cd2dd54ffa3c84036cf943766262097"
+    },
+    {
+      "path": "football/recommendations.py",
+      "bytes": 6198,
+      "sha256": "ccf539a5e017b8b972f6bd53e5f06caf83eef0f8b70b2c3665bf780b4d307533",
+      "previousSha256": "364284f5be3629c1b7c23c70748b6464837535d568e158c5ab549d5d1a47d528"
+    },
+    {
+      "path": "football/score_reconciliation.py",
+      "bytes": 3405,
+      "sha256": "e5296d00ee35b301b09cc6507a92c66f20099cc0fc0e911ccf4f58babd3da84e",
+      "previousSha256": "207a0e07f9ccf049c2ee82e0c60364be2f4e588f7a4f185ae9dc4229fd0388ff"
+    },
+    {
+      "path": "public/app.js",
+      "bytes": 15420,
+      "sha256": "2aa132d99690bc5852f536e23bf1be5e46a83eafaa394243427134050116cd98",
+      "previousSha256": "42e31c7a75caaa6d8aa72266c4fef65c706aba8d06469c7c99d717bfcba41ccc"
+    },
+    {
+      "path": "public/baccarat-cumulative-ui.mjs",
+      "bytes": 3081,
+      "sha256": "da6406ffc7aad4605afd039568c5a07ed3734889d0adae21a57d5efe85f53f96",
+      "previousSha256": "a749f1a52d097cc534c26bbe7a6efb52e6c303513a4d2f9762082a34c5183997"
+    },
+    {
+      "path": "public/baccarat-page.mjs",
+      "bytes": 24362,
+      "sha256": "e973dfe5167649a4b8613769329f2fb501846efcdc80f51a412ef3e8e29eb981",
+      "previousSha256": "4aa121a785684af672690fc75b6e225296c65dac1b7cd228494ae55cc9c01001"
+    },
+    {
+      "path": "public/baccarat-replay-ui.mjs",
+      "bytes": 11592,
+      "sha256": "1ca65907eced49cb5d71ec9afc533ed0f66b0c896d40aefa098577d37fa79be0",
+      "previousSha256": "41ffa86846969b992664057e7cfdfc9363c3869fec13c7a1042afecfd965ca8d"
+    },
+    {
+      "path": "public/baccarat/baccarat-offline.html",
+      "bytes": 67887,
+      "sha256": "ca0f391d174e78c0260651fd68752da5d0abd9d519406ac07b7aa58216548165",
+      "previousSha256": null
+    },
+    {
+      "path": "public/baccarat/game.js",
+      "bytes": 50971,
+      "sha256": "36844d9bb80cb7991596a080c77858923717067f9446e681842d4fe085d22f23",
+      "previousSha256": null
+    },
+    {
+      "path": "public/baccarat/icon-180.png",
+      "bytes": 4766,
+      "sha256": "58c0e6fa17065cc84bd01ae596e1bf7970a356574793edf4b736ae80baeb3857",
+      "previousSha256": null
+    },
+    {
+      "path": "public/baccarat/icon-192.png",
+      "bytes": 5337,
+      "sha256": "725a94c1071c47cddfd1f1cb32cc3615eb05c481cefe62d149c075a8b96aa9ce",
+      "previousSha256": null
+    },
+    {
+      "path": "public/baccarat/icon-512.png",
+      "bytes": 15552,
+      "sha256": "2784ee8363cfac56d54b03eb61fc7f57507f2380715b1cc3ae85256496313aa2",
+      "previousSha256": null
+    },
+    {
+      "path": "public/baccarat/index.html",
+      "bytes": 17079,
+      "sha256": "7d64ff10ccab6aee512a104ff42a7330ff5c69a38a71b43c12fe46e997a9ef3e",
+      "previousSha256": null
+    },
+    {
+      "path": "public/baccarat/manifest.webmanifest",
+      "bytes": 507,
+      "sha256": "671ea1a5778329069d7f46d4f3de947a1d9cc3a988e070d001eb939f1e257433",
+      "previousSha256": null
+    },
+    {
+      "path": "public/baccarat/sw.js",
+      "bytes": 1234,
+      "sha256": "2a43c33cbc1790cfe3ce05c47d7f3bb724bee4c9b0a978d0a495ce3183a8a28e",
+      "previousSha256": null
+    },
+    {
+      "path": "public/daily-core.mjs",
+      "bytes": 4508,
+      "sha256": "84da594d18bdc73373a020a3b7866382b4b1ba2f5eb4725a4b416244909e16ab",
+      "previousSha256": "53d21ec53105ea1883094a85065d3ae8fa61c6f5a7ca544455a0d31b1572b33b"
+    },
+    {
+      "path": "public/daily-page.mjs",
+      "bytes": 17783,
+      "sha256": "a596c92c4519ee6d8e5f1381a23c6917c367772d57ae6701eda0381ed527274d",
+      "previousSha256": "78366ff3fcb16b7d4e260589304c582dcd3fd7fb4c092ffe9412498c06c0804d"
+    },
+    {
+      "path": "public/football-forecasts.mjs",
+      "bytes": 7890,
+      "sha256": "435fd2d997009f4cc35467b39790b2e78ac9d299df739a82b213127b6870f0fc",
+      "previousSha256": "3b2fa843a9d749c3b12b1a9eaa790826b08691057ee6a28a0550beedfdb252f9"
+    },
+    {
+      "path": "public/page-shell.mjs",
+      "bytes": 376,
+      "sha256": "81cf591a6db4c1630b0086556543fd66ff1751259232044045d3f6396ac53124",
+      "previousSha256": null
+    },
+    {
+      "path": "public/recommendation-explanation.mjs",
+      "bytes": 1739,
+      "sha256": "5960fe581cd45c8178684507c74e46a6e0c40b1a2ebbd50593f2a6c075861014",
+      "previousSha256": "83c6d67fc9262539afd8ee8932abd7a57bc59d3c452d367d426eb8dbc03e8567"
+    },
+    {
+      "path": "public/score-reconciliation.mjs",
+      "bytes": 2480,
+      "sha256": "78bdd5930b79816a24b997f21e3e80e90a7441e1da1b1c1ca4d8acda862d7f23",
+      "previousSha256": "2aaf15a421bc3e48b83d3996c6596e75a387da1b8dc335e288c213035de39279"
+    },
+    {
+      "path": "public/settlement.mjs",
+      "bytes": 3994,
+      "sha256": "bceb7f1af4c523a1344b80e65a3086a9b783830bc7225f4ee6b4358c56fef079",
+      "previousSha256": "d23d488e3cad6752b6f7f95cd74ed4e9f0aec652bededdc1d5518a0526b8374f"
+    },
+    {
+      "path": "public/ui.mjs",
+      "bytes": 5442,
+      "sha256": "38396152fcfabfa4125baeab5a52da42ef508e1041acf9ef6f065cb1b8bd82c5",
+      "previousSha256": "b789ea6487997c3a0f75d9f2aac5707e4b5bdbb579d85736b215dcd5eef7470d"
+    },
+    {
+      "path": "sync_hkjc_football_odds.py",
+      "bytes": 210,
+      "sha256": "03327a51a9f1f21d879db9ed510daaf6e251ad5f0aa32d6d062d548a519908cd",
+      "previousSha256": null
+    },
+    {
+      "path": "worker.py",
+      "bytes": 16361,
+      "sha256": "9aaebefbcaaa7dd91b726da9f7d1ae7baf69ac609197b1dfe7d7c2be074d94c9",
+      "previousSha256": "c5f468076fb1ffa7a486282efa7ae6387ce08fc3a6c62d2709cfdbe46a382606"
+    }
+  ]
+}

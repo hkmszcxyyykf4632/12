@@ -8,7 +8,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 from .files import PUBLIC, publish, read_json
-from .odds_reference import PREFERRED, preferred
+from .odds_reference import PREFERRED, HKJC_VIA
 
 OFFICIAL = 'https://www.macau-slot.com/content/soccer/coming_bet.html'
 BASE = 'https://www.macau-slot.com/event-api/cn/D/FB/'
@@ -165,9 +165,9 @@ def collect(fetcher=request, at=None):
             'meaning': '澳门官网全场主盘口；首次采集不等于开盘，不混入备用盘口、半场或即场盘。'}
 
 
-def read_snapshot():
+def read_snapshot(name='macau-odds.json'):
     try:
-        return read_json(PUBLIC / 'macau-odds.json')
+        return read_json(PUBLIC / name)
     except (OSError, ValueError):
         return {}
 
@@ -192,27 +192,43 @@ def key_for(row):
     return league, kickoff, *names
 
 
-def overlay_rows(rows, snapshot=None, at=None):
-    """Read-only overlay: one writer owns daily scores; odds have their own file."""
-    snapshot = read_snapshot() if snapshot is None else snapshot
+def overlay_rows(rows, snapshot=None, at=None, *, fallback_snapshot=None):
+    """Attach current snapshots independently. Only a unique fixture within a provider can match."""
     at = at or datetime.now(timezone.utc)
-    stamp = timestamp(snapshot.get('updatedAt'))
-    index = {}
-    if stamp and timedelta(0) <= at - stamp <= TTL:
-        for fixture in snapshot.get('events', []):
+    if snapshot is None:
+        snapshot = read_snapshot()
+        if fallback_snapshot is None:
+            fallback_snapshot = read_snapshot('hkjc-football-odds.json')
+    indexes = []
+    for via, source in ((VIA, snapshot), (HKJC_VIA, fallback_snapshot or {})):
+        stamp = timestamp(source.get('updatedAt'))
+        if not stamp or not timedelta(0) <= at - stamp <= TTL:
+            continue
+        index = {}
+        for fixture in source.get('events', []):
             key = key_for(fixture)
             if key:
                 index.setdefault(key, []).append(fixture)
+        indexes.append((via, stamp, index))
     result = []
     for original in rows:
         row = dict(original)
+        row.pop('marketFixtureVerifiedAt', None)
         key = key_for(row)
         if key and not row.get('started') and not row.get('finished') and at < key[1]:
-            quotes = [q for q in row.get('quotes', []) if not (q.get('via') == VIA and q.get('phase') == 'latest')]
-            matches = index.get(key, [])
-            if len(matches) == 1:
-                quotes.extend(q for q in matches[0]['quotes'] if timestamp(q.get('fetchedAt')) == stamp)
+            quotes = [q for q in row.get('quotes', []) if not (q.get('via') in (VIA, HKJC_VIA) and q.get('phase') == 'latest')]
+            verified = []
+            for via, stamp, index in indexes:
+                matches = index.get(key, [])
+                if len(matches) != 1:
+                    continue
+                current = [q for q in matches[0]['quotes'] if q.get('via') == via and timestamp(q.get('fetchedAt')) == stamp]
+                if current:
+                    verified.append(stamp)
+                    quotes.extend(current)
             row['quotes'] = quotes
+            if verified:
+                row['marketFixtureVerifiedAt'] = max(verified).isoformat()
         result.append(row)
     return result
 
@@ -227,7 +243,7 @@ def refresh(fetcher=request, at=None):
             daily = read_json(PUBLIC / 'daily-football.json').get('matches', [])
         except (OSError, ValueError):
             daily = []
-        joined = overlay_rows(daily, snapshot, at)
+        joined = overlay_rows(daily, snapshot, at, fallback_snapshot=read_snapshot('hkjc-football-odds.json'))
         from .odds_signals import observe
         observe(joined, at)
         mapped = [r['id'] for r in joined if any(q.get('via') == VIA and q.get('fetchedAt') == at.isoformat() for q in r.get('quotes', []))]

@@ -14,7 +14,7 @@ from .football_statistics import read_statistics as football_statistics
 from .racing_statistics import read_statistics as racing_statistics
 from .motivation import dt
 from .racing_analysis import market_snapshot
-from .odds_reference import preferred
+from .odds_reference import same_reference
 from .recommendation_explanation import explain
 
 
@@ -61,7 +61,7 @@ def football_candidates(at: datetime) -> list[Candidate]:
         if report.get('model') != 'fengyi-odds-change-v1' or not report.get('oddsSignal'):
             continue
         signal = report['oddsSignal']
-        if not all(preferred(q) for q in (report.get('quote', {}), signal.get('before', {}), signal.get('after', {}))):
+        if not same_reference(report.get('quote', {}), signal.get('before', {}), signal.get('after', {})):
             continue
         base = report.get('baseline', {})
         samples = base.get('samples', {})
@@ -86,7 +86,8 @@ def football_candidates(at: datetime) -> list[Candidate]:
         reasons = [item['text'] for item in explanation['sections']] if explanation else list(report.get('summary', []))
         candidate = Candidate(domain='football', group=f'{r.league}|{r.season}|{r.round}', event=r.eventId,
             identity=r.identity, stage=r.stage, issuedAt=r.issuedAt, kickoff=r.kickoff,
-            priority=round(priority, 4), reasons=reasons, summary=report.get('summary', []), receipt=r.model_dump(mode='json'))
+            priority=round(priority, 4), reasons=reasons, summary=report.get('summary', []),
+            receipt={**r.model_dump(mode='json'), 'quoteSource': report['quote'].get('source')})
         previous = chosen.get(r.eventId)
         if previous is None or (candidate.stage == 'final', candidate.issuedAt) > (previous.stage == 'final', previous.issuedAt):
             chosen[r.eventId] = candidate

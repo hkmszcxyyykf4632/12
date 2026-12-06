@@ -55,8 +55,9 @@ def reconcile(matches, catalogue, daily, league, updated_at=None):
             incoming = candidates[0]
             h, a = (incoming.get('teams', {}).get(s, {}).get('goals') for s in ('home', 'away'))
             score = {k: incoming.get(k) for k in ('started', 'finished', 'scoreScope', 'state', 'status', 'clock')}
-            score.update(homeGoals=h, awayGoals=a, provisional=False, updatedAt=incoming.get('updatedAt'),
-                         scoreUpdatedAt=incoming.get('updatedAt'), scoreSource=incoming.get('source'))
+            observed = incoming.get('scoreUpdatedAt') or incoming.get('updatedAt')
+            score.update(homeGoals=h, awayGoals=a, provisional=bool(incoming.get('provisional')), updatedAt=observed,
+                         scoreUpdatedAt=observed, scoreSource=incoming.get('scoreSource') or incoming.get('source'))
             score['result'] = ('D' if h == a else 'H' if h > a else 'A') if score['finished'] and type(h) is int and type(a) is int else None
             row['dailyId'] = incoming['id']
             if (not score['finished'] or confirmed(score)) and prefer_incoming({**row, 'updatedAt': row.get('updatedAt') or updated_at}, score):

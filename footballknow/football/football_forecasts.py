@@ -20,7 +20,7 @@ HK = timezone(timedelta(hours=8))
 FINAL_WINDOW = timedelta(minutes=120)
 INITIAL_WINDOW = timedelta(hours=96)
 from . import odds_signals
-from .odds_reference import preferred
+from .odds_reference import preferred, backup_quote, policy
 from .odds_forecast import build as build_prediction
 
 
@@ -94,7 +94,7 @@ def quote_for(row, at, reference=None):
     rows = []
     for q in row.get('quotes', []):
         line, prices = q.get('line'), q.get('prices', {})
-        if (not preferred(q) or not odds_signals.valid_quote(q, at, dt(row['kickoff']))
+        if (not (preferred(q) or backup_quote(q)) or not odds_signals.valid_quote(q, at, dt(row['kickoff']))
                 or q.get('market') != 'asian-handicap' or q.get('phase') != 'latest'
                 or q.get('inPlay') or not fresh(q.get('fetchedAt'), at, 15)
                 or not dt(q.get('fetchedAt')) < dt(row['kickoff']) or not q.get('source')
@@ -102,10 +102,11 @@ def quote_for(row, at, reference=None):
                 or abs(line * 4 - round(line * 4)) > 1e-8
                 or any(type(prices.get(s)) not in (int, float) or not math.isfinite(prices[s]) or prices[s] <= 1 for s in ['H', 'A'])):
             continue
-        if reference is not None and (q.get('provider'), q.get('via', '')) != (reference.get('provider'), reference.get('via', '')):
-            continue
         rows.append(q)
-    rows.sort(key=lambda q: (preferred(q), dt(q['fetchedAt'])), reverse=True)
+    rows, _ = policy(rows)
+    if reference is not None:
+        rows = [q for q in rows if (q.get('provider'), q.get('via', '')) == (reference.get('provider'), reference.get('via', ''))]
+    rows.sort(key=lambda q: dt(q['fetchedAt']), reverse=True)
     return rows[0] if rows else None
 
 
@@ -246,7 +247,7 @@ def record_baseline_amendment(row, stage, reason):
 def review(report, row, *, detailed=True):
     if row.get('state') in {'postponed', 'cancelled', 'abandoned'}:
         return {'status': 'void', 'text': '延期、取消或中断，暂不计结果'}
-    if not row.get('finished') or row.get('state') != 'finished':
+    if row.get('provisional') or not row.get('finished') or row.get('state') != 'finished':
         return {'status': 'pending'}
     score = [row['teams'][s].get('goals') for s in ['home', 'away']]
     if any(type(x) is not int or x < 0 for x in score) or str(row.get('scoreScope', '')).replace(' ', '') != '90分钟含补时':
@@ -261,7 +262,7 @@ def review(report, row, *, detailed=True):
     return {'status': 'evaluated', 'score': score, 'exactScore': score in (report.get('scoreCandidates') or [report['score']]), 'analysis': audit,
             'resultHit': direction(score) == direction(report['score']), 'asianResult': ah,
             'text': f'完场{score[0]}:{score[1]}；比分' + ('命中' if score in (report.get('scoreCandidates') or [report['score']]) else '未命中') + f'；亚洲盘{ah}。',
-            'source': row.get('source')}
+            'source': row.get('scoreSource') or row.get('source')}
 
 
 def status(row, at=None, saved=None, tries=None, paused=None, *, detailed_review=True):
@@ -318,10 +319,13 @@ def resolved_result(row, catalogues=None):
         if league not in catalogues:
             catalogues[league] = match_catalogue(league)[1]
         matches = catalogues[league]
-    match = next((m for m in matches if same_fixture({**row, 'league': league}, m, league) and m.get('finished')), None)
+    match = next((m for m in matches if same_fixture({**row, 'league': league}, m, league) and m.get('finished') and not m.get('provisional')), None)
     if not match or not all(type(match.get(s + 'Goals')) is int for s in ('home', 'away')):
         return row
-    return {**row, 'finished': True, 'started': True, 'state': 'finished', 'scoreScope': match.get('scoreScope', row.get('scoreScope')),
+    return {**row, 'finished': True, 'started': True, 'provisional': False, 'state': 'finished',
+            'scoreScope': match.get('scoreScope', row.get('scoreScope')),
+            'scoreUpdatedAt': match.get('scoreUpdatedAt') or match.get('updatedAt') or row.get('scoreUpdatedAt'),
+            'scoreSource': match.get('scoreSource') or match.get('source') or row.get('scoreSource') or row.get('source'),
             'teams': {s: {**row['teams'][s], 'goals': match[s + 'Goals']} for s in ('home', 'away')}}
 
 
@@ -332,7 +336,7 @@ def compact_status(value):
         report = stage.get('report')
         short = {k: report.get(k) for k in ('score', 'scoreCandidates', 'asianSide', 'issuedAt')} if report else None
         if short is not None:
-            short['quote'] = {'line': report['quote']['line']} if report.get('quote') else None
+            short['quote'] = {k: v for k, v in report['quote'].items() if k in ('line', 'provider')} if report.get('quote') else None
             short['review'] = {'status': (report.get('review') or {}).get('status')}
         result['stages'][name] = {**{k: v for k, v in stage.items() if k != 'report'}, 'report': short}
     return result
@@ -392,12 +396,12 @@ def generate(row, stage):
     if stage not in {'initial', 'final'} or not read_control()['enabled'] or not pregame(row, at) or not claim(row, stage, at):
         return False
     try:
-        if not fresh(row.get('updatedAt'), at, 10):
+        if not any(fresh(row.get(k), at, 10) for k in ('updatedAt', 'marketFixtureVerifiedAt')):
             defer(row, stage, '等待赛程和盘口来源更新')
             return False
         odds_signals.observe([row], at)
         if not quote_for(row, at):
-            defer(row, stage, '没有可核对的澳门彩票有限公司最新亚洲盘，暂不预测；不替换其他公司盘口')
+            defer(row, stage, '等待澳门或香港赛马会可核对的赛前全场让球报价')
             return False
         research = research_row(row)
         valid = (research.get('eventId') == row['id'] and dt(research.get('kickoff')) == dt(row['kickoff'])

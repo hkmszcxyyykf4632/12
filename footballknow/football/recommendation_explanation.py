@@ -1,6 +1,6 @@
 """Plain explanations derived from the sealed forecast, never from the result."""
 import math
-from .odds_reference import PREFERRED, preferred
+from .odds_reference import PREFERRED, preferred, backup_quote, same_reference
 
 
 def handicap(value):
@@ -49,7 +49,7 @@ def explain(report, receipt):
     provider = quote.get('provider') or receipt.get('provider') or '来源未保存'
     selected = f'{pick}{handicap(own_line)}'
     market = '原记录未保存可核对的前后盘口。'
-    source_matches = preferred(quote) and preferred(before) and preferred(after)
+    source_matches = preferred(quote) and same_reference(quote, before, after)
     if before and after and before.get('provider') == after.get('provider') and before.get('market') == after.get('market') and before.get('via') == after.get('via'):
         label = {'opening': '来源开盘', 'first-observed': '本站首次记录',
                  'same-opponent-same-venue': '上次同对手、同主客场记录'}.get(signal.get('basis'), '前次记录')
@@ -81,7 +81,7 @@ def explain(report, receipt):
     score_method = '原规则只从所选亚洲盘不输盘的比分中挑选；这不能证明其他比分机会低。' if report.get('model') == 'fengyi-odds-change-v1' else '原记录的比分推导见下方原文。'
     score_text = ('参考' + score_text + '（主队在前）。' + score_method) if score_text else '原记录未保存有效比分。'
     return {'version': 'plain-sealed-evidence-v1', 'provider': provider, 'requiredProvider': PREFERRED,
-            'matchesRequiredProvider': preferred({'provider': provider}), 'comparablePreferredSignal': source_matches, 'issuedAt': report.get('issuedAt'),
+            'matchesRequiredProvider': preferred({'provider': provider}), 'usesOfficialBackup': backup_quote(quote), 'comparablePreferredSignal': source_matches, 'issuedAt': report.get('issuedAt'),
             'origin': '原赛前记录的通俗说明，不补写当时未做的分析',
             'sections': [{'title': '盘口变了什么', 'text': market}, {'title': '为什么这样选', 'text': reason},
                          {'title': '哪里可能错', 'text': risk}, {'title': '比分怎么看', 'text': score_text}],

@@ -90,7 +90,7 @@ function render() {
  if(page==='ask'){document.querySelector('#breadcrumb').textContent='峰弈科技 / AI互动问答';disposePage=renderInteractiveQA();return;}
  if(page==='recommendations'){document.querySelector('#breadcrumb').textContent='峰弈科技 / 精选推荐';disposePage=renderRecommendations();return;}
  if(page==='insights'){document.querySelector('#breadcrumb').textContent='峰弈科技 / 专题分析';disposePage=renderEditorial(id);return;}
- if(page==='baccarat'){document.querySelector('#breadcrumb').textContent='模拟研究 / 百家乐';disposePage=renderBaccarat();return;}
+ if(page==='baccarat'){document.querySelector('#breadcrumb').innerHTML='模拟研究 / <a href="./baccarat/">百家乐手机版 ↗</a>';disposePage=renderBaccarat();return;}
  if(page==='racing-person'){document.querySelector('#breadcrumb').textContent='香港赛马 / 人物档案';disposePage=renderRacingPerson(id,second);return;}
  if(page==='racing'){disposePage=renderRacingHub();return;}
  if(page==='horses'){document.querySelector('#breadcrumb').textContent='香港赛马 / 马匹资料';disposePage=renderHorseDirectory(id,second);return;}

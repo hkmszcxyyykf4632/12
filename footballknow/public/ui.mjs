@@ -3,8 +3,8 @@ import {data,markets} from './repository.mjs';
 import {matchSettlement,quotesForMatch,SETTLEMENT_NAMES,filterVenue} from './settlement.mjs';
 import {PHASE_NAMES} from './markets-core.mjs';
 import {league} from './league.mjs';
-export const main = document.querySelector('#main');
-export const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[ch]));
+import {main, esc, pageHeading} from './page-shell.mjs';
+export {main, esc, pageHeading};
 export const amount = cents => (cents / 100).toLocaleString('zh-CN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 export const oddsText = number => number == null ? '—' : Number(number).toFixed(2);
 export const dateText = date => date ? date.slice(0, 10).replaceAll('-', '.') : '—';
@@ -29,9 +29,6 @@ export function formRun(t) {
     const result = resultFor(m, t);
     return `<span class="result ${result}" title="${esc(dateText(m.date) + ' ' + cn(m.home) + ' ' + m.homeGoals + ':' + m.awayGoals + ' ' + cn(m.away))}">${({win:'胜', draw:'平', loss:'负'})[result]}</span>`;
   }).join('');
-}
-export function pageHeading(title, subtitle, extra = '') {
-  return `<div class="page-heading"><div><h1>${title}</h1><p class="lede">${subtitle}</p></div>${extra}</div>`;
 }
 export function matchTable(matches, chosenTeam) {
   if (!matches.length) return '<div class="empty">这个范围内暂时没有已完成的比赛。可切换到全部联赛查看。</div>';

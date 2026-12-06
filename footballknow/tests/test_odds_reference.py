@@ -50,9 +50,9 @@ def test_stale_macau_blocks_instead_of_using_secondary(sandbox, monkeypatch):
     sandbox['quotes'] += old
     result = signals.analyse(sandbox, AT)
     assert not result['referencePolicy']['usingPreferred']
-    assert result['referencePolicy']['mode'] == 'macau-only'
+    assert result['referencePolicy']['mode'] == 'unavailable'
     assert result['primary'] is None and not result['eligible']
-    assert '不会改用其他公司' in result['reason']
+    assert '均无可核实' in result['reason']
     assert ff.quote_for(sandbox, AT) is None
     monkeypatch.setattr(ff, 'build_prediction', lambda *a: pytest.fail('must not predict from another company'))
     assert not ff.generate(sandbox, 'initial')

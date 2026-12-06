@@ -6,6 +6,7 @@ export const hkDay=value=>!Number.isFinite(new Date(value).getTime())?'':new Int
 export const hkTime=value=>!Number.isFinite(new Date(value).getTime())?'时间待定':new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Hong_Kong',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(value));
 export const shiftDay=(day,offset)=>new Date(Date.parse(day+'T12:00:00Z')+offset*86400000).toISOString().slice(0,10);
 export function matchStatus(row){
+  if(row.provisional)return '完场待确认';
   if(row.finished)return '已完赛';
   const raw=String(row.status||'');
   if(/[\u3400-\u9fff]/.test(raw))return raw;
@@ -13,6 +14,14 @@ export function matchStatus(row){
   if(/FIRST_HALF/i.test(raw))return '上半场';
   if(/SECOND_HALF/i.test(raw))return '下半场';
   return ({postponed:'延期',cancelled:'取消',abandoned:'中断',live:'进行中',scheduled:'未开赛'})[row.state]||(row.started?'进行中':'未开赛');
+}
+function scoreDisplay(row,now){
+  const state=row.provisional?'finished':row.state||(row.finished?'finished':row.started?'live':'scheduled');
+  const observed=row.scoreUpdatedAt||row.updatedAt;
+  const due=state==='live'||state==='scheduled'&&Date.parse(row.kickoff)<=now;
+  const age=now-Date.parse(observed);
+  return {state,status:matchStatus({...row,state}),updatedAt:observed,scoreSource:row.scoreSource||row.source,
+    delayed:due&&(!Number.isFinite(age)||age>180000)};
 }
 export function validDaily(value){
   return value?.version===1&&value.timezone==='Asia/Hong_Kong'&&Array.isArray(value.matches)&&value.matches.every(m=>
@@ -29,17 +38,15 @@ export function dailyRows(snapshot,feeds,{date=hkDay(Date.now()),competition='al
     if(match)consumed.add(match.league+'|'+match.id);
     const reconciled=match?reconcileDailyMatches([match],feed.data,{matches:[global]},match.league,match.updatedAt)[0]:null;
     const chosen=reconciled||{...global,homeGoals:h.goals,awayGoals:a.goals};
-    const state=chosen.state||(chosen.finished?'finished':chosen.started?'live':'scheduled');
     rows.push({...global,...chosen,id:match?.id||global.id,dailyId:global.id,local:match||null,
       key:'daily:'+global.id,home:match?.home||h.name,away:match?.away||a.name,homeLabel:match?.homeLabel||h.label||h.name,awayLabel:match?.awayLabel||a.label||a.name,
-      season:match?.season||String(global.season||''),day:hkDay(chosen.kickoff),state,status:matchStatus({...chosen,state}),
-      teams:{home:{...h,goals:chosen.homeGoals},away:{...a,goals:chosen.awayGoals}},quotes:[...(global.quotes||[]),...(match?quotesForMatch(feed?.markets,match):[])],
-      delayed:!chosen.finished&&(!Number.isFinite(Date.parse(chosen.updatedAt))||now-Date.parse(chosen.updatedAt)>180000)});
+      season:match?.season||String(global.season||''),day:hkDay(chosen.kickoff),...scoreDisplay(chosen,now),
+      teams:{home:{...h,goals:chosen.homeGoals},away:{...a,goals:chosen.awayGoals}},quotes:[...(global.quotes||[]),...(match?quotesForMatch(feed?.markets,match):[])]});
   }
   for(const m of locals){
     if(consumed.has(m.league+'|'+m.id))continue;
     rows.push({...m,key:m.league+'|'+m.id,local:m,day:hkDay(m.kickoff||m.date),competitionId:({epl:'700',laliga:'740',seriea:'730',bundesliga:'720',ucl:'775'})[m.league],
-      state:m.finished?'finished':m.started?'live':'scheduled',status:m.finished?'已完赛':m.started?'进行中':'未开赛',
+      ...scoreDisplay(m,now),
       quotes:quotesForMatch(feeds.find(f=>f.league===m.league)?.markets,m)});
   }
   const q=search.trim().toLocaleLowerCase();

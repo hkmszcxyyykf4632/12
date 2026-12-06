@@ -61,3 +61,10 @@ def test_catalogue_and_analysis_share_confirmed_results(tmp_path, monkeypatch, f
     archive, _ = analysis.load_archive('epl')
     assert rows[0]['finished'] and rows[0]['homeGoals'] == rows[0]['awayGoals'] == 1
     assert archive.matches[0].finished and archive.matches[0].homeGoals == 1
+
+def test_backup_score_keeps_its_own_source_and_timestamp(fixture):
+    match, catalogue, daily = fixture
+    daily.update(scoreUpdatedAt='2026-11-21T14:31:00Z', scoreSource='league-backup', source='primary', updatedAt='2026-11-22T00:00:00Z')
+    result = reconcile([match], catalogue, {'matches': [daily]}, 'epl')[0]
+    assert result['scoreSource'] == 'league-backup'
+    assert result['scoreUpdatedAt'] == daily['scoreUpdatedAt']

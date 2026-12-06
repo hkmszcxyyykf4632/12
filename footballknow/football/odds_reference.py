@@ -2,6 +2,9 @@
 import re
 
 PREFERRED = '澳门彩票有限公司'
+BACKUP = '香港赛马会'
+HKJC_PAGE = 'https://bet.hkjc.com/ch/football/hdc'
+HKJC_VIA = 'HKJC official football'
 ALIASES = {'macauslot', 'macaoslot', '澳彩', '澳门', '澳門', '澳门彩票有限公司', '澳門彩票有限公司', '澳门彩票', '澳門彩票'}
 
 
@@ -10,11 +13,27 @@ def preferred(quote):
     return name in ALIASES
 
 
+def backup_quote(quote):
+    return (quote.get('provider') == BACKUP and quote.get('source') == HKJC_PAGE
+            and quote.get('via') == HKJC_VIA and quote.get('market') == 'asian-handicap')
+
+
+def same_reference(quote, before, after):
+    same_feed = (quote.get('via') == before.get('via') == after.get('via')
+                 and before.get('market') == after.get('market'))
+    return same_feed and (all(preferred(q) for q in (quote, before, after))
+                          or all(backup_quote(q) for q in (quote, before, after)))
+
+
 def policy(quotes):
     primary = [q for q in quotes if preferred(q)]
-    providers = sorted({q['provider'] for q in primary})
-    return primary, {'preferredProvider': PREFERRED, 'usingPreferred': bool(primary),
-                    'mode': 'macau-only', 'blocked': not bool(primary),
-                    'actualProviders': providers,
-                    'note': ('本次以澳门彩票有限公司报价为分析参考；变盘只比较同来源、同市场。' if primary else
-                             '尚未取得可核对的澳门彩票有限公司最新报价，不生成预测；不会改用其他公司盘口。')}
+    backup = [q for q in quotes if backup_quote(q)]
+    uses_backup = bool(backup and not any(q.get('market') == 'asian-handicap' for q in primary))
+    selected = backup if uses_backup else primary
+    note = ('澳门当前未取得有效全场让球报价，本次采用香港赛马会，只比较马会自己的变盘。' if uses_backup else
+            '本次采用澳门彩票有限公司报价，变盘按同来源、同市场比较。' if primary else
+            '澳门及香港赛马会均无可核实的赛前报价，等待更新。')
+    return selected, {'preferredProvider': PREFERRED, 'usingPreferred': bool(primary) and not uses_backup,
+                      'mode': 'hkjc-fallback' if uses_backup else 'macau' if primary else 'unavailable',
+                      'blocked': not bool(selected), 'actualProviders': sorted({q['provider'] for q in selected}),
+                      'note': note}

@@ -38,3 +38,12 @@ test('a historical date still selects local fixtures independently of real now',
   assert.equal(row.id,fixture.id);
   assert.equal(row.delayed,false);
 });
+
+test('future fixtures are not late and provisional results are not confirmed',()=>{
+  const future=global({kickoff:'2026-11-21T08:00:00Z'});
+  assert.equal(dailyRows({matches:[future]},[],options)[0].delayed,false);
+  const provisional=global({state:'live',status:'Provisional',provisional:true,scoreSource:'backup',scoreUpdatedAt:'2026-11-21T03:55:00Z'});
+  const [row]=dailyRows({matches:[provisional]},[],options);
+  assert.equal(row.status,'完场待确认');assert.equal(row.finished,false);
+  assert.equal(row.scoreSource,'backup');assert.equal(row.updatedAt,provisional.scoreUpdatedAt);
+});

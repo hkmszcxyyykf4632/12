@@ -2,7 +2,7 @@ import {BET_NAMES,amountCents,ledgerTotals,validRates} from './baccarat-core.mjs
 import {STUDY_METHODS,outcomeExplanation} from './baccarat-study.mjs';
 import {ensureReplay,startReplay,replayView,queueReplayBet,revealReplay,openReplayRun} from './baccarat-replay.mjs';
 import {bigRoad} from './baccarat-roads.mjs';
-import {esc,pageHeading} from './ui.mjs';
+import {esc,pageHeading} from './page-shell.mjs';
 const money=n=>(n/100).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
 const profit=n=>(n>0?'+':'')+money(n);
 const tone=n=>n>0?'bac-profit':n<0?'bac-loss':'bac-neutral';

@@ -1,4 +1,4 @@
-import {main,esc,pageHeading} from './ui.mjs';
+import {main,esc,pageHeading} from './page-shell.mjs';
 import {BET_NAMES,STORAGE_KEY,dealShoe,amountCents,settleRound,ledgerTotals,cardLabel,validRates} from './baccarat-core.mjs';
 import {bigRoad,derivedRoad,roadProbe} from './baccarat-roads.mjs';
 import {STUDY_METHODS,newStudySession,restoreStudySession,studyEntry,recordStudyBet,priorContext,outcomeExplanation,studyRounds} from './baccarat-study.mjs';

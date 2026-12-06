@@ -1,4 +1,4 @@
-import {esc} from './ui.mjs';
+import {esc} from './page-shell.mjs';
 const money=n=>(n/100).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
 const profit=n=>(n>0?'+':'')+money(n);
 const tone=n=>n>0?'bac-profit':n<0?'bac-loss':'bac-neutral';
