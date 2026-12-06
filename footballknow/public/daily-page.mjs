@@ -1,3 +1,4 @@
+import {scoreboardCompetitions} from './scoreboard-fixtures.mjs';
 import {supportsFootballAnalysis} from './football-scope.mjs';
 import {LEAGUES} from './league.mjs';
 import {main,esc,pageHeading,timeText} from './ui.mjs';
@@ -11,7 +12,7 @@ import {motivationHtml,alertsHtml,globalEventsHtml} from './daily-research.mjs';
 import {forecastsHtml,forecastSummaryHtml} from './football-forecasts.mjs';
 
 export function renderLive({leagueId=null}={}){
-  let disposed=false,busy=false,feeds=[],snapshot=null,failed=false,paused=false,rows=[],competition=leagueId?'league:'+leagueId:'major',state='all',date=hkDay(Date.now()),region='all',search='',limit=80;
+  let disposed=false,busy=false,feeds=[],snapshot=null,failed=false,paused=false,rows=[],competition=leagueId?'league:'+leagueId:'all',state='all',date=hkDay(Date.now()),region='all',search='',limit=80;
   const opened=new Set(),events=new Map(),disclosures=new Map();const fullForecasts=new Map(),forecastLoading=new Set(),forecastErrors=new Set();let forecasts={},forecastFailed=false,followToday=true,mode=leagueId?'season':'day',season='',teamName='',period='nearby';
   main.innerHTML=`${pageHeading('比赛中心','赛程、即场比分与完场赛果集中查看，预测和复盘按需展开。','<button id="live-refresh" class="button secondary">检查更新</button>')}
     <div class="centre-mode" role="group" aria-label="赛程查看方式"><button type="button" data-centre-mode="day">按日查看</button><button type="button" data-centre-mode="season">联赛赛程</button></div><div class="daily-date-nav" id="daily-date-controls"><button class="button secondary compact" id="daily-prev" aria-label="前一天">← 前一天</button><label>澳门／香港日期<input type="date" id="live-date" value="${date}"></label><button class="button secondary compact" id="daily-next" aria-label="后一天">后一天 →</button><button class="button quiet compact" id="daily-today">今天</button></div>
@@ -19,10 +20,10 @@ export function renderLive({leagueId=null}={}){
     <p id="live-feed-status" class="note" role="status">正在读取每日赛事…</p><div id="daily-summary" class="daily-summary"></div><div id="combined-fixtures"></div><button id="daily-more" class="button secondary" hidden>显示更多比赛</button>`;
   const list=main.querySelector('#combined-fixtures'),href=m=>`./?league=${m.league}#/match/${encodeURIComponent(m.id)}`;
   function options(){
-    const select=main.querySelector('#live-league'),extras=new Map((snapshot?.matches||[]).filter(m=>!m.league).map(m=>[m.competitionId,m.competition]));
+    const select=main.querySelector('#live-league'),extras=[...scoreboardCompetitions(snapshot)].filter(([name])=>!Object.values(LEAGUES).some(l=>l.name===name)).map(([name,id])=>[id,name]);
     select.innerHTML='<option value="all">全球全部赛事</option><option value="major">四大联赛与欧冠 · 分析</option>'+Object.values(LEAGUES).map(l=>`<option value="league:${l.id}">${l.name}</option>`).join('')+[...extras].sort((a,b)=>a[1].localeCompare(b[1],'zh')).map(([id,name])=>`<option value="competition:${esc(id)}">${esc(name)}</option>`).join('');
     if(mode==='season')select.querySelectorAll('option').forEach(o=>{o.disabled=!o.value.startsWith('league:');});
-    if([...select.options].some(o=>o.value===competition))select.value=competition;else competition='major';
+    if([...select.options].some(o=>o.value===competition))select.value=competition;else competition='all';
     seasonOptions();
   }
   function seasonOptions(){
@@ -45,7 +46,7 @@ export function renderLive({leagueId=null}={}){
     const failures=feeds.filter(f=>f.failed).map(f=>LEAGUES[f.league].name);
     main.querySelector('#daily-summary').innerHTML=[['all','全部',candidates.length],['live','进行中',candidates.filter(m=>m.state==='live').length],['scheduled','未开赛',candidates.filter(m=>m.state==='scheduled').length],['finished','已完赛',candidates.filter(m=>m.state==='finished').length],['alerts','赔率提醒',withAlerts.filter(m=>m.alerts.length).length]].map(([key,label,n])=>`<button type="button" data-centre-status="${key}" aria-pressed="${state===key}">${label} <b>${n}</b></button>`).join('');
     const outside=mode==='day'&&snapshot?.window&&(date<snapshot.window.from||date>snapshot.window.to);
-    main.querySelector('#live-feed-status').textContent=`显示 ${rows.length} 场 · ${paused?'管理员已暂停同步，显示留存资料':'自动更新中'} · 重点赛事比分核对 ${timeText(snapshot?.scoreFeedCheckedAt||snapshot?.updatedAt)}${failed?' · 全球比分读取失败，保留上次资料':''}${snapshot?.errors?.length>=4?' · 全球赛程源暂缓，已有比分的赛事显示最近核对结果':snapshot?.errors?.length?' · 部分赛事来源更新失败':''}${failures.length?' · '+failures.join('、')+'详细资料待更新':''}${outside?' · 此日不在全球实时窗口内，仅显示已收录记录':''}`;
+    main.querySelector('#live-feed-status').textContent=`显示 ${rows.length} 场${mode==='day'&&rows.some(m=>m.day!==date)?'（含昨日未完场）':''} · ${paused?'管理员已暂停同步，显示留存资料':'自动更新中'} · 即场比分核对 ${timeText(snapshot?.scoreFeedCheckedAt||snapshot?.updatedAt)}${failed?' · 全球比分读取失败，保留上次资料':''}${snapshot?.errors?.length>=4?(snapshot.scoreboardFixtures?.length?' · 部分赛程由懂球帝补充':' · 部分赛程来源暂缓'):snapshot?.errors?.length?' · 部分赛事来源更新失败':''}${failures.length?' · '+failures.join('、')+'详细资料待更新':''}${outside?' · 此日不在全球实时窗口内，仅显示已收录记录':''}`;
     list.innerHTML=rows.length?rows.slice(0,limit).map((m,i)=>{
       const q=centreHandicap(m);
       const panel=kind=>opened.has(m.key+'|'+kind),toggle=(kind,text)=>`<button class="button secondary compact" data-panel="${kind}" data-index="${i}" aria-expanded="${panel(kind)}">${text}</button>`;
@@ -56,7 +57,7 @@ export function renderLive({leagueId=null}={}){
       <div class="toolbar">${toggle('intent',m.finished?'赛前背景与赛后对照':'积分与比赛背景')}${toggle('odds','赔率提醒与原因')}${toggle('events','进球 · 换人 · 红黄牌')}${m.dailyId?toggle('research','阵容 · 天气 · 走势'):''}${m.local?`<a class="button quiet compact" href="${href(m)}">比赛详情 →</a>`:''}</div>
       <div class="daily-panel" ${panel('intent')?'':'hidden'}>${panel('intent')?motivationHtml(m):''}</div><div class="daily-panel" ${panel('odds')?'':'hidden'}>${panel('odds')?alertsHtml(m,m.alerts):''}</div><div class="daily-panel" ${panel('events')?'':'hidden'}>${panel('events')?events.get(m.key)||globalEventsHtml(m):''}</div><div class="daily-panel" data-research="${esc(m.key)}" ${panel('research')?'':'hidden'}>${panel('research')?events.get(m.key+'|research')||'<p class="note">正在读取阵容、天气与近期走势…</p>':''}</div>
       </details>`:''}
-      ${m.league?`<details><summary>官方直播入口</summary>${broadcastLinks(m.league,region)}</details>`:''}<small class="subtle">比分采集 ${esc(timeText(m.updatedAt))} · ${m.scoreSource||m.source?`<a href="${esc(m.scoreSource||m.source)}" target="_blank" rel="noopener noreferrer">${esc(m.scoreProvider||'赛事来源')} ↗</a>`:''}</small></article>`;
+      ${m.league?`<details><summary>官方直播入口</summary>${broadcastLinks(m.league,region)}</details>`:''}<small class="subtle">${m.started||m.finished?'比分':'赛程'}采集 ${esc(timeText(m.updatedAt))} · ${m.scoreSource||m.source?`<a href="${esc(m.scoreSource||m.source)}" target="_blank" rel="noopener noreferrer">${esc(m.scoreProvider||'赛事来源')} ↗</a>`:''}</small></article>`;
     }).join(''):'<div class="empty">这个日期没有符合筛选的已收录比赛。可切换前后一天或改选全部状态。</div>';
     for(const card of list.querySelectorAll('[data-live-key]'))for(const detail of card.querySelectorAll('details[data-disclosure]')){
       const key=card.dataset.liveKey+'|'+detail.dataset.disclosure;if(disclosures.has(key))detail.open=disclosures.get(key);

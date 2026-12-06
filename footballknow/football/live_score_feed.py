@@ -149,7 +149,7 @@ def choose_score(old, new):
 
 
 def dongqiudi(at):
-    return dongqiudi_scores.collect(at, fetch, load(PUBLIC / 'daily-football.json').get('matches', []))
+    return dongqiudi_scores.collect(at, fetch, load(PUBLIC / 'daily-football.json').get('matches', []), include_board=True)
 
 
 def score_key(row):
@@ -174,11 +174,24 @@ def gather(at=None):
     earlier = load(PATH)
     retained = {score_key(r):r for r in earlier.get('rows',[]) if instant(r.get('kickoff')) and instant(r['kickoff'])>at-timedelta(days=35 if r.get('finished') else 3)}
     arrivals, failures = [], []
+    # Retain final results by the source's event ID. Replace the live/future list
+    # on a successful poll so withdrawn or rescheduled events do not linger.
+    cutoff = (at - timedelta(days=30)).date().isoformat()
+    fixtures = {r['id']:r for r in earlier.get('scoreboardFixtures', []) if r.get('day','') >= cutoff}
     with ThreadPoolExecutor(max_workers=4) as pool:
         pending = [(name,pool.submit(fn,at)) for name,fn in [('365Scores', scoreboard), ('FPL', official_epl), ('懂球帝', dongqiudi), (PREFERRED, macau_scores.collect)]]
         for name,job in pending:
             try:
-                arrivals.append(job.result())
+                result = job.result()
+                if name == '懂球帝' and isinstance(result, tuple):
+                    result, board = result
+                    if board:
+                        fixtures = {key:r for key,r in fixtures.items() if r['finished']}
+                    for item in board:
+                        previous = fixtures.get(item['id'])
+                        if not previous or item['finished']:
+                            fixtures[item['id']] = item
+                arrivals.append(result)
             except (OSError, ValueError, KeyError, TypeError) as error:
                 failures.append(name + ': ' + type(error).__name__)
     if not arrivals:
@@ -194,7 +207,7 @@ def gather(at=None):
             if row is None:
                 continue
             retained[key] = choose_score(retained.get(key), row)
-    value={'version':1,'checkedAt':at.isoformat(),'providersFailed':failures,'rows':list(retained.values())}
+    value={'version':1,'checkedAt':at.isoformat(),'providersFailed':failures,'rows':list(retained.values()),'scoreboardFixtures':list(fixtures.values())}
     publish(PATH,value)
     return value
 

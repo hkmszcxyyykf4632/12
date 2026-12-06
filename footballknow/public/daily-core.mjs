@@ -1,3 +1,4 @@
+import {addScoreboardFixtures} from './scoreboard-fixtures.mjs';
 import {sameDailyFixture,reconcileDailyMatches} from './score-reconciliation.mjs';
 import {supportsFootballAnalysis} from './football-scope.mjs';
 import {combinedFixtures} from './competition-feed.mjs';
@@ -49,8 +50,15 @@ export function dailyRows(snapshot,feeds,{date=hkDay(Date.now()),competition='al
       ...scoreDisplay(m,now),
       quotes:quotesForMatch(feeds.find(f=>f.league===m.league)?.markets,m)});
   }
+  const previousDay=date && date===hkDay(now)?shiftDay(date,-1):'';
+  addScoreboardFixtures(rows,snapshot,date,now,previousDay);
+  function inViewDay(m){
+    if(!date || m.day===date)return true;
+    const elapsed=now-Date.parse(m.kickoff);
+    return Boolean(previousDay && m.day===previousDay && m.state==='live' && elapsed>=0 && elapsed<4*3600000);
+  }
   const q=search.trim().toLocaleLowerCase();
-  return rows.filter(m=>(!date||m.day===date)&&(!season||m.season===season)&&(!teamName||[m.home,m.away].includes(teamName))&&(competition==='all'||competition==='major'&&supportsFootballAnalysis(m)||competition==='five'&&Boolean(m.league)||competition==='league:'+m.league||competition==='competition:'+m.competitionId)
+  return rows.filter(m=>inViewDay(m)&&(!season||m.season===season)&&(!teamName||[m.home,m.away].includes(teamName))&&(competition==='all'||competition==='major'&&supportsFootballAnalysis(m)||competition==='five'&&Boolean(m.league)||competition==='league:'+m.league||competition==='competition:'+m.competitionId)
     &&(!q||[m.home,m.away,m.homeLabel,m.awayLabel,m.competition].join(' ').toLocaleLowerCase().includes(q)))
     .sort((a,b)=>(Date.parse(a.kickoff||a.date)||Infinity)-(Date.parse(b.kickoff||b.date)||Infinity)||a.key.localeCompare(b.key));
 }

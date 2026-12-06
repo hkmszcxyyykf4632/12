@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "path": "football/dongqiudi_scores.py",
+      "bytes": 7228,
+      "sha256": "6811711cf7dd0f78b196c7e8042cb9bd5de6c5a68bbcb72aba43121a8e0b3a12",
+      "previousSha256": "84667f831ff48595cc117e0351c82a5280d2dabc1a164904f98813f4a6a08b14"
+    },
+    {
+      "path": "football/live_score_feed.py",
+      "bytes": 11722,
+      "sha256": "b695efe05ce3ae9d6116402099aaf29fb41407d17672a8a8a69ee042b4ac81cb",
+      "previousSha256": "dd4febeb1a77043a6ef8166814480b88317cd24f09784d3d40d063d0ccd936d7"
+    },
+    {
+      "path": "football/macau_odds.py",
+      "bytes": 13286,
+      "sha256": "31fad9e4625e8cf8cd3dc2932306e41342a0c3bc74f531666a0a00fa94e08686",
+      "previousSha256": "73a53f1d0bbdfc14ed884389294bd04cb68f53438116673033a4f11566f4c45b"
+    },
+    {
+      "path": "public/daily-core.mjs",
+      "bytes": 5023,
+      "sha256": "678de24f02d42355c5211db4a0818235a73d34fab138789f62eded22582e2ceb",
+      "previousSha256": "28743a7810249e7869b0df937810aa5d5d55654badc1d7c36a2d916ee20039fd"
+    },
+    {
+      "path": "public/daily-page.mjs",
+      "bytes": 18078,
+      "sha256": "223f8cffb792e371df178c33f30844020f514c53dc12ac3aa6f287f0d0ac1553",
+      "previousSha256": "28f7c5a20d2d35e6c00f0b4ee3066b9cdaf1479494021e103d6e9931f60e88f6"
+    },
+    {
+      "path": "public/football-scope.mjs",
+      "bytes": 330,
+      "sha256": "a0b6f46e3830f3a2754663a3e29d9b00238eb5d09c61e6a9eaf66bba1a8a2f5d",
+      "previousSha256": "444bed8be10748ae4c4cb811e53fa76cd84220d34e00458f993debf439114c2f"
+    },
+    {
+      "path": "public/scoreboard-fixtures.mjs",
+      "bytes": 3434,
+      "sha256": "baaabc0f4818feff6875ed2d857d47dabb547edc9e37b420959d0c9fb8f7e976",
+      "previousSha256": null
+    }
+  ]
+}

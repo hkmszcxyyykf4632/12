@@ -265,6 +265,7 @@ def daily_snapshot(at=None):
     scores = live_score_feed.load(PUBLIC / 'live-score-updates.json')
     rows = live_score_feed.overlay(value.get('matches', []), scores)
     return {**value, 'scoreFeedCheckedAt': scores.get('checkedAt'),
+            'scoreboardFixtures': scores.get('scoreboardFixtures', []),
             'matches': overlay_rows(rows, at=at)}
 
 

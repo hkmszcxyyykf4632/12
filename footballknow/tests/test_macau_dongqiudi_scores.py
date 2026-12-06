@@ -56,3 +56,24 @@ def test_one_board_can_show_a_new_goal_before_the_other():
     m = mc.parse_event(MACAU, AT, AT)
     d = {**dqd.parse_event(DQ, dqd.index_rows([MATCH]), AT, AT), 'clock':"65'", 'awayGoals':3}
     assert choose_score(m, d) == choose_score(d, m) == d
+
+
+def test_independent_dongqiudi_fixture_can_be_shown_when_missing_from_primary_catalogue():
+    from datetime import datetime, timezone, timedelta
+    kick=datetime(2026,12,6,14,tzinfo=timezone.utc)
+    at=kick+timedelta(hours=1)
+    ev={'relate_type':'match','match_id':'54473963','competition_id':'12','competition_name':'法甲','suretime':'1',
+        'team_A_id':'312','team_A_name':'特鲁瓦','team_B_id':'421','team_B_name':'里昂','date_utc':'2026-12-06',
+        'time_utc':'14:00:00','minute_period':'2H','status':'Playing','minute':'53','fs_A':'1','fs_B':'2',
+        'timestamp':int(at.timestamp())}
+    fetch=lambda events: lambda url: ({'list':events},at.isoformat())
+    joined, native=dqd.collect(at,fetch([ev]),[],include_board=True)
+    assert not joined and native[0]['id']=='dqd:54473963' and native[0]['day']=='2026-12-06'
+    assert [native[0]['teams'][s]['goals'] for s in ('home','away')]==[1,2]
+    assert native[0]['scoreSource'].endswith('54473963')
+    assert not dqd.collect(at,fetch([ev,{**ev,'match_id':'1234'}]),[],include_board=True)[1]
+    for change in ({'suretime':'0'},{'team_A_id':'421'},{'ps_B':'2'},{'timestamp':int(kick.timestamp())-20}):
+        assert not dqd.collect(at,fetch([{**ev,**change}]),[],include_board=True)[1]
+    tomorrow={**ev,'date_utc':'2026-12-07','minute_period':'','status':'Fixture','fs_A':'','fs_B':''}
+    fixture=dqd.collect(at,fetch([tomorrow]),[],include_board=True)[1][0]
+    assert fixture['state']=='scheduled' and fixture['teams']['home']['goals'] is None

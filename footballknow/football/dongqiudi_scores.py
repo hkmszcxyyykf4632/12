@@ -10,6 +10,21 @@ PAGE = 'https://m.dongqiudi.com/zhibo/'
 PERIODS = {'1H': '上半场', '2H': '下半场', 'HT': '中场休息', 'FT': '已完场'}
 
 
+TEAM_LABELS = {'云达不莱梅': '云达不来梅'}
+COMPETITION_LABELS = {('82', '足总杯'): '英格兰足总杯', ('97', '日职联'): '日本J1'}
+
+
+def fixture_key(competition, kick, home, away):
+    return competition, kick, TEAM_LABELS.get(home, home), TEAM_LABELS.get(away, away)
+
+
+def event_time(event):
+    try:
+        return datetime.strptime(f"{event['date_utc']} {event['time_utc']}", '%Y-%m-%d %H:%M:%S').replace(tzinfo=timezone.utc)
+    except (KeyError, ValueError, TypeError):
+        return None
+
+
 def index_rows(daily):
     index = {}
     for match in daily:
@@ -18,7 +33,7 @@ def index_rows(daily):
         league, kick = match.get('competition'), timestamp(match.get('kickoff'))
         if not league or not kick or not home.get('label') or not away.get('label'):
             continue
-        key = (league, kick, home['label'], away['label'])
+        key = fixture_key(league, kick, home['label'], away['label'])
         index[key] = None if key in index else match
     return index
 
@@ -27,13 +42,17 @@ def parse_event(event, index, at, observed):
     ident = str(event.get('match_id', ''))
     if event.get('relate_type') != 'match' or not re.fullmatch(r'\d{1,14}', ident):
         return None
+    kick = event_time(event)
+    if not kick or not observed:
+        return None
     try:
-        kick = datetime.strptime(f"{event['date_utc']} {event['time_utc']}", '%Y-%m-%d %H:%M:%S').replace(tzinfo=timezone.utc)
         reported = datetime.fromtimestamp(int(event['timestamp']), timezone.utc)
     except (OverflowError, OSError, KeyError, TypeError, ValueError):
         return None
-    match = index.get((event.get('competition_name'), kick, event.get('team_A_name'), event.get('team_B_name')))
-    if not match or kick > at or reported > observed + timedelta(seconds=30):
+    comp = event.get('competition_name')
+    comp = COMPETITION_LABELS.get((str(event.get('competition_id')), comp), comp)
+    match = index.get(fixture_key(comp, kick, event.get('team_A_name'), event.get('team_B_name')))
+    if not match or kick > at or reported < kick or reported > observed + timedelta(seconds=30):
         return None
     period = event.get('minute_period')
     status = event.get('status')
@@ -62,7 +81,35 @@ def parse_event(event, index, at, observed):
             'scoreUpdatedAt': observed.isoformat(), 'sourceEventTime': reported.isoformat()}
 
 
-def collect(at, fetcher, daily):
+def source_fixture(event, at, observed):
+    """A separate, source-namespaced schedule entry. Never creates a prediction identity."""
+    ids = [str(event.get(k, '')) for k in ('match_id', 'competition_id', 'team_A_id', 'team_B_id')]
+    names = [event.get(k) for k in ('competition_name', 'team_A_name', 'team_B_name')]
+    kick = event_time(event)
+    if (event.get('relate_type') != 'match' or str(event.get('suretime')) != '1' or not kick or not observed
+            or not at - timedelta(days=3) < kick < at + timedelta(days=6)
+            or not all(re.fullmatch(r'[1-9]\d{0,13}', v) for v in ids) or ids[2] == ids[3]
+            or not all(isinstance(v, str) and 0 < len(v.strip()) <= 100 for v in names) or names[1] == names[2]):
+        return None
+    competition, home, away = (v.strip() for v in names)
+    competition = COMPETITION_LABELS.get((ids[1], competition), competition)
+    home, away = TEAM_LABELS.get(home, home), TEAM_LABELS.get(away, away)
+    item = {'id': 'dqd:' + ids[0], 'competitionId': 'dqd:' + ids[1], 'competition': competition,
+            'teams': {'home': {'id': 'dqd:' + ids[2], 'name': home, 'label': home, 'goals': None},
+                      'away': {'id': 'dqd:' + ids[3], 'name': away, 'label': away, 'goals': None}},
+            'kickoff': kick.isoformat(), 'day': kick.astimezone(HK).date().isoformat(),
+            'source': PAGE + ids[0], 'scoreProvider': '懂球帝', 'scoreUpdatedAt': observed.isoformat()}
+    if event.get('status') == 'Fixture' and not event.get('minute_period') and kick > at:
+        return {**item, 'started': False, 'finished': False, 'state': 'scheduled', 'status': '未开赛', 'clock': ''}
+    score = parse_event(event, {fixture_key(competition, kick, home, away): item}, at, observed)
+    if not score:
+        return None
+    for side in ('home', 'away'):
+        item['teams'][side]['goals'] = score[side + 'Goals']
+    return {**item, **{k: score[k] for k in ('started','finished','provisional','state','status','clock','scoreScope','scoreSource','sourceEventTime')}}
+
+
+def collect(at, fetcher, daily, *, include_board=False):
     start_day = at.astimezone(HK).date() - timedelta(days=1)
     start = datetime.combine(start_day, time.min, HK).astimezone(timezone.utc)
     query = urlencode({'start': start.strftime('%Y-%m-%d%H:%M:%S'), 'version': 576, 'init': 1,
@@ -72,5 +119,17 @@ def collect(at, fetcher, daily):
     if not isinstance(rows, list):
         raise ValueError('Missing Dongqiudi football fixtures')
     index = index_rows(daily)
-    return [score for row in rows if isinstance(row, dict)
-            and (score := parse_event(row, index, at, timestamp(observed)))]
+    observed = timestamp(observed)
+    events = [row for row in rows if isinstance(row, dict)]
+    scores = [score for row in events if (score := parse_event(row, index, at, observed))]
+    if not include_board:
+        return scores
+    unique, identities = {}, {}
+    for event in events:
+        item = source_fixture(event, at, observed)
+        if item:
+            key = item['id']
+            key2 = (item['competitionId'],item['kickoff'],item['teams']['home']['id'],item['teams']['away']['id'])
+            identities[key2] = identities.get(key2, 0) + 1
+            unique[key] = None if key in unique else (key2, item)
+    return scores, [record[1] for record in unique.values() if record and identities[record[0]] == 1]
