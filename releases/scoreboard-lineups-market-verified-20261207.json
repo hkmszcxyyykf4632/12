@@ -1,0 +1,77 @@
+{
+  "site": "https://inwesting.shop/#/matches",
+  "checkedThrough": "2026-12-07T00:30:10+08:00",
+  "timezone": "Asia/Macau",
+  "productionCode": "647a365c0fc3e1a6cf545c513380acb713e147b9",
+  "lineupSource": "懂球帝",
+  "publishedFinals": [
+    {
+      "matchId": "401879209",
+      "dongqiudiId": "54483716",
+      "home": "托特纳姆热刺",
+      "away": "阿森纳",
+      "kickoff": "2026-12-07T00:30:00+08:00",
+      "publishedAt": "2026-12-07T00:29:36.124397+08:00",
+      "bookmaker": "澳门彩票有限公司",
+      "priceObservedAt": "2026-12-07T00:29:30.066+08:00",
+      "pick": "主队 +0.50",
+      "scoresHomeFirst": [
+        "1:1",
+        "1:0"
+      ],
+      "confirmedStarters": [
+        11,
+        11
+      ],
+      "formations": [
+        "4-2-3-1",
+        "4-2-3-1"
+      ]
+    },
+    {
+      "matchId": "401884710",
+      "dongqiudiId": "54494675",
+      "home": "艾禾斯堡",
+      "away": "斯图加特",
+      "kickoff": "2026-12-07T00:30:00+08:00",
+      "publishedAt": "2026-12-07T00:27:35.418752+08:00",
+      "bookmaker": "香港赛马会",
+      "pick": "主队 +0.25",
+      "scoresHomeFirst": [
+        "1:1",
+        "2:2"
+      ]
+    },
+    {
+      "matchId": "401875006",
+      "dongqiudiId": "54471043",
+      "home": "尤文图斯",
+      "away": "乌迪内斯",
+      "kickoff": "2026-12-07T01:00:00+08:00",
+      "publishedAt": "2026-12-07T00:27:09.702522+08:00",
+      "bookmaker": "香港赛马会",
+      "pick": "客队 +1.25",
+      "scoresHomeFirst": [
+        "1:0",
+        "2:1"
+      ]
+    }
+  ],
+  "publicChecks": [
+    "在比赛中心的临场版看到了热刺的澳门盘口及两个参考比分。",
+    "在尤文图斯一场的预测区展开了双方正式首发。",
+    "赫塔费一场在 00:27:55 已确认阵容，当时未有可核对的赔率变化。"
+  ],
+  "publicScoreboard": {
+    "calendarDate": "2026-12-06",
+    "matchesBefore": 15,
+    "matchesAfter": 35,
+    "finalsChecked": [
+      "纽卡素 0:1 新特兰",
+      "拉齐奥 2:2 亚特兰大",
+      "沙尔克04 0:1 多特蒙德",
+      "特鲁瓦 1:2 里昂"
+    ]
+  },
+  "coverageLimit": "资料来自上游实际发布时间。各场早于开球发布，热刺一场只提前约 24 秒。"
+}
