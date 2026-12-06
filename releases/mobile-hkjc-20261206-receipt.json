@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Hong_Kong",
+  "publicApp": "https://inwesting.shop/baccarat/",
+  "published": {
+    "macauCollector": {
+      "revision": "bfa4af16eca509e9e2a81d94e8f14d47829c2ce1",
+      "at": "2026-12-06T13:50:04+08:00",
+      "backup": "/var/backups/footballknow/official-odds-20261206T054958Z"
+    },
+    "mobileAndClubFallback": {
+      "revision": "c10517139da157cbe26f57bd1bcdf61dad172541",
+      "at": "2026-12-06T14:31:10+08:00",
+      "appliedFiles": 32,
+      "backup": "/var/backups/footballknow/official-odds-20261206T063105Z",
+      "manualMacauProbeExit": 1,
+      "webAndWorkerActive": true
+    },
+    "portableCompatibility": {
+      "revision": "c8e6e72192499b2b2cc01245d4c8d5c8d4d27de1",
+      "at": "2026-12-06T14:36:54+08:00",
+      "appliedFiles": 5,
+      "servicesRestarted": false,
+      "backup": "/var/backups/footballknow/baccarat-cumulative-20261206T063654Z"
+    }
+  },
+  "mobileVerification": {
+    "publishedOrigin": "https://inwesting.shop/baccarat/",
+    "engine": "Chrome 158.0.8127.38, isolated mobile viewports on Windows",
+    "widths": [
+      320,
+      360,
+      390,
+      430
+    ],
+    "openedBlank": true,
+    "cards": 416,
+    "readyHands": 70,
+    "startAt": 26,
+    "nextHandSimulatedStakeCents": 3750,
+    "offlineHand": 28,
+    "boardCount": 4,
+    "archiveAndCumulativeRoundTrip": true,
+    "cancelledAndInvalidImportPreservedPriorState": true,
+    "migratedLegacyShoeFormatInSeparateOfflineBrowser": true,
+    "portableDownloadBytes": 67895,
+    "publicDownloadMatchesRepository": true,
+    "qrDecodedToPublicApp": true,
+    "nativePhoneInstallTested": false
+  },
+  "targetedChecks": {
+    "pythonPassed": 144,
+    "javascriptPassed": 69
+  },
+  "serverWorkersAt": "2026-12-06T14:36:54+08:00",
+  "odds": {
+    "macau": {
+      "lastSuccessfulSnapshot": "2026-12-06T14:35:11+08:00",
+      "quoted": 34,
+      "matched": 16,
+      "consecutiveReleaseRunsObserved": 3,
+      "failuresSinceRestart": 0
+    },
+    "hkjc": {
+      "lastSuccessfulSnapshot": "2026-12-06T14:34:12+08:00",
+      "quoted": 16,
+      "matched": 16,
+      "consecutiveReleaseRunsObserved": 2,
+      "failuresSinceRestart": 0
+    },
+    "example": {
+      "home": "热那亚",
+      "away": "都灵",
+      "homeHandicap": -0.25,
+      "macauDecimal": [
+        1.94,
+        1.9
+      ],
+      "hkjcDecimal": [
+        1.92,
+        1.88
+      ],
+      "meaning": "Same fixture, different providers. Samples do not imply a movement."
+    }
+  },
+  "remaining": "ESPN global scoreboard remains unavailable. At verification the daily-football job had 3 failures after restart. Other league score sources cover only part of the fixtures."
+}

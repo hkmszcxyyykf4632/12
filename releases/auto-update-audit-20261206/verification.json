@@ -1,5 +1,5 @@
 {
-  "deployment": "not yet deployed",
+  "deployment": "Initial pre-deployment checks. Actual deployments and worker observations are recorded in ../mobile-hkjc-20261206-receipt.json.",
   "python": {
     "source_scheduler_reviews_recommendations": 99,
     "backend_forecasts_local_reviews": 68,
@@ -23,7 +23,7 @@
     "signedInAccountRequired": false
   },
   "limits": [
-    "HKJC football fallback authorized but not integrated",
+    "HKJC was not yet connected at the time of the initial audit. Its subsequent deployment is documented in the published receipt.",
     "ESPN global scoreboard still returns 403",
     "No new video rendered; queue bugs and absent renderer remain",
     "No new predictions manufactured from first observations"
