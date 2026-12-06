@@ -1,0 +1,265 @@
+{
+  "directory": {
+    "data": {
+      "events": [
+        {
+          "ev_id": "2068079960839356418",
+          "status": "A",
+          "displayed": "Y",
+          "currentState": "0",
+          "settled": "N",
+          "start_time": "2026-12-06 22:00:00",
+          "translateName": {
+            "homeTeam": {
+              "EN": "Everton"
+            },
+            "awayTeam": {
+              "EN": "Fulham"
+            },
+            "eventType": {
+              "EN": "England Premier League"
+            }
+          }
+        }
+      ]
+    },
+    "errorCode": "success",
+    "systime": "2026-12-06 12:53:28"
+  },
+  "markets": {
+    "data": [
+      {
+        "ev_id": "2068079960839356418",
+        "status": "A",
+        "displayed": "Y",
+        "markets": [
+          {
+            "away_hcap_disp": "0/+0.5",
+            "displayed": "Y",
+            "ev_id": "2068079960839356418",
+            "ev_mkt_id": "2127283291557793794",
+            "hcap_disp": "0/-0.5",
+            "hilo_type": "0",
+            "is_current": "1",
+            "outcomes": [
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "H",
+                "rate": "2.03",
+                "status": "A",
+                "type": "H"
+              },
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "A",
+                "rate": "1.81",
+                "status": "A",
+                "type": "A"
+              }
+            ],
+            "settled": "N",
+            "sort": "AH",
+            "status": "A",
+            "time_type_id": "1649606456867012609"
+          },
+          {
+            "away_hcap_disp": "2.5",
+            "displayed": "Y",
+            "ev_id": "2068079960839356418",
+            "ev_mkt_id": "2127283291557793800",
+            "hcap_disp": "2.5",
+            "hilo_type": "0",
+            "is_current": "1",
+            "outcomes": [
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "O",
+                "rate": "1.92",
+                "status": "A",
+                "type": "O"
+              },
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "U",
+                "rate": "1.88",
+                "status": "A",
+                "type": "U"
+              }
+            ],
+            "settled": "N",
+            "sort": "hl",
+            "status": "A",
+            "time_type_id": "1649606456867012609"
+          },
+          {
+            "displayed": "Y",
+            "ev_id": "2068079960839356418",
+            "ev_mkt_id": "2127283291561988107",
+            "hilo_type": "0",
+            "is_current": "1",
+            "outcomes": [
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "H",
+                "rate": "2.23",
+                "status": "A",
+                "type": "H"
+              },
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "D",
+                "rate": "3.52",
+                "status": "A",
+                "type": "D"
+              },
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "A",
+                "rate": "2.62",
+                "status": "A",
+                "type": "A"
+              }
+            ],
+            "settled": "N",
+            "sort": "MR",
+            "status": "A",
+            "time_type_id": "1649606456867012609"
+          },
+          {
+            "away_hcap_disp": "+0.5",
+            "displayed": "Y",
+            "ev_id": "2068079960839356418",
+            "ev_mkt_id": "2127429691055812610",
+            "hcap_disp": "-0.5",
+            "hilo_type": "1",
+            "is_current": "0",
+            "outcomes": [
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "H",
+                "rate": "2.24",
+                "status": "A",
+                "type": "H"
+              },
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "A",
+                "rate": "1.6",
+                "status": "A",
+                "type": "A"
+              }
+            ],
+            "settled": "N",
+            "sort": "AH",
+            "status": "A",
+            "time_type_id": "1649606456867012609"
+          },
+          {
+            "away_hcap_disp": "0",
+            "displayed": "Y",
+            "ev_id": "2068079960839356418",
+            "ev_mkt_id": "2127429691055812613",
+            "hcap_disp": "0",
+            "hilo_type": "-1",
+            "is_current": "0",
+            "outcomes": [
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "H",
+                "rate": "1.69",
+                "status": "A",
+                "type": "H"
+              },
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "A",
+                "rate": "2.15",
+                "status": "A",
+                "type": "A"
+              }
+            ],
+            "settled": "N",
+            "sort": "AH",
+            "status": "A",
+            "time_type_id": "1649606456867012609"
+          },
+          {
+            "away_hcap_disp": "2.5/3",
+            "displayed": "Y",
+            "ev_id": "2068079960839356418",
+            "ev_mkt_id": "2127429725495230465",
+            "hcap_disp": "2.5/3",
+            "hilo_type": "1",
+            "is_current": "0",
+            "outcomes": [
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "O",
+                "rate": "2.14",
+                "status": "A",
+                "type": "O"
+              },
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "U",
+                "rate": "1.66",
+                "status": "A",
+                "type": "U"
+              }
+            ],
+            "settled": "N",
+            "sort": "hl",
+            "status": "A",
+            "time_type_id": "1649606456867012609"
+          },
+          {
+            "away_hcap_disp": "2/2.5",
+            "displayed": "Y",
+            "ev_id": "2068079960839356418",
+            "ev_mkt_id": "2127429725495230468",
+            "hcap_disp": "2/2.5",
+            "hilo_type": "-1",
+            "is_current": "0",
+            "outcomes": [
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "O",
+                "rate": "1.69",
+                "status": "A",
+                "type": "O"
+              },
+              {
+                "displayed": "Y",
+                "ev_id": "2068079960839356418",
+                "fb_result": "U",
+                "rate": "2.11",
+                "status": "A",
+                "type": "U"
+              }
+            ],
+            "settled": "N",
+            "sort": "hl",
+            "status": "A",
+            "time_type_id": "1649606456867012609"
+          }
+        ]
+      }
+    ],
+    "errorCode": "success",
+    "systime": "2026-12-06 12:53:28"
+  }
+}

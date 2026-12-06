@@ -269,7 +269,12 @@ def build_review(domain, identity, dossier, generate=False):
             LOCK.release()
     default_audits = [{'claimId': c['id'], 'verdict': 'unresolved', 'explanation': '原判断已保留，需结合下列过程证据逐项核对。',
                        'evidenceIds': []} for c in dossier['claims']]
-    return {'format': VERSION, 'revision': revision, 'analysisStatus': 'ready' if saved else 'awaiting' if substantive else 'limited',
+    from .review_digest import digest
+    reading = digest(dossier)
+    status = 'ready' if saved else 'awaiting' if substantive else 'limited'
+    if reading is not None and not reading['processAvailable']:
+        status = 'limited'
+    return {'format': VERSION, 'revision': revision, 'analysisStatus': status, 'reading': reading,
             'summary': saved['summary'] if saved else dossier.get('overview') or ['已列出目前可核对的事实。'],
             'details': [], 'engine': saved.get('engine') if saved else None, 'generatedAt': saved.get('generatedAt') if saved else None,
             'claimAudits': saved['claimAudits'] if saved else default_audits,

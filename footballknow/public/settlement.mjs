@@ -17,9 +17,12 @@ export function quotesForMatch(snapshot,match){
   const keys=[match.id,...(match.aliases||[]),`${match.date}|${match.home}|${match.away}`];
   return [...new Set(keys)].flatMap(key=>snapshot?.matches?.[key]||[]).filter(validMarket);
 }
+const isMacau=q=>['macauslot','macaoslot','澳彩','澳门','澳門','澳门彩票有限公司','澳門彩票有限公司','澳门彩票','澳門彩票'].includes(String(q.provider||'').toLowerCase().replace(/[\s._-]+/g,''));
 export function selectQuote(quotes,market,phases=['closing','preclosing','opening']){
   for(const phase of phases){
     const rows=quotes.filter(q=>q.market===market&&q.phase===phase&&!q.manual&&!q.inPlay);
+    const official=rows.filter(isMacau).sort((a,b)=>String(b.fetchedAt).localeCompare(String(a.fetchedAt)));
+    if(official.length)return official[0];
     if(rows.length)return rows.find(q=>q.kind==='aggregate')||rows.slice().sort((a,b)=>a.provider.localeCompare(b.provider)||String(b.fetchedAt).localeCompare(String(a.fetchedAt)))[0];
   }
   return null;

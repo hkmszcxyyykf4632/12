@@ -1,10 +1,17 @@
 from copy import deepcopy
 from datetime import timedelta
+import pytest
 
 from football import football_forecasts as ff, odds_signals as signals
 from football.odds_forecast import build
 from football.odds_reference import preferred
 from test_football_forecasts import AT, sandbox
+
+
+@pytest.fixture(autouse=True)
+def secondary_provider(sandbox):
+    for q in sandbox['quotes']:
+        q['provider'] = 'DraftKings'
 
 
 def macau_quotes(row, unchanged=False):
@@ -36,25 +43,33 @@ def test_macau_latest_cannot_borrow_draftkings_opening(sandbox):
     assert not result['eligible']
 
 
-def test_stale_macau_keeps_actual_secondary_provider_and_disclosure(sandbox, monkeypatch):
+def test_stale_macau_blocks_instead_of_using_secondary(sandbox, monkeypatch):
     old = macau_quotes(sandbox)
-    for q in old: q['fetchedAt'] = (AT-timedelta(minutes=16)).isoformat()
+    for q in old:
+        q['fetchedAt'] = (AT-timedelta(minutes=16)).isoformat()
     sandbox['quotes'] += old
     result = signals.analyse(sandbox, AT)
     assert not result['referencePolicy']['usingPreferred']
-    assert result['primary']['provider'] == 'Example'
-    assert '不能代表澳门盘' in result['referencePolicy']['note']
-    monkeypatch.setattr(ff, 'build_prediction', build)
-    assert ff.generate(sandbox, 'initial')
-    report = ff.status(sandbox)['stages']['initial']['report']
-    assert report['quote']['provider'] == 'Example'
-    assert '不能代表澳门盘' in report['details'][0]['text']
-    assert not report['oddsReference']['usingPreferred']
+    assert result['referencePolicy']['mode'] == 'macau-only'
+    assert result['primary'] is None and not result['eligible']
+    assert '不会改用其他公司' in result['reason']
+    assert ff.quote_for(sandbox, AT) is None
+    monkeypatch.setattr(ff, 'build_prediction', lambda *a: pytest.fail('must not predict from another company'))
+    assert not ff.generate(sandbox, 'initial')
+    assert ff.status(sandbox)['stages']['initial']['report'] is None
+
+
+def test_only_secondary_market_is_not_a_forecast_source(sandbox):
+    result = signals.analyse(sandbox, AT)
+    assert not result['eligible'] and result['changes'] == []
+    assert result['referencePolicy']['actualProviders'] == []
+    assert ff.quote_for(sandbox, AT) is None
 
 
 def test_non_asian_signal_requires_same_provider_and_feed(sandbox):
-    quote = sandbox['quotes'][0]
-    assert ff.quote_for(sandbox, AT, {**quote, 'provider': 'Macau Slot'}) is None
+    sandbox['quotes'] += macau_quotes(sandbox)
+    quote = sandbox['quotes'][-2]
+    assert ff.quote_for(sandbox, AT, {**quote, 'provider': 'DraftKings'}) is None
     assert ff.quote_for(sandbox, AT, {**quote, 'via': 'other'}) is None
     assert ff.quote_for(sandbox, AT, quote) == quote
 

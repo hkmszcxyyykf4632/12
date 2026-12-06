@@ -1,0 +1,137 @@
+{
+  "baseRevision": "cf7f9730789447112528961a5d968c42ef9150c8",
+  "files": [
+    {
+      "path": "football/daily_scores.py",
+      "bytes": 19013,
+      "sha256": "2b2035cef750b1f3d40a76f716a17eb02df9c4926472a9efd7c6bad0cb9da81f",
+      "previousSha256": "0e4eb86bd2188acd8f671dff2feba0cf68e320d491e4b3bf3c34ef6336c05a3c"
+    },
+    {
+      "path": "football/evidence_reviews.py",
+      "bytes": 21033,
+      "sha256": "1fe5c11267d4bf0bf9a741394c32592069df8ff2d594535e7b4d73463dd99ee7",
+      "previousSha256": "da74b86366634a2692662f3388ae2124c9593ff88820381591dee88aa4705c6c"
+    },
+    {
+      "path": "football/football_forecasts.py",
+      "bytes": 27059,
+      "sha256": "676f13422f0e24544968c7c28097ef02f6197c6a1bcec36c28dfc2c565e24c0c",
+      "previousSha256": "9c3e67ca69acec4d3da093f10ee65a5253fd3e2d7495f5087d48b3863f8754ef"
+    },
+    {
+      "path": "football/odds.py",
+      "bytes": 12557,
+      "sha256": "8d8e5b7f38b3df667c793d91c4d571a266794ddd22c5535131cf87c47e37e8c6",
+      "previousSha256": "ec326caddccdaeb21055a8d65945c2f8b8a168be545e96277885de689e78f5f2"
+    },
+    {
+      "path": "football/odds_forecast.py",
+      "bytes": 6019,
+      "sha256": "faf03692c7c27ed5779d4763c7ce581f2adad27cad98c377a7c49ebf5facbd8e",
+      "previousSha256": "5828db619de792751574a6d8aaa604f0c7c009841aa7997a46eb0124a0e25c46"
+    },
+    {
+      "path": "football/odds_reference.py",
+      "bytes": 1043,
+      "sha256": "4cf002d2bc44f66f6b1e770f4048f9aeb6f360ab4bbad928fe162af3241fe339",
+      "previousSha256": "91af1ef43c4c82f040639d2e538dfa95440878bef5873b879f37c55849a53215"
+    },
+    {
+      "path": "football/odds_signals.py",
+      "bytes": 16954,
+      "sha256": "a98543d1c69423be329ec791bea571025f2dd5e02ccf687f86652a68cdd53cdb",
+      "previousSha256": "bf4352553fc9680b7e80d0d845b2e57518764b18bafb8092f8fb086f3fd7ae71"
+    },
+    {
+      "path": "football/recommendation_candidates.py",
+      "bytes": 8080,
+      "sha256": "b68c8d5d46fe1fd76b72255e5897d77cca0242f3c1ce153f3441625557969420",
+      "previousSha256": "7e81d379e2677051921296115cc5c523fa55017b7eb8ee459094f158833af896"
+    },
+    {
+      "path": "football/recommendations.py",
+      "bytes": 6063,
+      "sha256": "364284f5be3629c1b7c23c70748b6464837535d568e158c5ab549d5d1a47d528",
+      "previousSha256": "e545989c123050a5ca938e5fea0895c89e851e9cbbeab38585849a361af73de2"
+    },
+    {
+      "path": "football/macau_odds.py",
+      "bytes": 12167,
+      "sha256": "18890520b977b3f9504f8ab7a9176f3c5ada6230678953b3e2d128794efb51a7",
+      "previousSha256": null
+    },
+    {
+      "path": "football/recommendation_explanation.py",
+      "bytes": 6154,
+      "sha256": "ae4a520e7d786342864e731f4ffe5eff1cd2dd54ffa3c84036cf943766262097",
+      "previousSha256": null
+    },
+    {
+      "path": "football/review_digest.py",
+      "bytes": 6016,
+      "sha256": "112d0dadd01f2e76052e46b965b02cadb924a6510e86c5bce19f2fe1043a8d5f",
+      "previousSha256": null
+    },
+    {
+      "path": "public/competition-feed.mjs",
+      "bytes": 3385,
+      "sha256": "8aad88ea2a63ee08a9f87cbd7e78ccebd792ec1a2fd37450dc25c5f0acbb1892",
+      "previousSha256": "2a6a28326f634b1b93f3f756fa38280384bc3174ec4887b4710f36df46ba9a25"
+    },
+    {
+      "path": "public/daily-page.mjs",
+      "bytes": 17883,
+      "sha256": "78366ff3fcb16b7d4e260589304c582dcd3fd7fb4c092ffe9412498c06c0804d",
+      "previousSha256": "16c635a95cc5d287ddc7594715ec85475133e08a3f62ea5e57fd8e985cec266f"
+    },
+    {
+      "path": "public/evidence-review.mjs",
+      "bytes": 9315,
+      "sha256": "0069b5dd43008664ea97feae9f018e287fce9fae9b727a115bdfc1c4491c157e",
+      "previousSha256": "affcd27a3a760f5725a4581cdca45d02dc1cf63b52c9ed2cbc5845a335e31904"
+    },
+    {
+      "path": "public/recommendations.mjs",
+      "bytes": 7514,
+      "sha256": "3a78c5145b7d9e6b68a509c5413b2744c44a7accd700ff44294daefb64432f0e",
+      "previousSha256": "7a6592c9c2ccdba6734dc2811ee2551300ad3bedff73fd73224d6dc9794a97c4"
+    },
+    {
+      "path": "public/recommendation-explanation.mjs",
+      "bytes": 1671,
+      "sha256": "83c6d67fc9262539afd8ee8932abd7a57bc59d3c452d367d426eb8dbc03e8567",
+      "previousSha256": null
+    },
+    {
+      "path": "public/repository.mjs",
+      "bytes": 6872,
+      "sha256": "6a1948631eebd97e4f6c270cd63dbb669d15620380e61e51fffe05af0137880f",
+      "previousSha256": "1d32ac90909c5b562305534d4f08f8b5fb9dec4e398eda04561706244c0ce9c9"
+    },
+    {
+      "path": "public/settlement.mjs",
+      "bytes": 3317,
+      "sha256": "d23d488e3cad6752b6f7f95cd74ed4e9f0aec652bededdc1d5518a0526b8374f",
+      "previousSha256": "2d4ea6c4487218e5ca9029fd904bead41d547b04e0d134e31fc830bd04b21954"
+    },
+    {
+      "path": "server.py",
+      "bytes": 23215,
+      "sha256": "bf804ab9763d4d233c3395c2833fd80f036e049dde01e9f2daf37c10ed097814",
+      "previousSha256": "1fdb9a4f3f47ec0cb05885778ac1e36c736ac93c1b055d41774b201e61530409"
+    },
+    {
+      "path": "worker.py",
+      "bytes": 16287,
+      "sha256": "c5f468076fb1ffa7a486282efa7ae6387ce08fc3a6c62d2709cfdbe46a382606",
+      "previousSha256": "17d1ea8e3f4719df4d1a6b68ae41e04132bdec7ef60bc9068efbe1d7cabe945b"
+    },
+    {
+      "path": "sync_macau_odds.py",
+      "bytes": 233,
+      "sha256": "0692bc08b8413a7c24f135b83f024b75cf79d475885d618e92ead3c08db39e1d",
+      "previousSha256": null
+    }
+  ]
+}

@@ -279,7 +279,8 @@ def refresh_daily(at=None, fetcher=fetch_day):
             except (OSError, ValueError, KeyError, TypeError, IndexError) as error:
                 source_days[day] = {**source_days.get(day, {}), 'ok': False}
                 errors.append({'day': day, 'message': '来源暂时不可用，保留最近成功资料'})
-    ordered = sorted(rows.values(), key=lambda row: (row['kickoff'], row['id']))
+    from .macau_odds import overlay_rows
+    ordered = overlay_rows(sorted(rows.values(), key=lambda row: (row['kickoff'], row['id'])), at=at)
     from .football_rounds import read_entries, recover_daily_results
     recovered = recover_daily_results(ordered, read_entries(PUBLIC / 'football-rounds.json'))
     for row in ordered:

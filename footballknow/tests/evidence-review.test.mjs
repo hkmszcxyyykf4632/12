@@ -155,7 +155,7 @@ test('football and stock panels render factual reviews for empty originals and n
       bindReview(target,{kind:item.kind,id:item.kind==='stock'?'00700':'test',league:'epl'});
       await new Promise(resolve=>setImmediate(resolve));
       assert.ok(target.querySelector('.evidence-review'));
-      assert.equal(target.querySelectorAll('.er-disclosure').length,item.kind==='football'?6:0);
+      assert.equal(target.querySelectorAll('.er-disclosure').length,item.kind==='football'?7:0);
       assert.ok([...target.querySelectorAll('.er-disclosure')].every(detail=>!detail.open));
       assert.ok(!target.textContent.includes('undefined'));
       assert.ok(!target.textContent.includes('未命中'));
@@ -204,18 +204,20 @@ test('automatic football and racing settlement surfaces use detailed review whil
 });
 
 
-test('compact opt-in preserves content and visible summary and turning points while collapsing details',()=>{
+test('compact opt-in preserves all content and visible summary while collapsing evidence details',()=>{
   const report=fixture(),standard=dom(report).window.document,compact=dom(report,{compact:true}).window.document;
   assert.equal(compact.body.textContent,standard.body.textContent);
   assert.equal(standard.querySelectorAll('.er-disclosure').length,0);
-  for(const key of ['timeline','claims','market','lessons','gaps','facts','sources']){
+  for(const key of ['timeline','claims','drivers','market','lessons','gaps','facts','sources']){
     const detail=compact.querySelector(`details[data-disclosure="review-${key}"]`);
     assert.ok(detail,key);assert.equal(detail.open,false,key);
     assert.ok(detail.querySelector('summary').textContent.trim(),key);
   }
   assert.equal(compact.querySelector('.er-summary').closest('details'),null);
-  const turningPoint=[...compact.querySelectorAll('h3')].find(node=>node.textContent==='关键转折与可能原因');
-  assert.equal(turningPoint.closest('details'),null);
+  const turningPoint=compact.querySelector('details[data-disclosure="review-drivers"]');
+  assert.equal(turningPoint.querySelector('summary').textContent,'关键转折与可能原因');
+  assert.equal(turningPoint.open,false);
+  assert.ok(turningPoint.textContent.includes(report.drivers[0].explanation));
   for(const detail of compact.querySelectorAll('details'))detail.open=true;
   assert.ok([...compact.querySelectorAll('details')].every(detail=>detail.open));
   report.revision='new-revision';report.generatedAt='2026-11-21T14:00:00Z';

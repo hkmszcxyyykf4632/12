@@ -13,7 +13,7 @@ AT = datetime(2026, 11, 22, 8, tzinfo=timezone.utc)
 def candidate(event, priority=1, domain='football', group='epl|2026/27|第11轮', offset=60):
     return Candidate(domain=domain, group=group, event=event, identity=event, stage='initial',
         issuedAt=AT-timedelta(hours=1), kickoff=AT+timedelta(minutes=offset), priority=priority,
-        summary=['原推荐'], reasons=['封存依据'], receipt={'status':'pending','score':[2,1]})
+        summary=['原推荐'], reasons=['封存依据'], receipt={'status':'pending','score':[2,1],'provider':'澳门彩票有限公司'})
 
 
 def test_top_three_per_league_are_immutable_and_never_backfilled(tmp_path, monkeypatch):

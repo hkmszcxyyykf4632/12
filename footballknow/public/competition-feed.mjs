@@ -4,7 +4,7 @@ import {validLive,mergeMatches} from './live-core.mjs';
 const cache=new Map();
 export async function readLeagueSnapshot(league,name){
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
-  try{const r=await fetch(`./${LEAGUES[league].folder}${name}.json`,{cache:'no-cache',signal:controller.signal});if(!r.ok)throw Error('读取失败');return await r.json();}
+  try{const r=await fetch(name==='market-odds'?`/api/market-odds?league=${league}`:`./${LEAGUES[league].folder}${name}.json`,{cache:'no-cache',signal:controller.signal});if(!r.ok)throw Error('读取失败');return await r.json();}
   finally{clearTimeout(timer);}
 }
 export async function competitionFeeds(){

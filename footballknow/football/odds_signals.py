@@ -186,8 +186,8 @@ def analyse(row, at, research=None):
                    and valid_quote(q, at, None if p.get('historicalClosing') else dt(p['kickoff']))]
             if old:
                 q = max(old, key=lambda q: dt(q['fetchedAt']))
-                reference = {k: p.get(k) for k in ('id', 'kickoff', 'teams', 'neutral')}
-                change = compare(q, current, 'same-opponent-same-venue', reference)
+                previous_reference = {k: p.get(k) for k in ('id', 'kickoff', 'teams', 'neutral')}
+                change = compare(q, current, 'same-opponent-same-venue', previous_reference)
                 if change:
                     changes.append(change)
                 break
@@ -210,7 +210,8 @@ def analyse(row, at, research=None):
     primary = next((c for c in changes if c['side']), None)
     return {'version': VERSION, 'eligible': bool(primary), 'primary': primary, 'changes': changes,
             'adjacentMatches': adjacent, 'checkedAt': at.isoformat(), 'referencePolicy': reference,
-            'reason': '已发现可比的赛前变盘' if primary else
+            'reason': reference['note'] if reference.get('blocked') else
+                      '已发现可比的赛前变盘' if primary else
                       '只有价格整体调整，尚无明确方向，不作预测' if changes else
                       '没有可核对的赔率变化，不作预测；继续等待同场或同对手同主客场记录。'}
 

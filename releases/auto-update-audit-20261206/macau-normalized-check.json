@@ -1,0 +1,3732 @@
+{
+  "snapshot": {
+    "version": 1,
+    "provider": "澳门彩票有限公司",
+    "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+    "updatedAt": "2026-12-06T04:58:37.111596+00:00",
+    "intervalSeconds": 120,
+    "events": [
+      {
+        "sourceEventId": "2063121690634682370",
+        "league": "seriea",
+        "kickoff": "2026-12-06T11:30:00+00:00",
+        "teams": {
+          "home": "Genoa",
+          "away": "Torino"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121690634682370",
+            "sourceMarketId": "2127286900210065409",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.25,
+            "prices": {
+              "H": 1.93,
+              "A": 1.91
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121690634682370",
+            "sourceMarketId": "2127286900210065415",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 2.25,
+            "prices": {
+              "O": 2.01,
+              "U": 1.79
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121690634682370",
+            "sourceMarketId": "2127286900210065427",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.21,
+              "D": 3.13,
+              "A": 2.93
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2072430215328366593",
+        "league": "laliga",
+        "kickoff": "2026-12-06T13:00:00+00:00",
+        "teams": {
+          "home": "Osasuna",
+          "away": "Elche"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430215328366593",
+            "sourceMarketId": "2127283584730066946",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.5,
+            "prices": {
+              "H": 1.97,
+              "A": 1.87
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430215328366593",
+            "sourceMarketId": "2127283584734261253",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 2.25,
+            "prices": {
+              "O": 1.85,
+              "U": 1.95
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430215328366593",
+            "sourceMarketId": "2127283584734261265",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.97,
+              "D": 3.22,
+              "A": 3.42
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2068079960839356418",
+        "league": "epl",
+        "kickoff": "2026-12-06T14:00:00+00:00",
+        "teams": {
+          "home": "Everton",
+          "away": "Fulham"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2068079960839356418",
+            "sourceMarketId": "2127283291557793794",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.25,
+            "prices": {
+              "H": 2.03,
+              "A": 1.81
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2068079960839356418",
+            "sourceMarketId": "2127283291557793800",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 2.5,
+            "prices": {
+              "O": 1.92,
+              "U": 1.88
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2068079960839356418",
+            "sourceMarketId": "2127283291561988107",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.23,
+              "D": 3.52,
+              "A": 2.62
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2068079962244448258",
+        "league": "epl",
+        "kickoff": "2026-12-06T14:00:00+00:00",
+        "teams": {
+          "home": "Newcastle Utd",
+          "away": "Sunderland"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2068079962244448258",
+            "sourceMarketId": "2127283294862905345",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.75,
+            "prices": {
+              "H": 2.01,
+              "A": 1.83
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2068079962244448258",
+            "sourceMarketId": "2127283294867099652",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 2.5,
+            "prices": {
+              "O": 1.91,
+              "U": 1.89
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2068079962244448258",
+            "sourceMarketId": "2127283294867099664",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.75,
+              "D": 3.47,
+              "A": 3.98
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2063121691582595074",
+        "league": "seriea",
+        "kickoff": "2026-12-06T14:00:00+00:00",
+        "teams": {
+          "home": "Lazio",
+          "away": "Atalanta"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121691582595074",
+            "sourceMarketId": "2127286903104135169",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.5,
+            "prices": {
+              "H": 2.0,
+              "A": 1.84
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121691582595074",
+            "sourceMarketId": "2127286903104135175",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.25,
+            "prices": {
+              "O": 1.97,
+              "U": 1.83
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121691582595074",
+            "sourceMarketId": "2127286903104135187",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.01,
+              "D": 3.75,
+              "A": 2.88
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2072791901579182082",
+        "league": "bundesliga",
+        "kickoff": "2026-12-06T14:30:00+00:00",
+        "teams": {
+          "home": "Schalke 04",
+          "away": "Borussia Dortmund"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072791901579182082",
+            "sourceMarketId": "2127286834887847938",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 1.0,
+            "prices": {
+              "H": 1.85,
+              "A": 1.99
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072791901579182082",
+            "sourceMarketId": "2127286834887847944",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.0,
+            "prices": {
+              "O": 1.94,
+              "U": 1.86
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072791901579182082",
+            "sourceMarketId": "2127286834887847956",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 4.75,
+              "D": 4.35,
+              "A": 1.48
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2072430213524815873",
+        "league": "laliga",
+        "kickoff": "2026-12-06T15:15:00+00:00",
+        "teams": {
+          "home": "Athletic Bilbao",
+          "away": "Real Madrid"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430213524815873",
+            "sourceMarketId": "2127283587833851905",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 1.0,
+            "prices": {
+              "H": 1.98,
+              "A": 1.86
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430213524815873",
+            "sourceMarketId": "2127283587833851911",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.25,
+            "prices": {
+              "O": 1.91,
+              "U": 1.89
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430213524815873",
+            "sourceMarketId": "2127283587833851923",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 5.0,
+              "D": 4.65,
+              "A": 1.43
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2068079963234304001",
+        "league": "epl",
+        "kickoff": "2026-12-06T16:30:00+00:00",
+        "teams": {
+          "home": "Tottenham Hotspur",
+          "away": "Arsenal"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2068079963234304001",
+            "sourceMarketId": "2127283298193182722",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 0.5,
+            "prices": {
+              "H": 1.92,
+              "A": 1.92
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2068079963234304001",
+            "sourceMarketId": "2127283298193182728",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 2.5,
+            "prices": {
+              "O": 1.88,
+              "U": 1.92
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2068079963234304001",
+            "sourceMarketId": "2127283298193182740",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 3.33,
+              "D": 3.42,
+              "A": 1.93
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2072791900350251009",
+        "league": "bundesliga",
+        "kickoff": "2026-12-06T16:30:00+00:00",
+        "teams": {
+          "home": "SV Elversberg",
+          "away": "VfB Stuttgart"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072791900350251009",
+            "sourceMarketId": "2127286837987438593",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 0.5,
+            "prices": {
+              "H": 2.0,
+              "A": 1.84
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072791900350251009",
+            "sourceMarketId": "2127286837987438599",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.5,
+            "prices": {
+              "O": 1.91,
+              "U": 1.89
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072791900350251009",
+            "sourceMarketId": "2127286837987438611",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 3.11,
+              "D": 4.0,
+              "A": 1.85
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2063121691108638722",
+        "league": "seriea",
+        "kickoff": "2026-12-06T17:00:00+00:00",
+        "teams": {
+          "home": "Juventus",
+          "away": "Udinese"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121691108638722",
+            "sourceMarketId": "2127286906195337218",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -1.25,
+            "prices": {
+              "H": 1.98,
+              "A": 1.86
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121691108638722",
+            "sourceMarketId": "2127286906195337224",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 2.5,
+            "prices": {
+              "O": 1.8,
+              "U": 2.0
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121691108638722",
+            "sourceMarketId": "2127286906195337236",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.35,
+              "D": 4.45,
+              "A": 6.7
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2072430214858604546",
+        "league": "laliga",
+        "kickoff": "2026-12-06T17:30:00+00:00",
+        "teams": {
+          "home": "Getafe",
+          "away": "Valencia"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430214858604546",
+            "sourceMarketId": "2127283591172517889",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 0.0,
+            "prices": {
+              "H": 1.78,
+              "A": 2.06
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430214858604546",
+            "sourceMarketId": "2127283591172517895",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 1.75,
+            "prices": {
+              "O": 1.75,
+              "U": 2.05
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430214858604546",
+            "sourceMarketId": "2127283591172517907",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.4,
+              "D": 2.98,
+              "A": 2.78
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2063121688625610754",
+        "league": "seriea",
+        "kickoff": "2026-12-06T19:45:00+00:00",
+        "teams": {
+          "home": "AC Milan",
+          "away": "Parma"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121688625610754",
+            "sourceMarketId": "2127286909450117122",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -1.75,
+            "prices": {
+              "H": 1.87,
+              "A": 1.97
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121688625610754",
+            "sourceMarketId": "2127286909450117128",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.0,
+            "prices": {
+              "O": 1.88,
+              "U": 1.92
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121688625610754",
+            "sourceMarketId": "2127286909450117140",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.14,
+              "D": 6.5,
+              "A": 13.0
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2072430213956829186",
+        "league": "laliga",
+        "kickoff": "2026-12-06T20:00:00+00:00",
+        "teams": {
+          "home": "Atletico Madrid",
+          "away": "Real Betis"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430213956829186",
+            "sourceMarketId": "2127283594209193985",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -1.0,
+            "prices": {
+              "H": 1.99,
+              "A": 1.85
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430213956829186",
+            "sourceMarketId": "2127283594209193991",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.0,
+            "prices": {
+              "O": 1.93,
+              "U": 1.87
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430213956829186",
+            "sourceMarketId": "2127283594209194003",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.48,
+              "D": 4.35,
+              "A": 4.75
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2063121692958326786",
+        "league": "seriea",
+        "kickoff": "2026-12-07T17:30:00+00:00",
+        "teams": {
+          "home": "Venezia",
+          "away": "Sassuolo"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121692958326786",
+            "sourceMarketId": "2127286912440655874",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.25,
+            "prices": {
+              "H": 1.94,
+              "A": 1.9
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121692958326786",
+            "sourceMarketId": "2127286912444850183",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 2.75,
+            "prices": {
+              "O": 1.95,
+              "U": 1.85
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121692958326786",
+            "sourceMarketId": "2127286912444850195",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.13,
+              "D": 3.58,
+              "A": 2.73
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2063121689569329154",
+        "league": "seriea",
+        "kickoff": "2026-12-07T19:45:00+00:00",
+        "teams": {
+          "home": "Fiorentina",
+          "away": "Cagliari"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121689569329154",
+            "sourceMarketId": "2127286915343114242",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.75,
+            "prices": {
+              "H": 1.87,
+              "A": 1.97
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121689569329154",
+            "sourceMarketId": "2127286915343114248",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 2.75,
+            "prices": {
+              "O": 1.93,
+              "U": 1.87
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2063121689569329154",
+            "sourceMarketId": "2127286915347308551",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.68,
+              "D": 3.71,
+              "A": 4.05
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2072430216662155265",
+        "league": "laliga",
+        "kickoff": "2026-12-07T20:00:00+00:00",
+        "teams": {
+          "home": "Sevilla",
+          "away": "Malaga"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430216662155265",
+            "sourceMarketId": "2127283597254258689",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -1.25,
+            "prices": {
+              "H": 2.0,
+              "A": 1.84
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430216662155265",
+            "sourceMarketId": "2127283597258452999",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 2.75,
+            "prices": {
+              "O": 1.97,
+              "U": 1.83
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2072430216662155265",
+            "sourceMarketId": "2127283597258453011",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.37,
+              "D": 4.5,
+              "A": 6.4
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202174801657858",
+        "league": "ucl",
+        "kickoff": "2026-12-08T17:45:00+00:00",
+        "teams": {
+          "home": "Viking",
+          "away": "Feyenoord"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202174801657858",
+            "sourceMarketId": "2128720410666930177",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 0.0,
+            "prices": {
+              "H": 1.98,
+              "A": 1.86
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202174801657858",
+            "sourceMarketId": "2128720410666930183",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.5,
+            "prices": {
+              "O": 1.92,
+              "U": 1.88
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202174801657858",
+            "sourceMarketId": "2128720410666930195",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.4,
+              "D": 3.78,
+              "A": 2.32
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202175892176897",
+        "league": "ucl",
+        "kickoff": "2026-12-08T17:45:00+00:00",
+        "teams": {
+          "home": "Villarreal",
+          "away": "Sabah FC"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202175892176897",
+            "sourceMarketId": "2128720414064316418",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -2.25,
+            "prices": {
+              "H": 1.96,
+              "A": 1.88
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202175892176897",
+            "sourceMarketId": "2128720414064316424",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 4.0,
+            "prices": {
+              "O": 1.95,
+              "U": 1.85
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202175892176897",
+            "sourceMarketId": "2128720414064316436",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.11,
+              "D": 7.9,
+              "A": 12.0
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202095944548353",
+        "league": "ucl",
+        "kickoff": "2026-12-08T20:00:00+00:00",
+        "teams": {
+          "home": "Barcelona",
+          "away": "Manchester City"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202095944548353",
+            "sourceMarketId": "2128720416908054529",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.5,
+            "prices": {
+              "H": 1.91,
+              "A": 1.93
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202095944548353",
+            "sourceMarketId": "2128720416912248836",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 4.0,
+            "prices": {
+              "O": 1.9,
+              "U": 1.9
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202095944548353",
+            "sourceMarketId": "2128720416912248848",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.92,
+              "D": 4.25,
+              "A": 2.82
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202103079059458",
+        "league": "ucl",
+        "kickoff": "2026-12-08T20:00:00+00:00",
+        "teams": {
+          "home": "Aston Villa",
+          "away": "Paris St Germain"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202103079059458",
+            "sourceMarketId": "2128720419818901506",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 0.5,
+            "prices": {
+              "H": 1.99,
+              "A": 1.85
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202103079059458",
+            "sourceMarketId": "2128720419823095812",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.25,
+            "prices": {
+              "O": 1.95,
+              "U": 1.85
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202103079059458",
+            "sourceMarketId": "2128720419823095824",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 3.23,
+              "D": 3.83,
+              "A": 1.85
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202108657483778",
+        "league": "ucl",
+        "kickoff": "2026-12-08T20:00:00+00:00",
+        "teams": {
+          "home": "Bayern Munich",
+          "away": "Slavia Praha"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202108657483778",
+            "sourceMarketId": "2128720422725554178",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -2.25,
+            "prices": {
+              "H": 1.86,
+              "A": 1.98
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202108657483778",
+            "sourceMarketId": "2128720422725554184",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 4.0,
+            "prices": {
+              "O": 1.97,
+              "U": 1.83
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202108657483778",
+            "sourceMarketId": "2128720422725554196",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.08,
+              "D": 8.5,
+              "A": 14.0
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202117545213954",
+        "league": "ucl",
+        "kickoff": "2026-12-08T20:00:00+00:00",
+        "teams": {
+          "home": "Roma",
+          "away": "Sporting CP"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202117545213954",
+            "sourceMarketId": "2128720425900642305",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -1.0,
+            "prices": {
+              "H": 1.92,
+              "A": 1.92
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202117545213954",
+            "sourceMarketId": "2128720425900642311",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.25,
+            "prices": {
+              "O": 1.91,
+              "U": 1.89
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202117545213954",
+            "sourceMarketId": "2128720425900642323",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.47,
+              "D": 4.55,
+              "A": 4.75
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202131751321601",
+        "league": "ucl",
+        "kickoff": "2026-12-08T20:00:00+00:00",
+        "teams": {
+          "home": "AEK Athens",
+          "away": "Galatasaray"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202131751321601",
+            "sourceMarketId": "2128720429096701953",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 0.0,
+            "prices": {
+              "H": 1.89,
+              "A": 1.95
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202131751321601",
+            "sourceMarketId": "2128720429096701959",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.0,
+            "prices": {
+              "O": 1.81,
+              "U": 1.99
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202131751321601",
+            "sourceMarketId": "2128720429096701971",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.35,
+              "D": 3.78,
+              "A": 2.37
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202146469134338",
+        "league": "ucl",
+        "kickoff": "2026-12-08T20:00:00+00:00",
+        "teams": {
+          "home": "Napoli",
+          "away": "Club Brugge"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202146469134338",
+            "sourceMarketId": "2128720432099823617",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.75,
+            "prices": {
+              "H": 1.98,
+              "A": 1.86
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202146469134338",
+            "sourceMarketId": "2128720432099823623",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.25,
+            "prices": {
+              "O": 1.85,
+              "U": 1.95
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202146469134338",
+            "sourceMarketId": "2128720432099823635",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.74,
+              "D": 3.97,
+              "A": 3.48
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202149942018050",
+        "league": "ucl",
+        "kickoff": "2026-12-08T20:00:00+00:00",
+        "teams": {
+          "home": "Manchester Utd",
+          "away": "RB Leipzig"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202149942018050",
+            "sourceMarketId": "2128720434859675650",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.5,
+            "prices": {
+              "H": 2.01,
+              "A": 1.83
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202149942018050",
+            "sourceMarketId": "2128720434863869959",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.5,
+            "prices": {
+              "O": 1.84,
+              "U": 1.96
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202149942018050",
+            "sourceMarketId": "2128720434863869971",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:38",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.01,
+              "D": 4.0,
+              "A": 2.73
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202120728690690",
+        "league": "ucl",
+        "kickoff": "2026-12-09T17:45:00+00:00",
+        "teams": {
+          "home": "Real Betis",
+          "away": "Como"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202120728690690",
+            "sourceMarketId": "2128720437774716930",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 0.0,
+            "prices": {
+              "H": 2.01,
+              "A": 1.83
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202120728690690",
+            "sourceMarketId": "2128720437778911237",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.0,
+            "prices": {
+              "O": 1.84,
+              "U": 1.96
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202120728690690",
+            "sourceMarketId": "2128720437778911249",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.43,
+              "D": 3.75,
+              "A": 2.3
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202170854817794",
+        "league": "ucl",
+        "kickoff": "2026-12-09T17:45:00+00:00",
+        "teams": {
+          "home": "Slovan Bratislava",
+          "away": "Shakhtar Donetsk"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202170854817794",
+            "sourceMarketId": "2128720440823975938",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 0.75,
+            "prices": {
+              "H": 2.05,
+              "A": 1.79
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202170854817794",
+            "sourceMarketId": "2128720440823975944",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.0,
+            "prices": {
+              "O": 1.98,
+              "U": 1.82
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202170854817794",
+            "sourceMarketId": "2128720440823975956",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 4.25,
+              "D": 3.91,
+              "A": 1.61
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202094287798273",
+        "league": "ucl",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "teams": {
+          "home": "Arsenal",
+          "away": "Real Madrid"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202094287798273",
+            "sourceMarketId": "2128720443655131137",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.25,
+            "prices": {
+              "H": 1.93,
+              "A": 1.91
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202094287798273",
+            "sourceMarketId": "2128720443659325447",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.0,
+            "prices": {
+              "O": 1.83,
+              "U": 1.97
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202094287798273",
+            "sourceMarketId": "2128720443659325459",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.13,
+              "D": 3.78,
+              "A": 2.63
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202112252002306",
+        "league": "ucl",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "teams": {
+          "home": "Borussia Dortmund",
+          "away": "Inter Milan"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202112252002306",
+            "sourceMarketId": "2128720446603726849",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 0.0,
+            "prices": {
+              "H": 1.9,
+              "A": 1.94
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202112252002306",
+            "sourceMarketId": "2128720446603726855",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.25,
+            "prices": {
+              "O": 1.81,
+              "U": 1.99
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202112252002306",
+            "sourceMarketId": "2128720446603726867",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.28,
+              "D": 4.05,
+              "A": 2.33
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202136176312321",
+        "league": "ucl",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "teams": {
+          "home": "LASK Linz",
+          "away": "Fenerbahce"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202136176312321",
+            "sourceMarketId": "2128720449598459906",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 0.25,
+            "prices": {
+              "H": 1.81,
+              "A": 2.03
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202136176312321",
+            "sourceMarketId": "2128720449598459912",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.25,
+            "prices": {
+              "O": 1.98,
+              "U": 1.82
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202136176312321",
+            "sourceMarketId": "2128720449602654220",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.43,
+              "D": 3.9,
+              "A": 2.25
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202136721571842",
+        "league": "ucl",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "teams": {
+          "home": "Lens",
+          "away": "Bodo Glimt"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202136721571842",
+            "sourceMarketId": "2128720452672884738",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.25,
+            "prices": {
+              "H": 1.91,
+              "A": 1.93
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202136721571842",
+            "sourceMarketId": "2128720452672884744",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.5,
+            "prices": {
+              "O": 1.99,
+              "U": 1.81
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202136721571842",
+            "sourceMarketId": "2128720452672884756",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.17,
+              "D": 3.87,
+              "A": 2.55
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202139208794114",
+        "league": "ucl",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "teams": {
+          "home": "Liverpool",
+          "away": "Porto"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202139208794114",
+            "sourceMarketId": "2128720455600508930",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -1.25,
+            "prices": {
+              "H": 2.01,
+              "A": 1.83
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202139208794114",
+            "sourceMarketId": "2128720455600508936",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.25,
+            "prices": {
+              "O": 1.98,
+              "U": 1.82
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202139208794114",
+            "sourceMarketId": "2128720455600508948",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.4,
+              "D": 4.7,
+              "A": 5.45
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202142341939202",
+        "league": "ucl",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "teams": {
+          "home": "PSV Eindhoven",
+          "away": "Atletico Madrid"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202142341939202",
+            "sourceMarketId": "2128720458775597058",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": 0.5,
+            "prices": {
+              "H": 1.91,
+              "A": 1.93
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202142341939202",
+            "sourceMarketId": "2128720458779791365",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.5,
+            "prices": {
+              "O": 1.98,
+              "U": 1.82
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202142341939202",
+            "sourceMarketId": "2128720458779791377",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 2.93,
+              "D": 3.87,
+              "A": 1.95
+            }
+          }
+        ]
+      },
+      {
+        "sourceEventId": "2093202172046000129",
+        "league": "ucl",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "teams": {
+          "home": "VfB Stuttgart",
+          "away": "Lille"
+        },
+        "quotes": [
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202172046000129",
+            "sourceMarketId": "2128720462227509249",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "asian-handicap",
+            "line": -0.75,
+            "prices": {
+              "H": 1.9,
+              "A": 1.94
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202172046000129",
+            "sourceMarketId": "2128720462227509255",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "total-goals",
+            "line": 3.25,
+            "prices": {
+              "O": 1.93,
+              "U": 1.87
+            }
+          },
+          {
+            "provider": "澳门彩票有限公司",
+            "via": "Macau Slot official",
+            "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+            "sourceEventId": "2093202172046000129",
+            "sourceMarketId": "2128720462227509267",
+            "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+            "sourceClock": "2026-12-06 12:58:39",
+            "quotedAt": null,
+            "scope": "90-minute",
+            "phase": "latest",
+            "inPlay": false,
+            "kind": "bookmaker",
+            "market": "90-minute-1x2",
+            "line": null,
+            "prices": {
+              "H": 1.69,
+              "D": 3.95,
+              "A": 3.71
+            }
+          }
+        ]
+      }
+    ],
+    "meaning": "澳门官网全场主盘口；首次采集不等于开盘，不混入备用盘口、半场或即场盘。"
+  },
+  "matched": [
+    {
+      "id": "401875017",
+      "teams": [
+        "Genoa",
+        "Torino"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121690634682370",
+          "sourceMarketId": "2127286900210065409",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": -0.25,
+          "prices": {
+            "H": 1.93,
+            "A": 1.91
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121690634682370",
+          "sourceMarketId": "2127286900210065415",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 2.25,
+          "prices": {
+            "O": 2.01,
+            "U": 1.79
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121690634682370",
+          "sourceMarketId": "2127286900210065427",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 2.21,
+            "D": 3.13,
+            "A": 2.93
+          }
+        }
+      ]
+    },
+    {
+      "id": "401882781",
+      "teams": [
+        "Osasuna",
+        "Elche"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430215328366593",
+          "sourceMarketId": "2127283584730066946",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": -0.5,
+          "prices": {
+            "H": 1.97,
+            "A": 1.87
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430215328366593",
+          "sourceMarketId": "2127283584734261253",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 2.25,
+          "prices": {
+            "O": 1.85,
+            "U": 1.95
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430215328366593",
+          "sourceMarketId": "2127283584734261265",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 1.97,
+            "D": 3.22,
+            "A": 3.42
+          }
+        }
+      ]
+    },
+    {
+      "id": "401875029",
+      "teams": [
+        "Lazio",
+        "Atalanta"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121691582595074",
+          "sourceMarketId": "2127286903104135169",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": -0.5,
+          "prices": {
+            "H": 2.0,
+            "A": 1.84
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121691582595074",
+          "sourceMarketId": "2127286903104135175",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 3.25,
+          "prices": {
+            "O": 1.97,
+            "U": 1.83
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121691582595074",
+          "sourceMarketId": "2127286903104135187",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 2.01,
+            "D": 3.75,
+            "A": 2.88
+          }
+        }
+      ]
+    },
+    {
+      "id": "401878748",
+      "teams": [
+        "Newcastle",
+        "Sunderland"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2068079962244448258",
+          "sourceMarketId": "2127283294862905345",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": -0.75,
+          "prices": {
+            "H": 2.01,
+            "A": 1.83
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2068079962244448258",
+          "sourceMarketId": "2127283294867099652",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 2.5,
+          "prices": {
+            "O": 1.91,
+            "U": 1.89
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2068079962244448258",
+          "sourceMarketId": "2127283294867099664",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 1.75,
+            "D": 3.47,
+            "A": 3.98
+          }
+        }
+      ]
+    },
+    {
+      "id": "401879212",
+      "teams": [
+        "Everton",
+        "Fulham"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2068079960839356418",
+          "sourceMarketId": "2127283291557793794",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": -0.25,
+          "prices": {
+            "H": 2.03,
+            "A": 1.81
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2068079960839356418",
+          "sourceMarketId": "2127283291557793800",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 2.5,
+          "prices": {
+            "O": 1.92,
+            "U": 1.88
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2068079960839356418",
+          "sourceMarketId": "2127283291561988107",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 2.23,
+            "D": 3.52,
+            "A": 2.62
+          }
+        }
+      ]
+    },
+    {
+      "id": "401884711",
+      "teams": [
+        "Schalke 04",
+        "Dortmund"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072791901579182082",
+          "sourceMarketId": "2127286834887847938",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": 1.0,
+          "prices": {
+            "H": 1.85,
+            "A": 1.99
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072791901579182082",
+          "sourceMarketId": "2127286834887847944",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 3.0,
+          "prices": {
+            "O": 1.94,
+            "U": 1.86
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072791901579182082",
+          "sourceMarketId": "2127286834887847956",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 4.75,
+            "D": 4.35,
+            "A": 1.48
+          }
+        }
+      ]
+    },
+    {
+      "id": "401882785",
+      "teams": [
+        "Ath Bilbao",
+        "Real Madrid"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430213524815873",
+          "sourceMarketId": "2127283587833851905",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": 1.0,
+          "prices": {
+            "H": 1.98,
+            "A": 1.86
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430213524815873",
+          "sourceMarketId": "2127283587833851911",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 3.25,
+          "prices": {
+            "O": 1.91,
+            "U": 1.89
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430213524815873",
+          "sourceMarketId": "2127283587833851923",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 5.0,
+            "D": 4.65,
+            "A": 1.43
+          }
+        }
+      ]
+    },
+    {
+      "id": "401879209",
+      "teams": [
+        "Spurs",
+        "Arsenal"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2068079963234304001",
+          "sourceMarketId": "2127283298193182722",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": 0.5,
+          "prices": {
+            "H": 1.92,
+            "A": 1.92
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2068079963234304001",
+          "sourceMarketId": "2127283298193182728",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 2.5,
+          "prices": {
+            "O": 1.88,
+            "U": 1.92
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2068079963234304001",
+          "sourceMarketId": "2127283298193182740",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 3.33,
+            "D": 3.42,
+            "A": 1.93
+          }
+        }
+      ]
+    },
+    {
+      "id": "401884710",
+      "teams": [
+        "Elversberg",
+        "Stuttgart"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072791900350251009",
+          "sourceMarketId": "2127286837987438593",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": 0.5,
+          "prices": {
+            "H": 2.0,
+            "A": 1.84
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072791900350251009",
+          "sourceMarketId": "2127286837987438599",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 3.5,
+          "prices": {
+            "O": 1.91,
+            "U": 1.89
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072791900350251009",
+          "sourceMarketId": "2127286837987438611",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 3.11,
+            "D": 4.0,
+            "A": 1.85
+          }
+        }
+      ]
+    },
+    {
+      "id": "401875006",
+      "teams": [
+        "Juventus",
+        "Udinese"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121691108638722",
+          "sourceMarketId": "2127286906195337218",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": -1.25,
+          "prices": {
+            "H": 1.98,
+            "A": 1.86
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121691108638722",
+          "sourceMarketId": "2127286906195337224",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 2.5,
+          "prices": {
+            "O": 1.8,
+            "U": 2.0
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121691108638722",
+          "sourceMarketId": "2127286906195337236",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 1.35,
+            "D": 4.45,
+            "A": 6.7
+          }
+        }
+      ]
+    },
+    {
+      "id": "401882782",
+      "teams": [
+        "Getafe",
+        "Valencia"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430214858604546",
+          "sourceMarketId": "2127283591172517889",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": 0.0,
+          "prices": {
+            "H": 1.78,
+            "A": 2.06
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430214858604546",
+          "sourceMarketId": "2127283591172517895",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 1.75,
+          "prices": {
+            "O": 1.75,
+            "U": 2.05
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430214858604546",
+          "sourceMarketId": "2127283591172517907",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 2.4,
+            "D": 2.98,
+            "A": 2.78
+          }
+        }
+      ]
+    },
+    {
+      "id": "401874995",
+      "teams": [
+        "Milan",
+        "Parma"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121688625610754",
+          "sourceMarketId": "2127286909450117122",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": -1.75,
+          "prices": {
+            "H": 1.87,
+            "A": 1.97
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121688625610754",
+          "sourceMarketId": "2127286909450117128",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 3.0,
+          "prices": {
+            "O": 1.88,
+            "U": 1.92
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121688625610754",
+          "sourceMarketId": "2127286909450117140",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 1.14,
+            "D": 6.5,
+            "A": 13.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "401882784",
+      "teams": [
+        "Atlético Madrid",
+        "Real Betis"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430213956829186",
+          "sourceMarketId": "2127283594209193985",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": -1.0,
+          "prices": {
+            "H": 1.99,
+            "A": 1.85
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430213956829186",
+          "sourceMarketId": "2127283594209193991",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 3.0,
+          "prices": {
+            "O": 1.93,
+            "U": 1.87
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430213956829186",
+          "sourceMarketId": "2127283594209194003",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 1.48,
+            "D": 4.35,
+            "A": 4.75
+          }
+        }
+      ]
+    },
+    {
+      "id": "401875011",
+      "teams": [
+        "Venezia",
+        "Sassuolo"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121692958326786",
+          "sourceMarketId": "2127286912440655874",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": -0.25,
+          "prices": {
+            "H": 1.94,
+            "A": 1.9
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121692958326786",
+          "sourceMarketId": "2127286912444850183",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 2.75,
+          "prices": {
+            "O": 1.95,
+            "U": 1.85
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121692958326786",
+          "sourceMarketId": "2127286912444850195",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 2.13,
+            "D": 3.58,
+            "A": 2.73
+          }
+        }
+      ]
+    },
+    {
+      "id": "401875107",
+      "teams": [
+        "Fiorentina",
+        "Cagliari"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121689569329154",
+          "sourceMarketId": "2127286915343114242",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": -0.75,
+          "prices": {
+            "H": 1.87,
+            "A": 1.97
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121689569329154",
+          "sourceMarketId": "2127286915343114248",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 2.75,
+          "prices": {
+            "O": 1.93,
+            "U": 1.87
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2063121689569329154",
+          "sourceMarketId": "2127286915347308551",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 1.68,
+            "D": 3.71,
+            "A": 4.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "401882778",
+      "teams": [
+        "Sevilla",
+        "Malaga"
+      ],
+      "quotes": [
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430216662155265",
+          "sourceMarketId": "2127283597254258689",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "asian-handicap",
+          "line": -1.25,
+          "prices": {
+            "H": 2.0,
+            "A": 1.84
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430216662155265",
+          "sourceMarketId": "2127283597258452999",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "total-goals",
+          "line": 2.75,
+          "prices": {
+            "O": 1.97,
+            "U": 1.83
+          }
+        },
+        {
+          "provider": "澳门彩票有限公司",
+          "via": "Macau Slot official",
+          "source": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "officialUrl": "https://www.macau-slot.com/content/soccer/coming_bet.html",
+          "sourceEventId": "2072430216662155265",
+          "sourceMarketId": "2127283597258453011",
+          "fetchedAt": "2026-12-06T04:58:37.111596+00:00",
+          "sourceClock": "2026-12-06 12:58:38",
+          "quotedAt": null,
+          "scope": "90-minute",
+          "phase": "latest",
+          "inPlay": false,
+          "kind": "bookmaker",
+          "market": "90-minute-1x2",
+          "line": null,
+          "prices": {
+            "H": 1.37,
+            "D": 4.5,
+            "A": 6.4
+          }
+        }
+      ]
+    }
+  ]
+}

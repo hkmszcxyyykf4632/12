@@ -18,7 +18,7 @@ async function readSnapshot(name) {
   const controller=new AbortController();
   const timeout=setTimeout(()=>controller.abort(),10000);
   try {
-    const response=await fetch(`./${league.folder}${name}.json`,{cache:'no-cache',signal:controller.signal});
+    const response=await fetch(name==='market-odds'?`/api/market-odds?league=${league.id}`:`./${league.folder}${name}.json`,{cache:'no-cache',signal:controller.signal});
     if(!response.ok)throw new Error('资料暂时无法读取');
     return await response.json();
   } finally {clearTimeout(timeout);}
@@ -37,7 +37,7 @@ export async function refresh(force=false) {
       } catch(error) {if(!archive)throw error;}
     }
     const snapshotKeys=['live','names','history','standings','rankings','odds','match-facts','changes','odds-history','market-odds','profiles','player-values'];
-    const snapshots=await Promise.allSettled([...snapshotKeys.map(readSnapshot),fetch('./daily-football.json',{cache:'no-cache',signal:AbortSignal.timeout(10000)}).then(r=>{if(!r.ok)throw Error();return r.json();}),fetch('/api/status',{cache:'no-store',signal:AbortSignal.timeout(8000)}).then(r=>r.json())]);
+    const snapshots=await Promise.allSettled([...snapshotKeys.map(readSnapshot),fetch('/api/daily-football',{cache:'no-cache',signal:AbortSignal.timeout(10000)}).then(r=>{if(!r.ok)throw Error();return r.json();}),fetch('/api/status',{cache:'no-store',signal:AbortSignal.timeout(8000)}).then(r=>r.json())]);
     const syncStatus=snapshots.at(-1);if(syncStatus.status==='fulfilled')syncState.paused=syncStatus.value.paused===true;
     const result=snapshots[0];
     if(result.status==='fulfilled'&&validLive(result.value,archive)) {live=result.value;liveFailed=false;}

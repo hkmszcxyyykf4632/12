@@ -30,3 +30,11 @@ test('aliases, home-away filters and denominator exclude missing lines',()=>{
   assert.equal(quotesForMatch(snapshot,a).length,2);assert.equal(filterVenue([a,b],'A','home').length,1);assert.equal(filterVenue([a,b],'A','away')[0].id,'two');
   const s=settlementSummary([a,b],'A',snapshot);assert.equal(s.finished,2);assert.equal(s.handicap,1);assert.equal(s.halfWins,1);assert.equal(s.under,1);
 });
+
+test('within the same phase Macau takes precedence over other providers and averages',()=>{
+ const market='asian-handicap',a={...quote(market,-.5,'latest'),provider:'DraftKings',kind:'bookmaker'};
+ const b={...a,provider:'澳门彩票有限公司',line:-.75,fetchedAt:'2026-12-06T03:00:00Z'};
+ const c={...b,line:-1,fetchedAt:'2026-12-06T03:02:00Z'};
+ assert.equal(selectQuote([a,b,c,quote(market,0,'latest')],market,['latest']),c);
+ assert.equal(selectQuote([b,quote(market,-.5,'closing')],market).phase,'closing');
+});

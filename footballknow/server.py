@@ -300,16 +300,28 @@ def create_stock_analysis(code: str, account: auth.Administrator = Depends(admin
 
 @app.get('/api/health')
 def health(response: Response):
-    """Machine-readable liveness for uptime monitors: 200 while the synchronizer heartbeat is fresh."""
-    status = sync_status()
+    """Report worker liveness separately from whether its latest sync jobs succeeded."""
+    try:
+        status = sync_status()
+    except (OSError, ValueError):
+        status = {}
     try:
         age = (datetime.now(timezone.utc) - datetime.fromisoformat(status['heartbeat'])).total_seconds()
     except (KeyError, TypeError, ValueError):
         age = None
-    healthy = bool(status.get('running')) and age is not None and age < 120
+    worker_healthy = bool(status.get('running')) and age is not None and 0 <= age < 120
+    jobs = status.get('jobs') or {}
+    failed_jobs = sorted(name for name, job in jobs.items() if job.get('ok') is False)
+    summary = status.get('summary') or {}
+    failed_count = max(summary.get('failed', 0), len(failed_jobs))
+    paused = bool(status.get('paused'))
+    sync_state = 'paused' if paused else 'failed' if failed_count else 'unknown' if not summary else 'ok'
+    healthy = worker_healthy and (paused or sync_state == 'ok')
     if not healthy:
         response.status_code = 503
-    return {'status': ('paused' if status.get('paused') else 'ok') if healthy else 'degraded', 'paused': status.get('paused', False),
+    return {'status': ('paused' if paused else 'ok') if healthy else 'degraded', 'paused': paused,
+            'workerStatus': 'ok' if worker_healthy else 'degraded', 'syncStatus': sync_state,
+            'failedJobs': failed_jobs, 'failedCount': failed_count,
             'heartbeatAgeSeconds': None if age is None else round(age),
             'syncSeconds': status.get('syncSeconds'), 'summary': status.get('summary')}
 
@@ -499,6 +511,24 @@ def review_briefs(domain: Literal['football', 'racing']):
 def football_forecast_index(compact: bool = False):
     from football.football_forecasts import read_index
     return read_index(compact=compact)
+
+
+@app.get('/api/daily-football')
+def daily_football_snapshot():
+    from football.macau_odds import daily_snapshot
+    try:
+        return daily_snapshot()
+    except (OSError, ValueError):
+        raise HTTPException(status_code=503, detail='每日赛事资料暂时未读到。') from None
+
+
+@app.get('/api/market-odds')
+def current_market_odds(league: LeagueId = 'epl'):
+    from football.macau_odds import league_snapshot
+    try:
+        return league_snapshot(league)
+    except (OSError, ValueError):
+        raise HTTPException(status_code=503, detail='本联赛盘口资料暂时未读到。') from None
 
 
 @app.get('/api/daily-football/{ident}/forecast')

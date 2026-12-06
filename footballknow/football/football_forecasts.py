@@ -94,7 +94,7 @@ def quote_for(row, at, reference=None):
     rows = []
     for q in row.get('quotes', []):
         line, prices = q.get('line'), q.get('prices', {})
-        if (not odds_signals.valid_quote(q, at, dt(row['kickoff']))
+        if (not preferred(q) or not odds_signals.valid_quote(q, at, dt(row['kickoff']))
                 or q.get('market') != 'asian-handicap' or q.get('phase') != 'latest'
                 or q.get('inPlay') or not fresh(q.get('fetchedAt'), at, 15)
                 or not dt(q.get('fetchedAt')) < dt(row['kickoff']) or not q.get('source')
@@ -291,10 +291,15 @@ def status(row, at=None, saved=None, tries=None, paused=None, *, detailed_review
             'paused': paused, 'stages': stages}
 
 
+def daily_rows():
+    from .macau_odds import overlay_rows
+    return overlay_rows(load(PUBLIC / 'daily-football.json').get('matches', []))
+
+
 def current_row(ident):
     if not re.fullmatch(r'\d{1,16}', str(ident)):
         raise LookupError('赛事编号格式不正确')
-    row = next((r for r in load(PUBLIC / 'daily-football.json').get('matches', []) if r.get('id') == ident), None)
+    row = next((r for r in daily_rows() if r.get('id') == ident), None)
     if not row:
         raise LookupError('每日赛事尚未收录本场比赛')
     return resolved_result(row)
@@ -335,7 +340,7 @@ def compact_status(value):
 
 def read_index(compact=False):
     catalogues = {}
-    rows = [resolved_result(r, catalogues) for r in load(PUBLIC / 'daily-football.json').get('matches', []) if supported(r)]
+    rows = [resolved_result(r, catalogues) for r in daily_rows() if supported(r)]
     keys = [identity(r) for r in rows]
     reports, attempts = {}, {}
     with connect() as db:
@@ -392,7 +397,7 @@ def generate(row, stage):
             return False
         odds_signals.observe([row], at)
         if not quote_for(row, at):
-            defer(row, stage, '没有可核对的最新亚洲盘，暂不预测')
+            defer(row, stage, '没有可核对的澳门彩票有限公司最新亚洲盘，暂不预测；不替换其他公司盘口')
             return False
         research = research_row(row)
         valid = (research.get('eventId') == row['id'] and dt(research.get('kickoff')) == dt(row['kickoff'])
@@ -450,7 +455,7 @@ def refresh(bootstrap_day=None):
         return {'paused': True, 'generated': 0}
     at = now()
     candidates = []
-    for row in load(PUBLIC / 'daily-football.json').get('matches', []):
+    for row in daily_rows():
         if not pregame(row, at):
             continue
         left = dt(row['kickoff']) - at

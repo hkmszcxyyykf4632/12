@@ -4,13 +4,14 @@ import {competitions,rate} from './prediction-stats-core.mjs';
 import {footballSummary,footballRows,racingRows,poolSummary,footballPaperCell,paperCell} from './prediction-stats.mjs';
 import {loadBriefs} from './review-briefs.mjs';
 import {recommendationVideo} from './recommendation-video.mjs';
+import {recommendationExplanation} from './recommendation-explanation.mjs';
 const time=x=>new Date(x).toLocaleString('zh-CN',{timeZone:'Asia/Hong_Kong',hour12:false});
 function card(c,clips=[]){
  const r=c.receipt,football=c.domain==='football',label=football?`${competitions.find(x=>x[0]===r.league)?.[1]||r.league} · ${r.season} ${r.round}`:`${r.day} · ${r.courseName} 第${r.raceNo}场`;
  const horse=football?null:r.runners.find(h=>h.id===r.pick),line=football&&r.line!=null?r.line*(r.asianSide==='H'?1:-1):null;
  const pick=football?`${r.asianSide==='H'?r.home:r.away} ${line>0?'+':''}${line??'—'} · 比分 ${(r.scoreCandidates?.length?r.scoreCandidates:[r.score]).map(s=>s.join(':')).join(' / ')}`:`首选 ${horse?.number||'—'}号 ${horse?.name||'马名核对中'}`;
  const href=football?(r.matchId?`./?league=${r.league}#/match/${encodeURIComponent(r.matchId)}`:'#/live'):'#/race/'+encodeURIComponent(r.raceId);
- return `<article class="recommendation-card"><div class="recommendation-label">${esc(label)} <span>${({pending:'待赛果',settled:'已结算',void:'作废',excluded:'核对中'})[r.status]}</span></div><h3>${football?esc(r.home+' vs '+r.away):esc(r.courseName+' · 第'+r.raceNo+'场精选')}</h3><p class="recommendation-pick">${esc(pick)}</p>${recommendationVideo(c,clips)}<p class="note">开赛 ${time(c.kickoff)}<br>入选发布 ${time(c.publishedAt)} · ${c.stage==='final'?'确认首发版':football?'初步版':'赛前版'}</p><p>${esc(c.summary?.[0]||'查看原赛前分析了解依据。')}</p><details><summary>入选依据与风险</summary><ul>${c.reasons.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${(c.summary||[]).slice(1).map(s=>`<p>${esc(s)}</p>`).join('')}<p class="note">入选后保持本次方向和版本，后续临场分析可在比赛详情查看。排名是相对筛选，不是胜率承诺。</p></details><a class="editorial-read" href="${href}">赛事与详细分析 ↗</a></article>`;
+ return `<article class="recommendation-card"><div class="recommendation-label">${esc(label)} <span>${({pending:'待赛果',settled:'已结算',void:'作废',excluded:'核对中'})[r.status]}</span></div><h3>${football?esc(r.home+' vs '+r.away):esc(r.courseName+' · 第'+r.raceNo+'场精选')}</h3><p class="recommendation-pick">${esc(pick)}</p>${recommendationVideo(c,clips)}<p class="note">开赛 ${time(c.kickoff)}<br>入选发布 ${time(c.publishedAt)} · ${c.stage==='final'?'确认首发版':football?'初步版':'赛前版'}</p><p>${esc(c.summary?.[0]||'查看原赛前分析了解依据。')}</p>${recommendationExplanation(c)}<a class="editorial-read" href="${href}">赛事与详细分析 ↗</a></article>`;
 }
 export async function paintRecommendationPreview(target){
  if(!target)return;

@@ -42,9 +42,9 @@ export function evidenceReviewHtml(report,{compact=false,disclosurePrefix='revie
     :section(title,body);
   const card=(title,body,badge='')=>`<article class="er-card"><div class="er-card-heading"><h4>${esc(title)}</h4>${badge}</div>${body}</article>`;
   const badge=(text,tone='neutral')=>`<span class="er-badge er-${tone}">${esc(text)}</span>`;
-  const status=report.analysisStatus==='ready'?(report.engine==='local-evidence-1'?'已核对结果与过程':'已整理详细复盘'):report.analysisStatus==='limited'?'证据不足，详细原因分析尚未完成':'详细原因分析尚未完成';
-  let html=`<div class="evidence-review" aria-label="详细复盘"><header class="er-header"><h2>事实、判断与改进</h2>${badge(status,report.analysisStatus==='ready'?'neutral':'pending')}</header>`;
-  html+=`<div class="er-summary">${list(report.summary).map(text=>`<p>${prose(text)}</p>`).join('')}</div>`;
+  const status=report.analysisStatus==='ready'?(report.engine==='local-evidence-1'?'已整理赛况，原因仍需核实':'已整理详细复盘'):report.analysisStatus==='limited'?'证据不足，详细原因分析尚未完成':'详细原因分析尚未完成';
+  let html=`<div class="evidence-review" aria-label="详细复盘"><header class="er-header"><h2>本场复盘</h2>${badge(status,report.analysisStatus==='ready'?'neutral':'pending')}</header>`;
+  html+=`<div class="er-summary">${list(report.reading?.sections).length?report.reading.sections.map(item=>`<p><strong>${esc(item.title)}：</strong>${prose(item.text)}</p>`).join(''):list(report.summary).map(text=>`<p>${prose(text)}</p>`).join('')}</div>`;
   if(report.generatedAt)html+=`<p class="er-meta">复盘整理时间：${esc(stamp(report.generatedAt))}</p>`;
   const timeline=list(dossier.timeline);
   html+=disclosure('timeline','实际发生了什么',timeline.length?`<ol class="er-timeline">${timeline.map(event=>`<li><span class="er-time">${esc(stamp(event.time)||'时间未提供')}</span><div><p>${esc(event.text)}</p>${citations(event.evidenceIds)}</div></li>`).join('')}</ol>`:'<p class="er-muted">目前没有可核对的事件时间线。</p>');
@@ -54,7 +54,7 @@ export function evidenceReviewHtml(report,{compact=false,disclosurePrefix='revie
     const audit=audits.get(claim.id),verdict=verdicts[audit?.verdict]?audit.verdict:'unresolved';
     return card(`原判断 ${index+1}`,`<blockquote>${esc(claim.text)}</blockquote><p>${prose(audit?.explanation||'原判断已保留，详细核对尚未完成。')}</p>${citations(audit?.evidenceIds)}`,badge(verdicts[verdict],verdict));
   }).join('')}</div>`:`<p class="er-muted">${dossier.original?'原记录没有保存可逐条核对的分析原文。':'没有保存的原预测；这里只整理事实，不补写当时的判断或声称漏看了什么。'}</p>`);
-  html+=section('关键转折与可能原因',list(report.drivers).length?`<div class="er-stack">${report.drivers.map(driver=>card(driver.title,`<p>${prose(driver.explanation)}</p>${citations(driver.evidenceIds)}`,badge(driver.kind==='observed'?'已核实事实':'可能解释',driver.kind==='observed'?'neutral':'pending'))).join('')}</div>`:'<p class="er-muted">目前尚无足够证据形成详细原因分析。</p>');
+  html+=disclosure('drivers','关键转折与可能原因',list(report.drivers).length?`<div class="er-stack">${report.drivers.map(driver=>card(driver.title,`<p>${prose(driver.explanation)}</p>${citations(driver.evidenceIds)}`,badge(driver.kind==='observed'?'已核实事实':'可能解释',driver.kind==='observed'?'neutral':'pending'))).join('')}</div>`:'<p class="er-muted">目前尚无足够证据形成详细原因分析。</p>');
   html+=disclosure('market',dossier.domain==='stocks'?'价格与市场对照':'盘口与赔率研究',list(report.marketReview).length?`<div class="er-stack">${report.marketReview.map(item=>card(item.title,`<p>${prose(item.explanation)}</p>${citations(item.evidenceIds)}`)).join('')}</div>`:'<p class="er-muted">目前没有足够的可比记录形成市场变化研究，具体缺项见下方。</p>');
   const lessons=list(report.lessons).filter(lesson=>lesson.category!=='method'||claims.length);
   html+=disclosure('lessons','下次怎样检验改进',`<p class="er-policy">改进建议均为待验证的候选检查项，需要用后续样本检验；不能因一次结果就认定有效，也不改写原预测。</p>${lessons.length?`<div class="er-stack">${lessons.map(lesson=>{

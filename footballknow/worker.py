@@ -32,6 +32,7 @@ JOBS: list[tuple[str, str, str]] = [
     ('recommendations', 'sync_recommendations.py', 'lineups'),
     ('football-rounds', 'sync_football_rounds.py', 'scores'),
     ('football-forecasts', 'sync_football_forecasts.py', 'lineups'),
+    ('macau-odds', 'sync_macau_odds.py', 'odds'),
     ('daily-football', 'sync_daily_football.py', 'scores'),
     ('daily-research', 'sync_match_research.py', 'lineups'),
     ('stock-forecasts', 'sync_stock_forecasts.py', 'finance'),
@@ -113,7 +114,7 @@ def job_table(environ: dict[str, str] | None = None) -> dict[str, Job]:
                 for name, _, group in JOBS}
     defaults.update({**{f'{league}-profiles': 86400 for league in LEAGUES},
                 **{name: 900 for name in ['live', *[f'{league}-live' for league in LEAGUES if league != 'epl']]},
-                'odds-official-checks': 86400,
+                'odds-official-checks': 86400, 'macau-odds': 120,
                 'finance-backfill': 300, 'racing-research': 300, 'evidence-reviews': 300,
                 'stock-forecasts': 120, 'racing-forecasts': 300, 'football-rounds': 300, 'recommendations': 120,
                 'daily-research': 300, 'finance-cn': 300, 'finance-us': 300, 'finance-volume': 300,
@@ -239,7 +240,7 @@ def stop_worker(signum: int, frame: object) -> None:
     STOP.set()
 
 
-PRIORITY_JOBS = {'daily-football', 'football-forecasts'}
+PRIORITY_JOBS = {'macau-odds', 'daily-football', 'football-forecasts'}
 
 
 def restore_schedule(jobs, previous, clock, stamp):
@@ -271,14 +272,11 @@ def dispatch_forecast(jobs, executor, clock, stamp):
         return False
     if max_workers() == 1 and any(other.future is not None for name, other in jobs.items() if name not in PRIORITY_JOBS):
         return False
-    due = [name for name in ('daily-football', 'football-forecasts') if clock >= jobs[name].due]
+    due = [name for name in ('macau-odds', 'daily-football', 'football-forecasts') if clock >= jobs[name].due]
     if not due:
         return False
-    if len(due) == 2:
-        daily, forecast = jobs['daily-football'], jobs['football-forecasts']
-        name = 'daily-football' if daily.status.lastAttempt is None or daily.started <= forecast.started else 'football-forecasts'
-    else:
-        name = due[0]
+    # Rotate the dedicated lane so a failing score source cannot starve odds or forecasts.
+    name = min(due, key=lambda n: (jobs[n].status.lastAttempt is not None, jobs[n].started))
     job = jobs[name]
     job.status.running = True
     job.status.lastAttempt = stamp.isoformat()

@@ -187,6 +187,9 @@ def refresh_odds(league):
             else:
                 # A successfully retrieved empty market is not an unchanged live quote.
                 quotes.pop(match_id, None)
+    from .macau_odds import overlay_rows
+    official = overlay_rows([{**m, 'league': league, 'quotes': markets.get(m['id'], [])} for m in matches])
+    markets.update({m['id']: m.get('quotes', []) for m in official})
     known = {m['id'] for m in matches}
     markets = {key: rows for key, rows in markets.items() if key in known and rows}
     recent_market = (datetime.now(timezone.utc) - timedelta(days=30)).date().isoformat()

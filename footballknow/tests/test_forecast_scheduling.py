@@ -80,6 +80,7 @@ def test_final_failure_retries_once_per_minute_and_claim_still_locks(sandbox, mo
 
 def test_dedicated_forecast_runs_while_shared_worker_is_occupied(monkeypatch):
     jobs = worker.job_table({})
+    jobs['macau-odds'].due = 1000
     jobs['daily-football'].due = 10
     release = Event()
     monkeypatch.setattr(worker, 'run_job', lambda *args: 'forecast checked')
@@ -100,6 +101,7 @@ def test_dedicated_forecast_runs_while_shared_worker_is_occupied(monkeypatch):
 
 def test_forecast_lane_respects_pause_and_due_time(monkeypatch):
     jobs = worker.job_table({})
+    jobs['macau-odds'].due = 1000
     monkeypatch.setattr(worker, 'PAUSED', Event())
     monkeypatch.setattr(worker, 'STOP', Event())
     with ThreadPoolExecutor(max_workers=1) as dedicated:
@@ -113,6 +115,7 @@ def test_forecast_lane_respects_pause_and_due_time(monkeypatch):
 
 def test_single_worker_budget_does_not_start_forecast_while_another_job_runs(monkeypatch):
     jobs = worker.job_table({})
+    jobs['macau-odds'].due = 1000
     monkeypatch.setattr(worker, 'max_workers', lambda: 1)
     monkeypatch.setattr(worker, 'PAUSED', Event())
     monkeypatch.setattr(worker, 'STOP', Event())
@@ -145,6 +148,7 @@ def test_forecast_scope_is_four_leagues_and_champions_league(sandbox, monkeypatc
 
 def test_priority_lane_refreshes_daily_before_forecast_even_after_daily_failure(monkeypatch):
     jobs = worker.job_table({})
+    jobs['macau-odds'].due = 1000
     monkeypatch.setattr(worker, 'max_workers', lambda: 2)
     monkeypatch.setattr(worker, 'PAUSED', Event())
     monkeypatch.setattr(worker, 'STOP', Event())
@@ -180,3 +184,19 @@ def test_champions_league_result_uses_ucl_catalogue(monkeypatch):
     result = ff.resolved_result(row)
     assert seen == ['ucl']
     assert result['state'] == 'finished'
+
+
+def test_official_odds_uses_dedicated_lane_before_slow_catalogues(monkeypatch):
+    jobs = worker.job_table({})
+    monkeypatch.setattr(worker, 'PAUSED', Event())
+    monkeypatch.setattr(worker, 'STOP', Event())
+    monkeypatch.setattr(worker, 'max_workers', lambda: 2)
+    monkeypatch.setattr(worker, 'run_job', lambda script: script)
+    jobs['names'].future = Future()
+    with ThreadPoolExecutor(max_workers=1) as dedicated:
+        for clock, name, script in [(1, 'macau-odds', 'sync_macau_odds.py'),
+                                    (2, 'daily-football', 'sync_daily_football.py'),
+                                    (3, 'football-forecasts', 'sync_football_forecasts.py')]:
+            assert worker.dispatch_forecast(jobs, dedicated, clock, AT)
+            assert jobs[name].future.result(timeout=1) == script
+            worker.settle(jobs[name], name, clock, AT)

@@ -17,7 +17,7 @@ def fixture(hours=1):
             'teams': {s: {'id': str(i), 'label': s, 'name': s, 'goals': None} for i, s in enumerate(['home', 'away'], 1)},
             'updatedAt': AT.isoformat(), 'source': 'https://example.test/match',
             'quotes': [{'market': 'asian-handicap', 'phase': 'latest', 'inPlay': False, 'line': -.75,
-                        'prices': {'H': 1.9, 'A': 1.95}, 'provider': 'Example', 'fetchedAt': AT.isoformat(), 'source': 'https://example.test/odds'}]}
+                        'prices': {'H': 1.9, 'A': 1.95}, 'provider': '澳门彩票有限公司', 'fetchedAt': AT.isoformat(), 'source': 'https://example.test/odds'}]}
 
 
 def research(row, confirmed=True):

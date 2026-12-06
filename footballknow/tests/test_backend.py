@@ -179,6 +179,35 @@ def test_admin_sync_switch_requires_login_and_remembers_state(client):
     assert client.put('/api/sync/control', json={'enabled': True}).json()['enabled'] is True
 
 
+@pytest.mark.parametrize('declared_failed', [0, 18])
+def test_health_does_not_hide_failed_jobs_behind_fresh_heartbeat(client, monkeypatch, declared_failed):
+    snapshot = {'running': True, 'heartbeat': datetime.now(timezone.utc).isoformat(),
+                'summary': {'total': 82, 'failed': declared_failed},
+                'jobs': {'daily-football': {'ok': False}, 'finance-quotes': {'ok': True}}}
+    monkeypatch.setattr(server, 'sync_status', lambda: snapshot)
+    response = client.get('/api/health')
+    assert response.status_code == 503
+    result = response.json()
+    assert result['workerStatus'] == 'ok' and result['syncStatus'] == 'failed'
+    assert result['failedJobs'] == ['daily-football']
+    assert result['failedCount'] == max(1, declared_failed)
+    snapshot['jobs']['daily-football']['ok'] = True
+    snapshot['summary']['failed'] = 0
+    assert client.get('/api/health').status_code == 200
+
+
+def test_health_distinguishes_intentional_pause_and_invalid_clock(client, monkeypatch):
+    snapshot = {'running': True, 'paused': True, 'heartbeat': datetime.now(timezone.utc).isoformat(),
+                'summary': {'failed': 1}, 'jobs': {'daily-football': {'ok': False}}}
+    monkeypatch.setattr(server, 'sync_status', lambda: snapshot)
+    result = client.get('/api/health')
+    assert result.status_code == 200 and result.json()['status'] == 'paused'
+    assert result.json()['failedCount'] == 1
+    for stamp in ('invalid', '2099-01-01T00:00:00+00:00', '2026-01-01T00:00:00', None):
+        snapshot['heartbeat'] = stamp
+        assert client.get('/api/health').status_code == 503
+
+
 def test_paused_match_does_not_trigger_network(client, monkeypatch):
     sign_in(client)
     client.put('/api/sync/control', json={'enabled': False})

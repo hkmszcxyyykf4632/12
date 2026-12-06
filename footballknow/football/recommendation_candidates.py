@@ -14,6 +14,8 @@ from .football_statistics import read_statistics as football_statistics
 from .racing_statistics import read_statistics as racing_statistics
 from .motivation import dt
 from .racing_analysis import market_snapshot
+from .odds_reference import preferred
+from .recommendation_explanation import explain
 
 
 class Candidate(BaseModel):
@@ -58,6 +60,9 @@ def football_candidates(at: datetime) -> list[Candidate]:
         report = json.loads(saved['content'])
         if report.get('model') != 'fengyi-odds-change-v1' or not report.get('oddsSignal'):
             continue
+        signal = report['oddsSignal']
+        if not all(preferred(q) for q in (report.get('quote', {}), signal.get('before', {}), signal.get('after', {}))):
+            continue
         base = report.get('baseline', {})
         samples = base.get('samples', {})
         count = min(samples.get('home', 0), samples.get('away', 0))
@@ -77,7 +82,8 @@ def football_candidates(at: datetime) -> list[Candidate]:
         signal = report['oddsSignal']
         strength = min(20, abs(signal.get('lineChange', 0)) * 10 + max((signal.get('weightChangesPP') or {'x': 0}).values()))
         priority = strength + (10 if abs(r.line) <= .5 else 0) + min(count, 10) * 2 + 20 * confirmed + 25 * edge + 5 * same
-        reasons = [f'双方至少{count}场赛前往绩可核对', '已核对同来源赔率变化，半球以内优先研究', '正式首发已核对' if confirmed else '首发尚未确认，保留阵容变化风险', '比分与统计基线一致' if same else '比分含模型调整，需结合原文依据']
+        explanation = explain(report, r.model_dump(mode='json'))
+        reasons = [item['text'] for item in explanation['sections']] if explanation else list(report.get('summary', []))
         candidate = Candidate(domain='football', group=f'{r.league}|{r.season}|{r.round}', event=r.eventId,
             identity=r.identity, stage=r.stage, issuedAt=r.issuedAt, kickoff=r.kickoff,
             priority=round(priority, 4), reasons=reasons, summary=report.get('summary', []), receipt=r.model_dump(mode='json'))

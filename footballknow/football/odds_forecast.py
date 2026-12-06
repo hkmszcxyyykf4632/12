@@ -4,6 +4,7 @@ from datetime import timedelta
 
 from .odds_signals import LABELS, VERSION, profit, valid_quote
 from .motivation import dt
+from .odds_reference import preferred
 
 
 def describe(change):
@@ -23,6 +24,8 @@ def build(snapshot):
     change = signal['primary']
     if not signal['eligible'] or not change or not quote:
         raise ValueError('A verified change and a current Asian quote are required')
+    if not all(preferred(q) for q in (quote, change['before'], change['after'])):
+        raise ValueError('Only Macau bookmaker observations may generate a new forecast')
     hrate, arate = base['expectedGoals']
     grid = [([h, a], math.exp(-hrate-arate) * hrate**h * arate**a / math.factorial(h) / math.factorial(a))
             for h in range(13) for a in range(13)]
