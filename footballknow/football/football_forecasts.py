@@ -294,7 +294,9 @@ def status(row, at=None, saved=None, tries=None, paused=None, *, detailed_review
 
 def daily_rows():
     from .macau_odds import overlay_rows
-    return overlay_rows(load(PUBLIC / 'daily-football.json').get('matches', []))
+    from .live_score_feed import overlay
+    rows = load(PUBLIC / 'daily-football.json').get('matches', [])
+    return overlay_rows(overlay(rows, load(PUBLIC / 'live-score-updates.json')))
 
 
 def current_row(ident):

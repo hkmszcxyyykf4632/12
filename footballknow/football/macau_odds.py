@@ -260,8 +260,12 @@ def refresh(fetcher=request, at=None):
 
 
 def daily_snapshot(at=None):
+    from . import live_score_feed
     value = read_json(PUBLIC / 'daily-football.json')
-    return {**value, 'matches': overlay_rows(value.get('matches', []), at=at)}
+    scores = live_score_feed.load(PUBLIC / 'live-score-updates.json')
+    rows = live_score_feed.overlay(value.get('matches', []), scores)
+    return {**value, 'scoreFeedCheckedAt': scores.get('checkedAt'),
+            'matches': overlay_rows(rows, at=at)}
 
 
 def league_snapshot(league, at=None):

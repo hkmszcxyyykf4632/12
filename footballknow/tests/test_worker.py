@@ -6,7 +6,8 @@ import worker
 
 def test_live_data_is_frequent_and_profile_work_is_bounded():
     jobs = worker.job_table({})
-    assert len(jobs) == 84
+    assert len(jobs) == 85
+    assert jobs['live-score-feed'].status.intervalSeconds == 45
     assert jobs['macau-odds'].status.intervalSeconds == 120
     assert jobs['hkjc-football-odds'].status.intervalSeconds == 180
     assert jobs['football-rounds'].status.intervalSeconds == 300
@@ -30,7 +31,7 @@ def test_live_data_is_frequent_and_profile_work_is_bounded():
     assert jobs['racing-horses'].status.intervalSeconds == 600
     assert jobs['finance-catalogue'].status.intervalSeconds == 86400
     assert jobs['finance-evaluation'].status.intervalSeconds == 120
-    assert {job.status.intervalSeconds for job in jobs.values()} == {60, 120, 180, 300, 600, 900, 1800, 3600, 21600, 86400}
+    assert {job.status.intervalSeconds for job in jobs.values()} == {45, 60, 120, 180, 300, 600, 900, 1800, 3600, 21600, 86400}
     assert {job.status.group for job in jobs.values()} == {'scores', 'catalogue', 'history', 'names', 'rankings', 'lineups', 'odds', 'news', 'profiles', 'finance', 'racing'}
 
 

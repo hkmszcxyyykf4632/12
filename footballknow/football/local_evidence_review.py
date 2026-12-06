@@ -185,26 +185,15 @@ def market_process(d, result, outcome):
 
 
 def racing_process(d, result):
-    original = d.get('original') or {}
-    picked = next((e for e in d.get('raceContext', {}).get('entries', []) if e['id'] == original.get('pick')), None)
-    if picked:
-        result['summary'].append(f"原首选 {picked.get('number')}号{picked['name']}；正式名次 {picked.get('place') or '未核实'}。独赢与位置、组合投注分别评估，不以每场中一匹代替每注命中率。")
-    running = [f for f in d['facts'] if f['category'] == 'running']
-    splits = [f for f in d['facts'] if f['category'] == 'sectionals']
-    preferred = [f for f in running + splits if picked and picked['name'] in f['text']]
-    if preferred:
-        driver(result, '首选马实际跑法与分段', join_facts(preferred), preferred)
-    if running:
-        driver(result, '沿途走位与最终名次', join_facts(running[:6]) + '。走位变化只说明名次推进或后退；没有每段距离及时间，不能据此认定步速过快或留后有利。', running[:6])
-    if splits:
-        driver(result, '本场实录分段', join_facts(splits[:5]) + '。比较只限这场已核对的途程和分段，跨距离分段秒数不直接比较。', splits[:5])
-    evidence = preferred or splits[:2] or running[:2]
-    if evidence:
-        lesson(result, '核对预期跑法是否实现', '实际走位与分段已经留档；受阻、伤患和骑师决策仍需竞赛董事报告或录像支持。没有当时保存的预期步速，不能事后声称已经考虑过。',
-               '逐匹对照赛前预计位置、出闸后位置、最后两段与头马距离；按班次、场地和步速分组验证，再讨论训练或跑法权重。', evidence)
-    equipment = [f for f in d['facts'] if f['category'] == 'equipment']
-    if equipment:
-        driver(result, '装备记录', join_facts(equipment[:4]), equipment[:4])
+    from .racing_commentary import race_reading
+    notes = race_reading(d)['sections']
+    facts = {f['id']: f for f in d['facts']}
+    for note in notes:
+        evidence = [facts[i] for i in note.get('evidenceIds', []) if i in facts]
+        if len(result['summary']) < 3:
+            result['summary'].append(note['title'] + '：' + note['text'])
+        if any(f['category'] != 'result' for f in evidence):
+            driver(result, note['title'], note['text'], evidence)
 
 
 def stock_process(d, result):
@@ -246,6 +235,8 @@ def generate(dossier):
     elif domain == 'stocks':
         stock_process(dossier, result)
     audit_targets(dossier, result, outcome)
+    if domain == 'racing':
+        return result
     market_process(dossier, result, outcome)
     # Attributed supplements still appear even if no specialized context exists.
     if not result['drivers']:

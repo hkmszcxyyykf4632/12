@@ -6,6 +6,9 @@ def digest(dossier):
     domain = dossier.get('domain')
     if domain not in ('football', 'racing'):
         return None
+    if domain == 'racing':
+        from .racing_commentary import race_reading
+        return race_reading(dossier)
     facts = dossier.get('facts', [])
     original = dossier.get('original') or {}
     sections = []
@@ -56,19 +59,4 @@ def digest(dossier):
         next_step = ('已记录换人；还需核对换下和换上球员的职责、换人时比分，以及之后机会出在哪一侧，才能判断调整影响。' if subs else
                      '先补齐首发、进球和换人记录，再检查原来预计的进攻与防守是否实现；不能直接把失利归因于阵容或意外。')
         sections.append({'title': '下次要补查什么', 'text': next_step})
-    else:
-        entries = (dossier.get('raceContext') or {}).get('entries', [])
-        pick = next((e for e in entries if e.get('id') == original.get('pick')), None)
-        name = pick.get('name', '原首选马') if pick else '原首选马'
-        text = '原首选或正式名次尚未核实，不能判定独赢命中。'
-        if pick and pick.get('withdrawn'):
-            text = f'{name}退出，不计独赢失败。'
-        elif pick and type(pick.get('place')) is int:
-            text = f"原首选{pick.get('number', '')}号{name}，跑第{pick['place']}名；独赢{'命中' if pick['place'] == 1 else '未命中'}。位置、连赢、位置连赢另按每注结算。"
-        sections.append({'title': '原判断与结果', 'text': text})
-        running = [f for f in facts if f.get('category') in ('running', 'sectionals') and pick and name in f.get('text', '')]
-        process = bool(running)
-        sections.append({'title': '实际怎样跑', 'text': '；'.join(f['text'] for f in running) if running else f'尚缺{name}可核对的沿途位置或分段时间，不能只凭名次断定状态差。'})
-        sections.append({'title': '比赛过程能说明什么', 'text': '走位和分段能定位领先、落后或追近的阶段；受阻、走外叠、步速和途程如何影响表现，还要对应竞赛报告或回放核实。' if running else '目前还没有查清，不能只凭最终名次解释整场表现。'})
-        sections.append({'title': '下次要补查什么', 'text': f'对照{name}赛前预计跑法、出闸、沿途位置和末段，再查竞赛报告；区分意外受阻与全程顺利仍力弱，后续再验证。'})
     return {'version': 'plain-review-v1', 'processAvailable': process, 'causesVerified': False, 'sections': sections}

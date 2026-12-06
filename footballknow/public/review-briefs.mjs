@@ -6,8 +6,13 @@ export async function loadBriefs(domain){
  const promise=api('/api/review-briefs/'+domain,{timeout:30000}).then(x=>x.records);
  cache.set(domain,{at:Date.now(),promise});try{return await promise;}catch(e){cache.delete(domain);throw e;}
 }
-export function briefHtml(brief,url){
+export function briefHtml(brief,url,horseId){
  if(!brief)return '<span class="note">尚无已完成复盘</span>';
+ if(horseId){
+   const comment=brief.horseComments?.[horseId];
+   if(!comment)return '<span class="note">本匹没有独立复盘短评</span>';
+   return `<div class="review-brief"><p>${escape(comment)}</p><a href="${escape(url)}">打开本场复盘 →</a></div>`;
+ }
  const text=brief.finding||brief.summary,short=text.length>115?text.slice(0,115)+'…':text;
  const kind=({method:'方法检查',unexpected:'赛中意外',unresolved:'原因待验证'})[brief.category]||'过程观察';
  const sources=(brief.sources||[]).filter(s=>/^https?:\/\//.test(s.url));
@@ -15,6 +20,6 @@ export function briefHtml(brief,url){
 }
 export async function hydrateBriefs(root,domain){
  const nodes=[...root.querySelectorAll('[data-review-identity]')].filter(n=>domain==='football'?n.dataset.reviewIdentity.includes(':'):!n.dataset.reviewIdentity.includes(':'));if(!nodes.length)return;
- try{const briefs=await loadBriefs(domain);for(const node of nodes){if(!node.isConnected)continue;const brief=briefs.find(b=>b.identity===node.dataset.reviewIdentity);node.innerHTML=briefHtml(brief,node.dataset.reviewUrl);}}
+ try{const briefs=await loadBriefs(domain);for(const node of nodes){if(!node.isConnected)continue;const brief=briefs.find(b=>b.identity===node.dataset.reviewIdentity);node.innerHTML=briefHtml(brief,node.dataset.reviewUrl,node.dataset.reviewHorse);}}
  catch{for(const node of nodes)if(node.isConnected)node.textContent='复盘读取暂未完成';}
 }

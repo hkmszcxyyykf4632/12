@@ -281,6 +281,8 @@ def refresh_daily(at=None, fetcher=fetch_day):
                 errors.append({'day': day, 'message': '来源暂时不可用，保留最近成功资料'})
     from .macau_odds import overlay_rows
     ordered = overlay_rows(sorted(rows.values(), key=lambda row: (row['kickoff'], row['id'])), at=at)
+    from .live_score_feed import overlay
+    ordered = overlay(ordered, load(PUBLIC / 'live-score-updates.json'))
     from .football_rounds import read_entries, recover_daily_results
     recovered = recover_daily_results(ordered, read_entries(PUBLIC / 'football-rounds.json'))
     for row in ordered:

@@ -46,14 +46,16 @@ def test_racing_withdrawal_keeps_return_separate_from_loss():
     assert '独赢未命中' not in prose
 
 
-def test_running_evidence_is_specific_to_selected_horse_and_keeps_all_rows():
+def test_running_evidence_is_specific_to_selected_horse_and_leaves_raw_records_in_dossier():
     d = {'domain': 'racing', 'original': {'pick': 'one'},
-         'raceContext': {'entries': [{'id': 'one', 'name': '测试马', 'number': 1, 'place': 3}]},
+         'raceContext': {'entries': [{'id': 'one', 'name': '测试马', 'number': 1,
+                                       'place': 3, 'running': '7 8 6 3'}]},
          'facts': [{'category': 'running', 'text': f'测试马第{i}段位置'} for i in range(1, 5)] +
                   [{'category': 'running', 'text': '另一匹马出闸受阻'}]}
     result = digest(d)
     assert result['processAvailable'] is True
-    assert '第4段位置' in str(result['sections'])
+    assert '追前3位' in str(result['sections'])
+    assert '第4段位置' not in str(result['sections']) and len(d['facts']) == 5
     assert '另一匹马' not in str(result['sections'])
     assert result['causesVerified'] is False
 

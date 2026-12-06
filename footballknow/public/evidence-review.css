@@ -38,3 +38,5 @@
 .er-disclosure>summary:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:var(--radius-sm)}
 .er-disclosure-body{padding:4px 0 12px}
 .er-disclosure-body>:first-child{margin-top:0}.er-disclosure-body>:last-child{margin-bottom:0}
+
+.er-race{margin:0}.er-race-note{margin:12px 0}.er-race-note h4,.er-race-note p{margin:0}.er-race-note p{max-width:68ch}.er-race .er-evidence{margin-top:12px}

@@ -36,6 +36,17 @@ export function evidenceReviewHtml(report,{compact=false,disclosurePrefix='revie
     const index=sourceIndex.get(id);
     return `<a data-evidence-anchor href="#${base}-source-${index+1}">${esc(sources[index].title||'资料来源')}</a>`;
   }).join(' · ');
+  if(dossier.domain==='racing' && report.reading?.version==='racing-comments-v2'){
+    const sections=list(report.reading.sections);
+    const relevant=new Set(sections.flatMap(item=>list(item.evidenceIds)));
+    const notes=sections.map(item=>`<article class="er-race-note"><h4>${esc(item.title)}</h4><p>${prose(item.text)}</p></article>`).join('');
+    const records=facts.filter(f=>relevant.has(f.id)).map(f=>`<li>${esc(f.text)}</li>`).join('');
+    const links=sources.filter(src=>facts.some(f=>relevant.has(f.id)&&list(f.sourceIds).includes(src.id))).map(src=>{
+      const href=safeHref(src.url);
+      return href?`<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(src.title)} ↗</a>`:esc(src.title);
+    }).join(' · ');
+    return `<section class="evidence-review er-race" aria-label="赛后评语"><h3>赛后评语</h3>${notes}${records||links?`<details class="er-evidence"><summary>查看评语依据</summary><ol>${records}</ol>${links}</details>`:''}</section>`;
+  }
   const section=(title,body,cls='')=>`<section class="er-section ${cls}"><h3>${title}</h3>${body}</section>`;
   const disclosure=(key,title,body)=>compact
     ?`<details class="er-section er-disclosure" data-disclosure="${esc(disclosurePrefix)}-${key}"><summary>${title}</summary><div class="er-disclosure-body">${body}</div></details>`

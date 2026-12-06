@@ -34,6 +34,7 @@ JOBS: list[tuple[str, str, str]] = [
     ('football-forecasts', 'sync_football_forecasts.py', 'lineups'),
     ('macau-odds', 'sync_macau_odds.py', 'odds'),
     ('hkjc-football-odds', 'sync_hkjc_football_odds.py', 'odds'),
+    ('live-score-feed', 'sync_live_score_feed.py', 'scores'),
     ('daily-football', 'sync_daily_football.py', 'scores'),
     ('daily-research', 'sync_match_research.py', 'lineups'),
     ('stock-forecasts', 'sync_stock_forecasts.py', 'finance'),
@@ -115,7 +116,7 @@ def job_table(environ: dict[str, str] | None = None) -> dict[str, Job]:
                 for name, _, group in JOBS}
     defaults.update({**{f'{league}-profiles': 86400 for league in LEAGUES},
                 **{name: 900 for name in ['live', *[f'{league}-live' for league in LEAGUES if league != 'epl']]},
-                'odds-official-checks': 86400, 'macau-odds': 120, 'hkjc-football-odds': 180,
+                'live-score-feed': 45, 'odds-official-checks': 86400, 'macau-odds': 120, 'hkjc-football-odds': 180,
                 'finance-backfill': 300, 'racing-research': 300, 'evidence-reviews': 300,
                 'stock-forecasts': 120, 'racing-forecasts': 300, 'football-rounds': 300, 'recommendations': 120,
                 'daily-research': 300, 'finance-cn': 300, 'finance-us': 300, 'finance-volume': 300,
@@ -221,7 +222,7 @@ def settle(job: Job, name: str, clock: float, stamp: datetime) -> None:
     status.lastDurationMs = round((clock - job.started) * 1000)
     job.future = None
     delay = retry_delay(status.intervalSeconds, status.consecutiveFailures)
-    if name == 'football-forecasts':
+    if name in {'football-forecasts', 'live-score-feed'}:
         delay = status.intervalSeconds
     job.due = max(clock, job.started + delay)
     status.nextAttempt = (stamp + timedelta(seconds=job.due - clock)).isoformat()
@@ -241,7 +242,7 @@ def stop_worker(signum: int, frame: object) -> None:
     STOP.set()
 
 
-PRIORITY_JOBS = ('macau-odds', 'hkjc-football-odds', 'daily-football', 'football-forecasts')
+PRIORITY_JOBS = ('live-score-feed', 'macau-odds', 'hkjc-football-odds', 'daily-football', 'football-forecasts')
 
 
 def restore_schedule(jobs, previous, clock, stamp):

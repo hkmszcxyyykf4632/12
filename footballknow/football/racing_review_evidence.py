@@ -76,6 +76,7 @@ def build_dossier(race, original):
 
     d['raceContext'] = {'entries': [], 'distance': race.get('distance')}
     by_id = {e['id']: e for e in entries}
+    runner_context = {}
     for entry in entries:
         name = f"{entry.get('number', '')}号 {entry['name']}（{entry['id'].rsplit('_', 1)[-1]}）"
         parts = [f"{name}：{'退出' if entry.get('withdrawn') else '名次 ' + str(entry.get('position') or entry.get('place') or '未记录')}"]
@@ -89,10 +90,14 @@ def build_dossier(race, original):
                 parts.append(f"{label} {person['name']}")
         fact = add_fact(d, '；'.join(parts) + '。', [result_source], category='result', time=event_time, before_event=False)
         d['timeline'].append({'time': event_time, 'text': '；'.join(parts) + '。', 'evidenceIds': [fact]})
-        d['raceContext']['entries'].append({**{k: entry.get(k) for k in ('id', 'name', 'number', 'place', 'withdrawn')}, 'evidenceIds': [fact]})
+        runner = {k: entry.get(k) for k in ('id', 'name', 'number', 'place', 'withdrawn', 'running', 'margin')}
+        runner['evidenceIds'] = [fact]
+        runner_context[entry['id']] = runner
+        d['raceContext']['entries'].append(runner)
         if entry.get('running'):
-            add_fact(d, f"{name}：沿途走位 {entry['running']}；最终名次 {entry.get('position') or entry.get('place') or '未记录'}。",
+            run_fact = add_fact(d, f"{name}：沿途走位 {entry['running']}；最终名次 {entry.get('position') or entry.get('place') or '未记录'}。",
                      [result_source], category='running', time=event_time, before_event=False)
+            runner['evidenceIds'].append(run_fact)
         if positive(entry.get('winOdds')):
             add_fact(d, f"{name}：正式赛果所列独赢赔率 {entry['winOdds']}；这是赛后结果记录。",
                      [result_source], category='odds', time=event_time, before_event=False)
@@ -111,6 +116,9 @@ def build_dossier(race, original):
                                            f"{entry['name']}本场往绩记录", cached.get('updatedAt'))
                 fact = add_fact(d, name + '：本场往绩记录；' + '；'.join(supplements) + '。',
                                 [record_source], category='result', time=event_time, before_event=False)
+                if not runner.get('running') and record.get('running'):
+                    runner['running'] = record['running']
+                    runner['evidenceIds'].append(fact)
                 d['timeline'].append({'time': event_time, 'text': name + '；' + '；'.join(supplements), 'evidenceIds': [fact]})
         equipment = entry.get('equipment')
         source = result_source
@@ -147,8 +155,14 @@ def build_dossier(race, original):
                 if split.get('position') is not None:
                     value += f"（走位 {split['position']}）"
                 values.append(value)
-            add_fact(d, f"{name}：本场 {race['distance']}米实录；" + '；'.join(values) + '。',
+            split_fact = add_fact(d, f"{name}：本场 {race['distance']}米实录；" + '；'.join(values) + '。',
                      [section_source], category='sectionals', time=event_time, before_event=False)
+            runner = runner_context[row['horseId']]
+            runner['lastSplit'] = {k: splits[-1][k] for k in ('metres', 'seconds')}
+            runner['evidenceIds'].append(split_fact)
+            runner['splitEvidenceIds'] = [split_fact]
+            if not runner.get('running') and all(type(v.get('position')) is int for v in splits):
+                runner['running'] = [v['position'] for v in splits]
             available += 1
     runners = sum(not e.get('withdrawn') for e in entries)
     d['overview'].append(f'经身份、名次及距离核对的本场分段覆盖 {available}/{runners} 匹实际出赛马。')

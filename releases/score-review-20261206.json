@@ -1,0 +1,112 @@
+{
+  "files": [
+    {
+      "path": "football/live_score_feed.py",
+      "bytes": 8931,
+      "sha256": "a3f7018404d9b9337959b2d3a7af4137cd26365555a1a6040d11238d74fb22db",
+      "previousSha256": null
+    },
+    {
+      "path": "football/daily_scores.py",
+      "bytes": 19127,
+      "sha256": "8ce80622bf33e73e4fc8fbb551fc2f2cfabec7cc39d9fce30fe8e4e7b48cd940",
+      "previousSha256": "2b2035cef750b1f3d40a76f716a17eb02df9c4926472a9efd7c6bad0cb9da81f"
+    },
+    {
+      "path": "football/football_forecasts.py",
+      "bytes": 27627,
+      "sha256": "bd86ea5750a825fd7fa0328f41ef115e1dbec9594308d6021810d593604a30a0",
+      "previousSha256": "d8c23add63ddbdd6b6887efbfc55a14fdd2e215ec1b2a5cf74fb0b4f295992ea"
+    },
+    {
+      "path": "football/macau_odds.py",
+      "bytes": 13177,
+      "sha256": "63bf8697dce84dbce69a6158acb8ac23d1fb40d825adbc228a6d845a8436e3ed",
+      "previousSha256": "b46148004396a32f4f7034404d51a9d052610952b713628027e141664ed3941f"
+    },
+    {
+      "path": "football/local_evidence_review.py",
+      "bytes": 17338,
+      "sha256": "4fc2d3a3231bdccc24ee3f302549eee880b43fb104102248b3aeae6d68b7044a",
+      "previousSha256": "c5edd08f1c47ba60686f4bc90d56532df616c087b1d08e57ba7a87836742d5db"
+    },
+    {
+      "path": "football/racing_commentary.py",
+      "bytes": 7375,
+      "sha256": "132f09cd58ecd84c1022900a117e9cd03071844a0ff78d0b5d558e5b0f758461",
+      "previousSha256": null
+    },
+    {
+      "path": "football/racing_review_evidence.py",
+      "bytes": 12416,
+      "sha256": "6baab2ed417e893f9ac089000164938760a48e550e0ebfad2a3e8fc237bec94b",
+      "previousSha256": "337976ffb5f848ea2ad5eba6742783c56d65e15300b72e591b0cff8e0fe03f43"
+    },
+    {
+      "path": "football/review_briefs.py",
+      "bytes": 4415,
+      "sha256": "220ae3fab0968d2a9292d567c93ac7aadceb7f8f8491227aeb79aa7c75886737",
+      "previousSha256": "5380954d9626be711aeefe44508430142d79875378a0ab0c2ad0e74ac1d62e2d"
+    },
+    {
+      "path": "football/review_digest.py",
+      "bytes": 4454,
+      "sha256": "b338534717736a20c1e69273354e48bc7f47da6e8afb65d619c0e2217b6275d1",
+      "previousSha256": "112d0dadd01f2e76052e46b965b02cadb924a6510e86c5bce19f2fe1043a8d5f"
+    },
+    {
+      "path": "public/daily-core.mjs",
+      "bytes": 4573,
+      "sha256": "6010572e489dcf3bf9f48865848ba8adbae252fda3512d8927c899c55d1a26ea",
+      "previousSha256": "84da594d18bdc73373a020a3b7866382b4b1ba2f5eb4725a4b416244909e16ab"
+    },
+    {
+      "path": "public/daily-page.mjs",
+      "bytes": 17819,
+      "sha256": "63a8bd20aa9e84bd441b652031628807a26aff635106d419c8b40f7dcc87c8c2",
+      "previousSha256": "a596c92c4519ee6d8e5f1381a23c6917c367772d57ae6701eda0381ed527274d"
+    },
+    {
+      "path": "public/evidence-review.css",
+      "bytes": 3600,
+      "sha256": "1ba2dc905ac545314728f1795a37920f7afd72b0cf18807629a21c4d136e8111",
+      "previousSha256": "404bd47771f4a0a2aaf91e20fc05081e654da807c389c07a4b9a41b9f9f59661"
+    },
+    {
+      "path": "public/evidence-review.mjs",
+      "bytes": 10317,
+      "sha256": "651f2bbf5db01f8a430af020824efef3f4e6d3e4a1485764ec38b82fbaf9faf1",
+      "previousSha256": "0069b5dd43008664ea97feae9f018e287fce9fae9b727a115bdfc1c4491c157e"
+    },
+    {
+      "path": "public/horse-profile.mjs",
+      "bytes": 12824,
+      "sha256": "4357d8682399fd52cc2be9dde69cececc30662c2fbb575925192cba2f3560b5a",
+      "previousSha256": "d66035ae44cfdf9433049d697ccc69b6f30fd9ba62e2aa514a81606ad306792c"
+    },
+    {
+      "path": "public/racing-page.mjs",
+      "bytes": 13688,
+      "sha256": "5d37948b303c3aa2e3d04768acd43d0bbf79b277735310df4d0158abf119d39a",
+      "previousSha256": "21f88cead97f337619718c59c20840bac26c89ed5c950204d698b50a0ea38005"
+    },
+    {
+      "path": "public/review-briefs.mjs",
+      "bytes": 2523,
+      "sha256": "555b5af5062d34102eb840433ac89e645cd08790ef3901b3251730928fbcfe3b",
+      "previousSha256": "dd9d5ce55b0919f942b28380c4892962aa2c70d034c8f3bdc21e2bea195c62c1"
+    },
+    {
+      "path": "sync_live_score_feed.py",
+      "bytes": 205,
+      "sha256": "046c122df9b43fa9d04947e2a23bd52c985c223608f6c3f915b8c83638c194b4",
+      "previousSha256": null
+    },
+    {
+      "path": "worker.py",
+      "bytes": 16486,
+      "sha256": "0aaff0995cda90e8229c99ae9fab36f1732ef145788b15c871a1717f0f0b80e0",
+      "previousSha256": "9aaebefbcaaa7dd91b726da9f7d1ae7baf69ac609197b1dfe7d7c2be074d94c9"
+    }
+  ]
+}
