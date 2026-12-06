@@ -63,3 +63,8 @@ def test_expected_article_and_substitutes_cannot_verify_actual_starters():
     assert not lu.official_page(html.replace('<h2>'+title,'<h2>替补名单'),fx,teams)
     assert not lu.official_page(html.replace('阿森纳11','其他球员'),fx,teams)
     assert lineup_diff(teams['home'],{**teams['home'],'provider':'ESPN'})['status']!='available'
+
+def test_missing_prior_opponent_does_not_discard_same_fixture_movement():
+    from football.odds_signals import historical_quotes
+    research={'teams':{'home':{'comparisons':{'headToHead':{'match':None}}}}}
+    assert historical_quotes({},research,datetime.now(timezone.utc))==[]

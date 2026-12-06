@@ -121,7 +121,7 @@ def historical_quotes(row, research, at):
     for side in ('home', 'away'):
         team = research.get('teams', {}).get(side, {})
         for item in team.get('comparisons', {}).values():
-            match = item.get('match', {})
+            match = item.get('match') or {}
             ident = str(match.get('id') or '')
             if not ident.isdigit():
                 continue
