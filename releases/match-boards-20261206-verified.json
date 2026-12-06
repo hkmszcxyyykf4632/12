@@ -1,0 +1,41 @@
+{
+  "scoreRelease": "d83819f996627eac840871373ee17f6b537d10b2",
+  "predecessor": "84524904295928a3299dd88acc96cdec32d695ef",
+  "target": "https://inwesting.shop/#/matches",
+  "observedAt": "2026-12-06T15:44:44Z",
+  "source": "懂球帝",
+  "matches": [
+    {
+      "home": "Lazio",
+      "away": "Atalanta",
+      "score": [
+        2,
+        2
+      ],
+      "minute": 87
+    },
+    {
+      "home": "Newcastle United",
+      "away": "Sunderland",
+      "score": [
+        0,
+        1
+      ],
+      "minute": 80
+    },
+    {
+      "home": "Schalke 04",
+      "away": "Borussia Dortmund",
+      "score": [
+        0,
+        1
+      ],
+      "minute": 56
+    }
+  ],
+  "observations": [
+    "Public match cards displayed the linked source at 15:32 UTC.",
+    "The official Macau home board could be read from a client. Several subsequent production requests returned a non-JSON response. Dongqiudi provided the listed scores without waiting for the Macau feed.",
+    "All three sample matches were in play at the observation time."
+  ]
+}

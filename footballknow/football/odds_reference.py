@@ -1,4 +1,5 @@
 """Keep the requested bookmaker separate from secondary-source observations."""
+import math
 import re
 
 PREFERRED = '澳门彩票有限公司'
@@ -28,7 +29,15 @@ def same_reference(quote, before, after):
 def policy(quotes):
     primary = [q for q in quotes if preferred(q)]
     backup = [q for q in quotes if backup_quote(q)]
-    uses_backup = bool(backup and not any(q.get('market') == 'asian-handicap' for q in primary))
+    def has_asian(items):
+        return any(q.get('market') == 'asian-handicap' and type(q.get('line')) in (int, float)
+                   and math.isfinite(q['line']) and abs(q['line']) <= 10 and float(q['line'] * 4).is_integer()
+                   for q in items)
+    if not has_asian(primary):
+        primary = []
+    if not has_asian(backup):
+        backup = []
+    uses_backup = bool(backup and not primary)
     selected = backup if uses_backup else primary
     note = ('澳门当前未取得有效全场让球报价，本次采用香港赛马会，只比较马会自己的变盘。' if uses_backup else
             '本次采用澳门彩票有限公司报价，变盘按同来源、同市场比较。' if primary else

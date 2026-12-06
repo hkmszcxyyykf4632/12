@@ -2,7 +2,6 @@
 import math
 from datetime import datetime, time, timedelta, timezone
 
-from . import ai
 from .files import STATE, publish
 from .finance import FOLDER, HK, load, stock
 from .reviews import watched_codes, require_watched
@@ -61,8 +60,6 @@ def refresh(at=None):
     codes = [code for code in dict.fromkeys(watched_codes()) if stock(code) and session_window(code, at)]
     if not codes:
         return {'generated': 0, 'message': '等待已关注股票的交易时段。'}
-    if not ai.settings().apiKey.get_secret_value():
-        return {'generated': 0, 'message': '分析服务尚未配置。'}
     day = at.astimezone(HK).date().isoformat()
     with connect() as db:
         published = {row['code'] for row in db.execute('SELECT code FROM forecasts WHERE day=? AND version=?', (day, VERSION))}

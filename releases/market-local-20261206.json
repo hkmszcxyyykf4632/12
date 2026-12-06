@@ -1,0 +1,136 @@
+{
+  "files": [
+    {
+      "path": "football/ai.py",
+      "bytes": 7450,
+      "sha256": "41b93c448935825aac20444a07a09d7189c84b36bf7745ce7c340e5f72491264",
+      "previousSha256": "734b8dedcd181f2b4f5d6b3878271438d6154827bff57a45f5c2f7d8aa478488"
+    },
+    {
+      "path": "football/finance.py",
+      "bytes": 19468,
+      "sha256": "2fff28bd09acbbb56273c5eb78091fcfdbde079978e40e696c0e2d4b155a8e7d",
+      "previousSha256": "3be693dd16765b08398d6db18612ded0c86c10c59d30fcfec2f4e6b8e8e73614"
+    },
+    {
+      "path": "football/macau_odds.py",
+      "bytes": 13214,
+      "sha256": "73a53f1d0bbdfc14ed884389294bd04cb68f53438116673033a4f11566f4c45b",
+      "previousSha256": "63bf8697dce84dbce69a6158acb8ac23d1fb40d825adbc228a6d845a8436e3ed"
+    },
+    {
+      "path": "football/macau_scores.py",
+      "bytes": 3122,
+      "sha256": "f9d693b233329295566bb03cc8dce67172bb780fc1c674823acab2a76d0cc856",
+      "previousSha256": "d7d55de31bf991f33053b6525f0b799a0fd978d3643be7c1f381a5abc1adc979"
+    },
+    {
+      "path": "football/market_sources.py",
+      "bytes": 5215,
+      "sha256": "2f5ede53285a7356ab72f511e54afa5c78700598d85aa64b8b319cda26bf659b",
+      "previousSha256": "2cf563b87fbe4b9ec86b2cff8476f13fb33ae88b8090c44ebb2e6d08dbb1f964"
+    },
+    {
+      "path": "football/market_commentary.py",
+      "bytes": 6374,
+      "sha256": "ea5da4a60512a7a302d4a631a3194d638406e6ac721ec9daf52e14150c362ccd",
+      "previousSha256": null
+    },
+    {
+      "path": "football/news_translation.py",
+      "bytes": 845,
+      "sha256": "ed3e6f40e30acecf6b2e9d20f30e66f29eae7a684368fb9bb2849a5fe69da2ae",
+      "previousSha256": "2fb14c0cbf760d290d6e27ad1f4d30b7c1449959f340361f4454d9ee1747e4d2"
+    },
+    {
+      "path": "football/odds_reference.py",
+      "bytes": 2384,
+      "sha256": "6c6bc4249b4aeee6db06fa209c2a2cd81d796399b56068624c736d99623a2fc5",
+      "previousSha256": "4a5eddcbf5e5eb5ccd4fb261491207b102b7e3f50ac87c0318babb280ae809cc"
+    },
+    {
+      "path": "football/reviews.py",
+      "bytes": 12947,
+      "sha256": "218fa9505ee74879795257a21bbc976dbef650b3567ae9b205e4b4d5af951450",
+      "previousSha256": "3e6f4bc4f6ec968a85515d9c2c1aadee6a5d4af7f169ff035ba359adc86853c7"
+    },
+    {
+      "path": "football/stock_analysis.py",
+      "bytes": 12507,
+      "sha256": "d9bd0876f46a7665a09e160ece06c2f1388ee64c3e34a9122495d0e2f1434ac2",
+      "previousSha256": "9edcc8f5ee88a8d7c820132728a3f3774e1f7823a2559435cb9e922f30560e27"
+    },
+    {
+      "path": "football/stock_automation.py",
+      "bytes": 4206,
+      "sha256": "298c03ae3735309eefd5df7d41d5a16e6fe0b9623b79d2eec08c11d79de4feaf",
+      "previousSha256": "3c929bd6c1008b7b238e8bff84999624cb87082fa8876cff4ed7ec131918875c"
+    },
+    {
+      "path": "football/stock_following.py",
+      "bytes": 6895,
+      "sha256": "7c7a9092ad7e4149b76032a7322576fa1ea8e314acc6232cee999831f64c81c8",
+      "previousSha256": "f2d8bca367b2c74b52026a83fe84d674a62016d12a074374d5bf483cdafc2ebf"
+    },
+    {
+      "path": "football/text_ai.py",
+      "bytes": 185,
+      "sha256": "5618446706644bc0d906d1f611c46fa1e624b5707c2400ea2dd6caea99f60f15",
+      "previousSha256": "f37a40e9ab64d31844094da83195023ff3d21da630110dcb648fafc17905e96c"
+    },
+    {
+      "path": "public/admin.mjs",
+      "bytes": 9872,
+      "sha256": "4f869504d3a958ff76e4994ee65eaa82b6db2797c9099f507994956fdcd2057a",
+      "previousSha256": "e8136319dcf45a2314e09ff625ab97eee5ed82a936491c6078be1059b8c4efed"
+    },
+    {
+      "path": "public/analysis-page.mjs",
+      "bytes": 10119,
+      "sha256": "ea073c92efca662f53e0f320251ea6ee59b96d6b230bcd1e2e261c60bda6dac8",
+      "previousSha256": "80cab326b67df9a965f5027c8223bd48a721401c77799cd0b7a9987ca596c170"
+    },
+    {
+      "path": "public/dashboard.mjs",
+      "bytes": 9568,
+      "sha256": "4c3f55633488f289fa437c0970093fbafaa7805ada3faa7aff82bee8bf359554",
+      "previousSha256": "479ee7db4549bb4d90c04f9bb78e317c663b1efabb8b6368edcb9184d724fc1a"
+    },
+    {
+      "path": "public/finance-page.mjs",
+      "bytes": 32224,
+      "sha256": "7fe50a0f0f4cc06790a30a2e725978b5dce12034ab5bea394a1faec4c5c6a556",
+      "previousSha256": "4b4f22cdd27f9d6354d1757f30d1838a6ac9efbb37505349cf6dab64ebc34378"
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 9864,
+      "sha256": "8da8446e823182cd64827ee54a47f1871cb08b564f1e7d19473283bf050f9224",
+      "previousSha256": "9db3074c790d65a71bd9bc1b23afc217ef7c2799ffd8b17ce7fcaa8769203eb0"
+    },
+    {
+      "path": "public/interactive-qa.mjs",
+      "bytes": 1068,
+      "sha256": "98bba913a30ceb1610b61608ea2a840c5ce863333e949bb28c78c5b83dadfc1d",
+      "previousSha256": "2146788dda890c801e36b1c2dbbffcf6a57594326466afce0dff2cdc90454e5a"
+    },
+    {
+      "path": "public/pages.mjs",
+      "bytes": 9257,
+      "sha256": "1ce0a341974c8e1f605b772e6910bd2ee93926a33a05a8af077a8da5958b1f2e",
+      "previousSha256": "a62bf1875620d42e6e5113a0b36816fc979376677f8699aff0523c5791b672b0"
+    },
+    {
+      "path": "public/review-panel.mjs",
+      "bytes": 6249,
+      "sha256": "95db1936a7f68214e0393086a4c5decae8a7d806bdac947908e62c39aaf99e7f",
+      "previousSha256": "5a99086fb9c6d94eaff22286b2da58be7fa559279840f95c6fc296df5e4f4919"
+    },
+    {
+      "path": "server.py",
+      "bytes": 23186,
+      "sha256": "b474281068e2bad886c915fcf4054aa49122afdec7f4705acf91d48f9bc0e888",
+      "previousSha256": "bf804ab9763d4d233c3395c2833fd80f036e049dde01e9f2daf37c10ed097814"
+    }
+  ]
+}

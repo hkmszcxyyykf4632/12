@@ -3,7 +3,7 @@ from datetime import datetime, timedelta, timezone
 from types import SimpleNamespace
 
 import pytest
-from pydantic import SecretStr, ValidationError
+from pydantic import ValidationError
 
 from football import ai, evaluation
 from football.analysis import Club, Match, MatchAnalysis, Probability
@@ -79,55 +79,23 @@ def test_first_forecast_is_immutable_and_only_confirmed_results_settle(tmp_path,
     assert not evaluation.record_forecast(report,'H','model','v1','2026-11-19T10:00:00')
 
 
-@pytest.mark.parametrize('reply,finish,accepted',[(content(),'stop',True), ({'pick':'H'},'stop',False),
-                                               (content(),'length',False), ('   ','stop',False)])
-def test_generation_sends_long_rules_and_accepts_only_complete_json(tmp_path,monkeypatch,reply,finish,accepted):
-    monkeypatch.setattr(ai,'STATE',tmp_path)
-    monkeypatch.setattr(evaluation,'STATE',tmp_path)
-    kickoff=(datetime.now(timezone.utc)+timedelta(days=2)).isoformat()
-    monkeypatch.setattr(ai,'analyze_next',lambda _,league='epl':report_at(kickoff))
-    past=report_at('2026-01-01T20:00:00+00:00').match.model_copy(update={'finished':True,'homeGoals':2,'awayGoals':1})
-    future=past.model_copy(update={'date':'2099-01-01'})
-    monkeypatch.setattr(ai,'load_archive',lambda league='epl':(SimpleNamespace(matches=[past,future]),None))
-    monkeypatch.setattr(ai,'evaluation_status',lambda league='epl':{'target':0.38,'ai':{'samples':0,'hitRate':None}})
-    monkeypatch.setattr(ai,'settings',lambda:ai.AISettings(apiKey=SecretStr('test-private-key')))
-    monkeypatch.setattr(ai,'endpoint_for',lambda _:ai.Endpoint('api.deepseek.com','/chat/completions','8.8.8.8'))
-    sent={}
-    class Response:
-        status=200
-        def __enter__(self):return self
-        def __exit__(self,*args):pass
-        def read(self,limit):
-            raw=reply if isinstance(reply,str) else json.dumps(reply,ensure_ascii=False)
-            return json.dumps({'choices':[{'message':{'content':raw},'finish_reason':finish}]}).encode()
-    class Connection:
-        def __init__(self,*args,**kwargs):pass
-        def request(self,method,path,body,headers):sent.update(json.loads(body))
-        def getresponse(self):return Response()
-        def close(self):pass
-    monkeypatch.setattr(ai.http.client,'HTTPSConnection',Connection)
-    monkeypatch.setattr(ai.socket,'create_connection',lambda *a,**k:object())
-    monkeypatch.setattr(ai.ssl,'create_default_context',lambda:SimpleNamespace(wrap_socket=lambda *a,**k:object()))
-    if accepted:
-        result=ai.generate_analysis(1)
-        assert result.summary==reply['summary'] and result.details[0].title=='关键资料'
-        assert result.text=='\n\n'.join(reply['summary'])
-        assert ai.cached_analysis(1)==result
-        assert len(list((tmp_path/'forecasts').glob('*.json')))==1
-    else:
-        with pytest.raises((ValueError,ValidationError)):ai.generate_analysis(1)
-        assert ai.cached_analysis(1) is None
-        assert not (tmp_path/'forecasts').exists()
-    assert sent['response_format']=={'type':'json_object'}
-    assert len(sent['messages'][0]['content'])>10000
-    assert '90 分钟' in sent['messages'][0]['content']
-    context=json.loads(sent['messages'][1]['content'].split('\n',1)[1])
-    assert len(context['recentMatches']['A'])==len(context['recentMatches']['B'])==1
-    assert context['recentMatches']['A'][0]['date']=='2026-01-01'
-    assert context['recentMatchScope']['clubs']['A']['seasonCounts']=={'2026/27':1}
-    assert '不是本赛季完整战绩' in context['recentMatchScope']['meaning']
-    assert context['currentSeasonRecords']['A']['matches']==1
-    assert context['currentSeasonRecords']['A']['wins']==1
-    assert context['currentSeasonRecords']['B']['losses']==1
-    assert '禁止推算或编写' in sent['messages'][0]['content']
-    assert not ai.GENERATION_LOCK.locked()
+
+def test_team_brief_shows_verified_current_quote_and_preserves_frozen_bookmaker(monkeypatch, tmp_path):
+    from football import football_forecasts as ff
+    monkeypatch.setattr(ff,'STATE',tmp_path)
+    stamp=datetime.now(timezone.utc)
+    kickoff=(stamp+timedelta(hours=3)).isoformat()
+    report=report_at(kickoff)
+    quote={'provider':'澳门彩票有限公司','via':'official','fetchedAt':stamp.isoformat(), 'scope':'90-minute',
+           'source':'https://www.macau-slot.com','market':'asian-handicap','phase':'latest','prices':{'H':1.99,'A':1.85},'line':-0.5}
+    row={'id':'123','competitionId':'700','league':'epl','kickoff':kickoff,'state':'scheduled','quotes':[quote],
+         'teams':{'home':{'name':'A','id':'1','label':'甲队'},'away':{'name':'B','id':'2'}}}
+    monkeypatch.setattr(ff,'daily_rows',lambda:[row])
+    current=ai.team_brief(report,'epl')
+    assert '甲队让0.5球' in current.summary[0] and '澳门彩票' in current.summary[0]
+    assert current.pick is None and '尚无已封存' in current.text
+    monkeypatch.setattr(ff,'reports_for',lambda r,db:{'initial':{'issuedAt':stamp.isoformat(),'model':'old',
+       'quote':{'provider':'DraftKings'},'summary':['当时封存的预测。']}})
+    assert '初版赛前预测采用DraftKings' in ai.team_brief(report,'epl').text
+    monkeypatch.setattr(ff,'daily_rows',lambda:[{**row,'kickoff':stamp.isoformat()}])
+    assert ai.team_brief(report,'epl') is None

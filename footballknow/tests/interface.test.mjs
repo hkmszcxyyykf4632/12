@@ -10,7 +10,7 @@ const tick = () => new Promise(resolve => setTimeout(resolve,20));
 test('club search, manual odds, locked simulation, two-step settlement and backup restoration', async () => {
   const dom = new JSDOM(await readFile(new URL('index.html',root),'utf8'), {url:'http://localhost:8765/'});
   const w = dom.window;
-  let loggedIn=false, configured=false, storedKey='', delayAnalysis=false, releaseAnalysis;
+  let loggedIn=false, delayAnalysis=false, releaseAnalysis;
   w.scrollTo = () => {};
   w.HTMLElement.prototype.scrollIntoView = () => {};
   Object.assign(globalThis,{window:w,document:w.document,location:w.location,localStorage:w.localStorage,
@@ -22,10 +22,6 @@ test('club search, manual odds, locked simulation, two-step settlement and backu
     else if(path==='/api/auth/me')body={authenticated:loggedIn,username:loggedIn?'admin01':null};
     else if(path==='/api/auth/login'){loggedIn=true;body={authenticated:true,username:'admin01'};}
     else if(path==='/api/auth/logout'){loggedIn=false;body={ok:true};}
-    else if(path==='/api/ai/settings') {
-      if(options.method==='PUT'){const incoming=JSON.parse(options.body);assert.deepEqual(Object.keys(incoming),['apiKey']);storedKey=incoming.apiKey;configured=true;}
-      body={baseUrl:'https://api.deepseek.com',model:'deepseek-flash',configured};
-    }
     else if(path==='/api/analysis/rules')body=options.method==='PUT'?{ok:true}:{text:'只使用有来源的比赛资料，区分事实、计算、推断与缺失信息。'.repeat(5)};
     else if(path==='/api/status')body={running:true,heartbeat:new Date().toISOString(),jobs:{live:{ok:true,lastSuccess:new Date().toISOString()}}};
     else if(String(path).startsWith('/api/analysis/')) {
@@ -130,7 +126,7 @@ test('club search, manual odds, locked simulation, two-step settlement and backu
     assert.equal(w.document.querySelectorAll('.probability').length,3);
     assert.equal(w.document.querySelector('#analysis-details').open,false);
     assert.equal(w.document.querySelectorAll('#ai-answer .analysis-summary p').length,2);
-    assert.match(w.document.querySelector('#ai-answer').textContent,/本地数据简报/);
+    assert.match(w.document.querySelector('#ai-answer').textContent,/本站数据简报/);
     assert.doesNotMatch(w.document.querySelector('#ai-answer').textContent,/分析原文/);
     assert.match(w.document.querySelector('#ai-detail-answer').textContent,/之前比赛/);
     assert.equal(w.document.querySelectorAll('#ai-answer img').length,0);
@@ -144,26 +140,14 @@ test('club search, manual odds, locked simulation, two-step settlement and backu
     await route('#/admin');await tick();
     field('admin-username','admin01');field('admin-password','test-secret');
     w.document.querySelector('#login-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));await tick();
-    assert.ok(w.document.querySelector('#ai-settings-form'));
+    assert.equal(w.document.querySelector('#ai-key'),null);
     assert.equal(w.document.querySelector('#rules-text').maxLength,16000);
-    assert.equal(w.document.querySelectorAll('#ai-settings-form input').length,1,'DeepSeek needs only an API key');
-    assert.ok(w.document.querySelector('#ai-key').required);
-    field('ai-key','private-api-sentinel');
-    w.document.querySelector('#ai-settings-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));await tick();
-    assert.equal(storedKey,'private-api-sentinel');
-    assert.equal(w.document.querySelector('#ai-key').value,'');
-    assert.equal(w.document.querySelector('#ai-key').required,false);
-    assert.ok(!w.document.body.innerHTML.includes('private-api-sentinel'));
-    assert.ok(![...Array(w.localStorage.length)].map((_,i)=>w.localStorage.getItem(w.localStorage.key(i))).join('').includes('private-api-sentinel'));
     field('rules-text','尚未保存的分析规范。'.repeat(10));application.updateView();
     assert.equal(w.document.querySelector('#rules-text').value,'尚未保存的分析规范。'.repeat(10));
     await route(`#/analysis/${club.id}`);await tick();
-    click('#analysis-details > summary');click('#generate-analysis');await tick();
-    assert.equal(w.document.querySelector('#analysis-details').open,true,'generation retains disclosure state');
-    assert.equal(w.document.querySelectorAll('#ai-answer .analysis-summary p').length,2);
-    assert.match(w.document.querySelector('#ai-answer').textContent,/主队是本场的首选方向/);
-    assert.doesNotMatch(w.document.querySelector('#ai-answer').textContent,/详细数据/);
-    assert.match(w.document.querySelector('#ai-detail-answer').textContent,/详细数据摘要/);
+    click('#analysis-details > summary');
+    assert.equal(w.document.querySelector('#analysis-details').open,true);
+    assert.equal(w.document.querySelector('#generate-analysis'),null);
     assert.equal(w.document.querySelectorAll('#ai-detail-answer img').length,0);
     await route('#/admin');await tick();click('#sign-out');await tick();assert.ok(w.document.querySelector('#login-form'));
   } finally {w.dispatchEvent(new w.Event('pagehide'));w.close();}

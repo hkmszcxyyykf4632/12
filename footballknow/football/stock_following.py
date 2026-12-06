@@ -94,6 +94,23 @@ def make_pair(token):
         return {'code': '-'.join(code[i:i+4] for i in range(0,12,4)), 'expiresAt': now + PAIR_SECONDS}
 
 
+def followed_symbols():
+    """Unique work items for the scheduler, with no account or device identifiers."""
+    if not PATH.exists():
+        return []
+    with closing(sqlite3.connect(PATH, timeout=10)) as db:
+        return [r[0] for r in db.execute('SELECT DISTINCT s.code FROM stocks s '
+                'WHERE EXISTS (SELECT 1 FROM devices d WHERE d.list_id=s.list_id) ORDER BY s.code')]
+
+
+def follows(token, code):
+    if not token or len(token) > 100 or not PATH.exists():
+        return False
+    with closing(sqlite3.connect(PATH, timeout=10)) as db:
+        return bool(db.execute('SELECT 1 FROM devices d JOIN stocks s ON s.list_id=d.list_id '
+                               'WHERE d.token_hash=? AND s.code=?', (_hash(token), code)).fetchone())
+
+
 def join_pair(token, code):
     code = re.sub(r'[-\s]', '', code).upper()
     error = None

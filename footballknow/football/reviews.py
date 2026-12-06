@@ -29,7 +29,9 @@ class ReviewContent(BaseModel):
 
 
 def watched_codes():
-    return load(STATE / 'stock-watchlist.json').get('codes', [])
+    from .stock_following import followed_symbols
+    configured = load(STATE / 'stock-watchlist.json').get('codes', [])
+    return list(dict.fromkeys([*configured, *followed_symbols()]))
 
 
 def save_watchlist(codes):
@@ -181,7 +183,7 @@ def stock_review(code, generate=False, at=None):
     at = at or datetime.now(timezone.utc)
     history = load(FOLDER / 'history' / (code + '.json'))
     bars = closed_bars(history, at)
-    base = {'code': code, 'review': None, 'original': None, 'close': None, 'watching': code in watched_codes()}
+    base = {'code': code, 'review': None, 'original': None, 'close': None}
     if not bars:
         return {**base, 'message': '尚无已确认的收盘资料。'}
     close = bars[-1]
@@ -241,12 +243,9 @@ def refresh_watched_reviews():
 
 
 def asset_review(ident, generate=False):
+    from .market_commentary import asset_view
     domain = {'gold': 'gold', 'wti': 'oil', 'brent': 'oil', 'bitcoin': 'crypto'}.get(ident)
     asset = load(FOLDER / 'assets.json').get('assets', {}).get(ident)
     if not domain or not asset:
         raise LookupError('市场品种暂未提供。')
-    # The first analysis of each UTC day is fixed, with its own source timestamp.
-    identity = ident + '|' + datetime.now(timezone.utc).date().isoformat()
-    context = {'task': '市场品种研究', 'asset': asset, 'asOf': now(),
-               'dollarAndMarkets': load(FOLDER / 'global-markets.json'), 'policyRates': load(FOLDER / 'policy-rates.json')}
-    return {'asset': ident, 'report': report(domain, identity, context, generate)}
+    return asset_view(ident, asset, datetime.now(timezone.utc))

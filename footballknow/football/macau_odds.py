@@ -43,12 +43,12 @@ def source_time(value):
         return None
 
 
-def request(path, payload):
+def request(path, payload, *, referer=OFFICIAL, timeout=20):
     data = urllib.parse.urlencode({'request_data': json.dumps(payload), 'token': ''}).encode()
     req = urllib.request.Request(BASE + path, data=data, headers={
-        'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json', 'Referer': OFFICIAL,
+        'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json', 'Referer': referer,
         'Content-Type': 'application/x-www-form-urlencoded'})
-    with urllib.request.urlopen(req, timeout=20) as response:
+    with urllib.request.urlopen(req, timeout=timeout) as response:
         raw = response.read(8 * 1024 * 1024 + 1)
     if len(raw) > 8 * 1024 * 1024:
         raise ValueError('Official market response exceeds size limit')

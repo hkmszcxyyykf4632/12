@@ -2,7 +2,6 @@ from datetime import datetime, timedelta, timezone
 from types import SimpleNamespace
 
 import pytest
-from pydantic import SecretStr
 
 from football import stock_analysis, stock_automation, reviews, evidence_reviews
 from football.files import publish
@@ -33,7 +32,6 @@ def automatic_env(tmp_path, monkeypatch):
     monkeypatch.setattr(stock_automation, 'read_control', lambda: enabled)
     monkeypatch.setattr(stock_automation, 'watched_codes', lambda: list(watched))
     monkeypatch.setattr(reviews, 'watched_codes', lambda: list(watched))
-    monkeypatch.setattr(stock_analysis.ai, 'settings', lambda: SimpleNamespace(apiKey=SecretStr('test'), model='test'))
     monkeypatch.setattr(evidence_reviews, 'method_memory', lambda *args: [])
     quotes = {}
     for code, item in items.items():
@@ -49,11 +47,11 @@ def automatic_env(tmp_path, monkeypatch):
     publish(folder / 'quotes.json', {'quotes': {code: q for code, q in quotes.items() if len(code) == 5}})
     publish(folder / 'cn-quotes.json', {'quotes': {'600000': quotes['600000']}})
     monkeypatch.setattr(stock_automation, 'viewed_quotes', lambda codes: {'quotes': {c: quotes[c] for c in codes}})
-    def reply(rules, context, tokens):
+    def reply(context):
         calls.append(context)
         return {'summary': ['短期取向与已核对数据。', '中期条件与风险。'], 'week': 'up', 'quarter': 'flat',
                 'details': [{'title': '已完成交易日', 'text': '使用已完成的复权收盘资料。'}]}
-    monkeypatch.setattr(stock_analysis, 'request_json', reply)
+    monkeypatch.setattr(stock_analysis, 'stock_view', reply)
     return SimpleNamespace(state=state, folder=folder, watched=watched, enabled=enabled, quotes=quotes, calls=calls)
 
 
@@ -82,15 +80,15 @@ def test_weekends_preopen_and_after_close_do_not_publish(automatic_env, moment):
     assert automatic_env.calls == []
 
 
-def test_pause_and_missing_key_do_not_fetch_or_publish(automatic_env, monkeypatch):
+def test_paused_then_resumed_without_model_account(automatic_env, monkeypatch):
     env = automatic_env
-    monkeypatch.setattr(stock_automation, 'viewed_quotes', lambda codes: pytest.fail('must not fetch'))
     env.enabled['enabled'] = False
-    assert stock_automation.refresh(AT)['paused'] is True
+    with monkeypatch.context() as check:
+        check.setattr(stock_automation, 'viewed_quotes', lambda codes: pytest.fail('must not fetch'))
+        assert stock_automation.refresh(AT)['paused'] is True
     env.enabled['enabled'] = True
-    monkeypatch.setattr(stock_analysis.ai, 'settings', lambda: SimpleNamespace(apiKey=SecretStr('')))
-    assert stock_automation.refresh(AT)['generated'] == 0
-    assert env.calls == []
+    assert stock_automation.refresh(AT)['generated'] == 1
+    assert len(env.calls) == 1
 
 
 @pytest.mark.parametrize('change', [
@@ -118,7 +116,7 @@ def test_cn_daily_bar_is_day_evidence_but_never_claimed_as_tick_time(automatic_e
 @pytest.mark.parametrize('interrupt', ['pause', 'unfollow', 'close'])
 def test_rechecks_pause_following_and_time_after_model_before_publishing(automatic_env, monkeypatch, interrupt):
     env = automatic_env
-    original_reply = stock_analysis.request_json
+    original_reply = stock_analysis.stock_view
     def reply(*args):
         value = original_reply(*args)
         if interrupt == 'pause':
@@ -128,19 +126,19 @@ def test_rechecks_pause_following_and_time_after_model_before_publishing(automat
         else:
             monkeypatch.setattr(stock_analysis, 'now', lambda: AT.replace(hour=8).isoformat())
         return value
-    monkeypatch.setattr(stock_analysis, 'request_json', reply)
+    monkeypatch.setattr(stock_analysis, 'stock_view', reply)
     assert stock_automation.refresh(AT)['generated'] == 0
     assert stock_analysis.public_status('00700')['latest'] is None
 
 
 def test_failure_rotates_to_other_watched_stock_and_uses_cooldown(automatic_env, monkeypatch):
     env = automatic_env
-    original_reply = stock_analysis.request_json
-    def reply(rules, context, tokens):
+    original_reply = stock_analysis.stock_view
+    def reply(context):
         if context['stock']['code'] == '00700':
             raise ValueError('invalid response')
-        return original_reply(rules, context, tokens)
-    monkeypatch.setattr(stock_analysis, 'request_json', reply)
+        return original_reply(context)
+    monkeypatch.setattr(stock_analysis, 'stock_view', reply)
     assert stock_automation.refresh(AT) == {'generated': 0, 'checked': 1, 'code': '00700', 'message': '本股资料或分析暂不可用，稍后自动重试。'}
     assert stock_automation.refresh(AT) == {'generated': 1, 'code': '600000'}
     assert stock_automation.refresh(AT) == {'generated': 0}

@@ -151,7 +151,7 @@ def set_rules(rules: ai.RuleText, account: auth.Administrator = Depends(administ
 def next_analysis(team_id: int, league: LeagueId = 'epl'):
     try:
         report = analyze_next(team_id, league)
-        cached = ai.cached_analysis(team_id, league)
+        cached = ai.team_brief(report, league) or ai.cached_analysis(team_id, league)
         return {'report':report,'ai':cached,'aiMatchesNext':bool(cached and report.match and cached.fixtureId==report.match.id),
                 'evaluation':evaluation_status(league), 'lineupEvidence':next_lineup_evidence(league,report.match)}
     except LookupError:
@@ -229,7 +229,8 @@ def get_stock_review(code: str):
 
 
 @app.post('/api/stocks/{code}/review')
-def create_stock_review(code: str, account: auth.Administrator = Depends(administrator)):
+def create_stock_review(code: str, request: Request):
+    may_analyze_stock(request, code)
     from football.reviews import stock_review
     return review_response(lambda: stock_review(code, True))
 
@@ -284,8 +285,16 @@ def get_stock_analysis(code: str):
         raise HTTPException(status_code=404, detail='这只股票不在当前港股名单内。') from None
 
 
+def may_analyze_stock(request, code):
+    from football import stock_following
+    from football.stock_following_api import COOKIE
+    if not auth.current_admin(request.cookies.get('fk_session')) and not stock_following.follows(request.cookies.get(COOKIE), code):
+        raise HTTPException(status_code=403, detail='请先在当前设备将这只股票加入我的关注。')
+
+
 @app.post('/api/stocks/{code}/analysis')
-def create_stock_analysis(code: str, account: auth.Administrator = Depends(administrator)):
+def create_stock_analysis(code: str, request: Request):
+    may_analyze_stock(request, code)
     try:
         return stock_analysis.generate(code)
     except LookupError:
@@ -472,15 +481,7 @@ def edit_video(ident: str, value: videos.VideoInput, account: auth.Administrator
 
 @app.post('/api/ask')
 def interactive_question(payload: Question, request: Request):
-    from football.interactive_qa import ask, BusyError
-    try:
-        return ask(payload, request.client.host if request.client else 'unknown')
-    except BusyError as error:
-        raise HTTPException(status_code=429, detail=str(error)) from None
-    except ValueError:
-        raise HTTPException(status_code=502, detail='AI暂时未能完成回答，请稍后重试或缩小问题范围。') from None
-    except (OSError, http.client.HTTPException):
-        raise HTTPException(status_code=503, detail='AI服务连接暂时不稳定，请稍后重试。') from None
+    raise HTTPException(status_code=410, detail='通用问答已关闭。足球、赛马和市场分析在各自页面更新。')
 
 
 @app.get('/api/recommendations')

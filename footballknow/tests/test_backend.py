@@ -217,10 +217,18 @@ def test_paused_match_does_not_trigger_network(client, monkeypatch):
     assert calls == [{'fetch_missing': False}]
 
 
-def test_stock_analysis_public_get_is_unrated_and_post_requires_admin(client):
+def test_stock_analysis_requires_this_devices_follow_or_admin(client, monkeypatch, tmp_path):
+    from football import stock_following
+    from uuid import uuid4
+    monkeypatch.setattr(stock_following, 'PATH', tmp_path / 'private-following.sqlite3')
     result = client.get('/api/stocks/00700/analysis')
     assert result.status_code == 200 and result.json()['evaluation']['week']['successRate'] is None
-    assert client.post('/api/stocks/00700/analysis').status_code == 401
+    assert client.post('/api/stocks/00700/analysis').status_code == 403
+    client.get('/api/stocks/following')
+    assert client.post('/api/stocks/following', json={'changes':[{'id':str(uuid4()), 'code':'00700','following':True}]}).status_code == 200
+    monkeypatch.setattr(server.stock_analysis, 'generate', lambda code:{'code':code})
+    assert client.post('/api/stocks/00700/analysis').json() == {'code':'00700'}
+    assert client.post('/api/stocks/00005/analysis').status_code == 403
     assert client.get('/api/stocks/abc/analysis').status_code == 404
 
 

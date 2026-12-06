@@ -79,3 +79,9 @@ def test_provider_matching_does_not_relabel_averages():
     assert preferred({'provider': '澳門彩票有限公司'})
     assert not preferred({'provider': '澳门市场平均'})
     assert not preferred({'provider': 'DraftKings'})
+
+
+def test_only_macau_totals_does_not_get_displayed_as_a_macau_handicap():
+    from football.odds_reference import policy
+    quotes, receipt = policy([{'provider':'澳门彩票有限公司','market':'total-goals','line':2.5}])
+    assert quotes == [] and not receipt['usingPreferred']

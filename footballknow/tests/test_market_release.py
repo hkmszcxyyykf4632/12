@@ -1,9 +1,7 @@
 import json
 from datetime import datetime, timedelta, timezone
-from types import SimpleNamespace
 
 import pytest
-from pydantic import SecretStr
 
 from football import finance, market_sources, stock_service, stock_analysis
 
@@ -55,17 +53,32 @@ def test_forecast_accepts_line_wrapping_and_retains_cached_price_dates(tmp_path,
     monkeypatch.setattr(reviews, 'watched_codes', lambda: ['00004'])
     monkeypatch.setattr(stock_analysis, 'STATE', tmp_path)
     monkeypatch.setattr(stock_analysis, 'stock', lambda code: {'code': code})
-    monkeypatch.setattr(stock_analysis.ai, 'settings', lambda: SimpleNamespace(apiKey=SecretStr('test-key'), model='test'))
     stamp = datetime.now(timezone.utc)
-    history = {'updatedAt': (stamp - timedelta(hours=2)).isoformat(), 'source': 'https://example.test/prices',
+    history = {'code': '00004', 'updatedAt': (stamp - timedelta(hours=2)).isoformat(), 'source': 'https://example.test/prices',
                'bars': [{'date': (stamp - timedelta(days=i)).date().isoformat(), 'adjustedClose': 100, 'close': 100} for i in range(50, 0, -1)]}
     monkeypatch.setattr(stock_analysis, 'load', lambda path: history if path.parent.name == 'history' else {})
     monkeypatch.setattr(stock_analysis, 'refresh_history', lambda code: (_ for _ in ()).throw(OSError('source offline')))
-    def reply(rules, context, tokens):
+    def reply(context):
         assert context['priceFreshness']['refreshFailed'] is True
         return {'summary': [' 短期\n观察。 ', '中期\r\n横盘。'], 'week': 'flat', 'quarter': 'flat', 'details': [{'title': '来源', 'text': '历史收盘'}]}
-    monkeypatch.setattr(stock_analysis, 'request_json', reply)
+    monkeypatch.setattr(stock_analysis, 'stock_view', reply)
     result = stock_analysis.generate('00004')
     assert result['latest']['summary'] == ['短期 观察。', '中期 横盘。']
     assert result['latest']['priceData']['refreshFailed'] is True
     assert result['evaluation']['week']['successRate'] is None
+
+
+def test_local_trend_uses_completed_prices_and_states_periods():
+    from football.market_commentary import stock_view, asset_view
+    stamp=datetime(2026,12,6,14,tzinfo=timezone.utc)
+    bars=[{'date':(stamp-timedelta(days=60-i)).date().isoformat(),'adjustedClose':100+i,'close':100+i} for i in range(60)]
+    local=stock_view({'stock':{'code':'00880','name':'澳博控股'},'prices':bars})
+    assert local['week']=='up' and local['quarter']=='up' and '159.00' in local['summary'][0]
+    asset={'name':'比特币','symbol':'BTC-USD','unit':'美元/枚','currency':'USD','price':180.0,'changePercent':1.5,
+           'quotedAt':stamp.isoformat(),'changeBasis':'24 小时','history':{'symbol':'BTC-USD','bars':bars+[{'date':'2026-12-06','close':9999}]}}
+    value=asset_view('bitcoin',asset,stamp)['report']
+    assert '24 小时+1.50%' in value['summary'][0] and '149.50' in value['summary'][1]
+    assert '9999' not in str(value) and not value['stale']
+    asset['history']['symbol']='ETH-USD'
+    assert '不足20根' in asset_view('bitcoin',asset,stamp)['report']['summary'][1]
+    assert asset_view('bitcoin',{**asset,'currency':'EUR'},stamp)['report'] is None

@@ -172,7 +172,7 @@ def normalize_chart(raw, fetched_at):
 
 
 def refresh_assets():
-    from .market_sources import alternative_assets
+    from .market_sources import alternative_assets, bitcoin_history
     path = FOLDER / 'assets.json'
     rows = dict(load(path).get('assets', {}))
     failed = []
@@ -182,6 +182,8 @@ def refresh_assets():
         if key in alternatives:
             old = rows.get(key, {})
             history = old.get('history') or ({k: old.get(k) for k in ['bars', 'provider', 'source', 'updatedAt', 'symbol']} if old.get('bars') else None)
+            if key == 'bitcoin':
+                history = bitcoin_history(history, stamp)
             rows[key] = {**alternatives[key], 'id': key, 'name': label, 'unit': unit, 'updatedAt': stamp,
                          'history': history}
             continue
@@ -230,6 +232,19 @@ def normalize_em_history(payload, code, currency, fetched_at):
             'bars': sorted({bar['date']: bar for bar in bars}.values(), key=lambda bar: bar['date'])}
 
 
+def tencent_hk_history(code, currency, stamp):
+    symbol = 'hk' + code
+    params = urllib.parse.urlencode({'param': symbol + ',day,,,260,qfq'})
+    source = 'https://web.ifzq.gtimg.cn/appstock/app/hkfqkline/get?' + params
+    payload = json.loads(request(source))
+    data = (payload.get('data') or {}).get(symbol) or {}
+    if payload.get('code') != 0 or not isinstance(data.get('qfqday'), list):
+        raise ValueError('Missing identified Tencent adjusted prices')
+    raw = [','.join(map(str, row[:6])) for row in data['qfqday'] if isinstance(row, list) and len(row) >= 6]
+    result = normalize_em_history({'data': {'code': code, 'klines': raw}}, code, currency, stamp)
+    return {**result, 'provider': '腾讯证券前复权日线', 'source': source}
+
+
 def refresh_history(code):
     item = stock(code)
     if not item:
@@ -244,8 +259,14 @@ def refresh_history(code):
         payload = json.loads(request('https://push2his.eastmoney.com/api/qt/stock/kline/get?' + urllib.parse.urlencode(query)))
         result = normalize_em_history(payload, code, currency, now())
     except (OSError, ValueError, KeyError, TypeError):
-        symbol = str(int(code)).zfill(4) + '.HK'
-        result = normalize_chart(chart(symbol), now())
+        try:
+            result = tencent_hk_history(code, currency, now())
+        except (OSError, ValueError, KeyError, TypeError):
+            symbol = str(int(code)).zfill(4) + '.HK'
+            raw = chart(symbol)
+            if raw.get('meta', {}).get('symbol') != symbol:
+                raise ValueError('Yahoo price history identity mismatch')
+            result = normalize_chart(raw, now())
     if result.get('currency') != currency or not result['bars']:
         raise ValueError('Invalid HK price history')
     result['code'] = code

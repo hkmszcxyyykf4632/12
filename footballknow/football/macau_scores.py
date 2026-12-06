@@ -46,8 +46,8 @@ def parse_event(event, at, observed):
             'scoreUpdatedAt': observed.astimezone(timezone.utc).isoformat()}
 
 
-def collect(at, fetcher=request):
-    raw = fetcher('realtime/all/-', {})
+def collect(at, fetcher=None):
+    raw = fetcher('realtime/all/-', {}) if fetcher else request('realtime/all/-', {}, referer=PAGE, timeout=9)
     data = checked(raw, at)
     observed = source_time(raw.get('systime'))
     if not -timedelta(seconds=20) <= at - observed <= timedelta(seconds=90):
