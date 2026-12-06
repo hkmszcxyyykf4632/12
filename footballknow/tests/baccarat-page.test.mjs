@@ -139,3 +139,10 @@ test('reset needs confirmation, retains fixed shoe and progress, then counts sub
   assert.equal(q('[data-bac-total=profit]').textContent,'+95.00');assert.equal(q('[data-bac-total=stake]').textContent,'100.00');assert.equal(saved().replay.active.cursor,2);
  }finally{stop();}
 });
+
+test('rate settings only display the supported markets from a restored shoe',()=>{
+  seed({rates:{...DEFAULT_RATES,unusedMarket:7}});
+  const stop=renderBaccarat();
+  try { assert.deepEqual([...document.querySelectorAll('#bac-rates input')].map(el=>el.name),Object.keys(DEFAULT_RATES)); }
+  finally { stop(); }
+});

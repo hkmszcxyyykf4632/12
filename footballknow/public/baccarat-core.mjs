@@ -26,7 +26,7 @@ export function dealShoe(deck,limit=70){const hands=[];let cursor=0;while(hands.
 export function amountCents(value){const s=String(value).trim();if(!/^\d+(\.\d{1,2})?$/.test(s))throw Error('金额请输入正数，最多两位小数。');const n=Math.round(Number(s)*100);if(!Number.isSafeInteger(n)||n<=0||n>100000000)throw Error('单项金额须在 0.01 至 1,000,000 之间。');return n;}
 export function validRates(rates){return Object.keys(DEFAULT_RATES).every(k=>Number.isFinite(rates?.[k])&&rates[k]>=0&&rates[k]<=1000);}
 export function settleBet(hand,bet,rates=DEFAULT_RATES){
- if(!BET_NAMES[bet.type]||!Number.isInteger(bet.stake)||bet.stake<=0||bet.stake>100000000||!validRates(rates))throw Error('模拟投注资料无效');
+ if(!Object.hasOwn(BET_NAMES,bet.type)||!Number.isInteger(bet.stake)||bet.stake<=0||bet.stake>100000000||!validRates(rates))throw Error('模拟投注资料无效');
  const push=hand.result==='T'&&['B','P'].includes(bet.type);
  const win=({B:hand.result==='B',P:hand.result==='P',T:hand.result==='T',BP:hand.bankerPair,PP:hand.playerPair,L6:hand.lucky6,L7:hand.lucky7})[bet.type];
  const rate=bet.type==='L6'?rates[hand.bankerCards.length===2?'L6two':'L6three']:rates[bet.type];

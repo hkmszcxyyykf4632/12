@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'fengyi-baccarat-phone-';
-const CACHE = CACHE_PREFIX + 'b2e03f81f31b0da6';
+const CACHE = CACHE_PREFIX + 'e91812c6edb2f89d';
 const ROOT = new URL('./', self.location.href);
 const assets = ['index.html','game.js','baccarat-offline.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'].map(path => new URL(path, ROOT).href);
 self.addEventListener('install', event => {

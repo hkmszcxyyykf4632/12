@@ -1,0 +1,35 @@
+{
+  "baseline": "c10517139da157cbe26f57bd1bcdf61dad172541",
+  "files": [
+    {
+      "path": "baccarat-core.mjs",
+      "bytes": 5058,
+      "sha256": "b3dc29ff1a6616341305c14003e429abf74b5d4b3cbc566e7f846174c52ba619",
+      "previousSha256": "e873c36c5e1a949b6bf108b82de9cc7d96d2b133def51456093ed257d18d810b"
+    },
+    {
+      "path": "baccarat-page.mjs",
+      "bytes": 24382,
+      "sha256": "3712ce7983c1d221d05e6c4a0a7d7fb14be90e2cd11c48a073f2e0d70ca5e536",
+      "previousSha256": "e973dfe5167649a4b8613769329f2fb501846efcdc80f51a412ef3e8e29eb981"
+    },
+    {
+      "path": "baccarat/baccarat-offline.html",
+      "bytes": 67895,
+      "sha256": "fe68e2a4673b9ff7fabf9a0270171503c9c7b834a215d510d21f5235cea4642f",
+      "previousSha256": "ca0f391d174e78c0260651fd68752da5d0abd9d519406ac07b7aa58216548165"
+    },
+    {
+      "path": "baccarat/game.js",
+      "bytes": 50979,
+      "sha256": "724851821c3ec8a3a2654b2e24361e5d4d41ec086adc1f684b55c88825843521",
+      "previousSha256": "36844d9bb80cb7991596a080c77858923717067f9446e681842d4fe085d22f23"
+    },
+    {
+      "path": "baccarat/sw.js",
+      "bytes": 1234,
+      "sha256": "caaee8338eeba4194b71f9da16f9ed4a5e1d1ef7b563fe38cff198e3668fcd20",
+      "previousSha256": "2a43c33cbc1790cfe3ce05c47d7f3bb724bee4c9b0a978d0a495ce3183a8a28e"
+    }
+  ]
+}
