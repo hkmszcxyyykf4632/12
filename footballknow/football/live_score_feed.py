@@ -1,5 +1,6 @@
 """Independent live scores. Match by competition, kickoff and both clubs."""
 import json
+import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlencode
@@ -7,6 +8,8 @@ from urllib.request import Request, urlopen
 
 from .files import PUBLIC, USER_AGENT, publish, read_json
 from .macau_odds import key_for
+from . import dongqiudi_scores, macau_scores
+from .odds_reference import PREFERRED
 
 LEAGUES = {7: 'epl', 11: 'laliga', 17: 'seriea', 25: 'bundesliga', 572: 'ucl'}
 BOARD = 'https://webws.365scores.com/web/games/allscores/'
@@ -109,13 +112,70 @@ def official_epl(at):
     return result
 
 
+def choose_score(old, new):
+    if not old:
+        return new
+    def phase(row):
+        return 2 if row.get('finished') else 1 if row.get('provisional') else 0
+    if phase(old) != phase(new):
+        return new if phase(new) > phase(old) else old
+    old_time, new_time = instant(old.get('scoreUpdatedAt')), instant(new.get('scoreUpdatedAt'))
+    if not new_time:
+        return old
+    if not old_time:
+        return new
+    ranks = {PREFERRED: 4, '懂球帝': 3, '英超官方 FPL': 2, '365Scores': 1}
+    old_rank, new_rank = (ranks.get(r.get('scoreProvider'), 0) for r in (old, new))
+    gap = (new_time - old_time).total_seconds()
+    if old_rank == new_rank:
+        return new if gap >= 0 else old
+    # Once the preferred feed is one poll behind, a fresh alternative can take over.
+    if abs(gap) >= 45:
+        return new if gap > 0 else old
+    if (not phase(new) and {new.get('scoreProvider'), old.get('scoreProvider')} == {PREFERRED, '懂球帝'}
+            and (old['homeGoals'], old['awayGoals']) != (new['homeGoals'], new['awayGoals'])):
+        def minute(row):
+            parsed = re.fullmatch(r"(\d{1,3})(?:\+(\d{1,2}))?['′]?", row.get('clock') or '')
+            return int(parsed[1]) + int(parsed[2] or 0) if parsed else None
+        early, late = minute(old), minute(new)
+        if early is not None and late is not None and abs(early - late) >= 2:
+            return new if late > early else old
+    winner, other = (new, old) if new_rank > old_rank else (old, new)
+    if (not phase(winner) and not winner.get('clock') and other.get('clock')
+            and winner.get('scoreProvider') == '英超官方 FPL'
+            and (winner['homeGoals'], winner['awayGoals']) == (other['homeGoals'], other['awayGoals'])):
+        return {**winner, 'clock': other['clock'], 'status': other['status'], 'clockSource': other['scoreSource']}
+    return winner
+
+
+def dongqiudi(at):
+    return dongqiudi_scores.collect(at, fetch, load(PUBLIC / 'daily-football.json').get('matches', []))
+
+
+def score_key(row):
+    key = key_for(row)
+    if key or not row.get('competitionId'):
+        return key
+    kick = instant(row.get('kickoff'))
+    teams = row.get('teams') or {}
+    both = []
+    for side in ('home', 'away'):
+        team = teams.get(side) or {}
+        name = team.get('originalName') or team.get('name') or row.get(side)
+        if not isinstance(name, str) or not name.strip():
+            return None
+        both.append(name.strip().casefold())
+    if kick:
+        return 'competition-' + str(row['competitionId']), kick, *both
+
+
 def gather(at=None):
     at = at or datetime.now(timezone.utc)
     earlier = load(PATH)
-    retained = {key_for(r):r for r in earlier.get('rows',[]) if instant(r.get('kickoff')) and instant(r['kickoff'])>at-timedelta(days=35 if r.get('finished') else 3)}
+    retained = {score_key(r):r for r in earlier.get('rows',[]) if instant(r.get('kickoff')) and instant(r['kickoff'])>at-timedelta(days=35 if r.get('finished') else 3)}
     arrivals, failures = [], []
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        pending = [(name,pool.submit(fn,at)) for name,fn in [('365Scores',scoreboard),('FPL',official_epl)]]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        pending = [(name,pool.submit(fn,at)) for name,fn in [('365Scores', scoreboard), ('FPL', official_epl), ('懂球帝', dongqiudi), (PREFERRED, macau_scores.collect)]]
         for name,job in pending:
             try:
                 arrivals.append(job.result())
@@ -127,41 +187,30 @@ def gather(at=None):
         # Each provider must identify a fixture uniquely before any scores can be used.
         block = {}
         for row in batch:
-            key = key_for(row)
+            key = score_key(row)
             if key:
                 block[key] = None if key in block else row
         for key,row in block.items():
             if row is None:
                 continue
-            old = retained.get(key,{})
-            if old.get('finished') and not row['finished']:
-                continue
-            if old.get('provisional') and not (row['finished'] or row['provisional']):
-                continue
-            # A dated official result is stronger than a second outlet's estimate.
-            if (row['scoreProvider']=='英超官方 FPL' and not row['finished'] and not row['provisional']
-                    and old.get('scoreProvider')=='365Scores' and old.get('homeGoals')==row['homeGoals']
-                    and old.get('awayGoals')==row['awayGoals'] and old.get('clock')
-                    and abs((instant(row['scoreUpdatedAt'])-instant(old['scoreUpdatedAt'])).total_seconds())<=120):
-                row = {**row,'clock':old['clock'],'status':old['status'],'clockSource':old['scoreSource']}
-            retained[key] = row
+            retained[key] = choose_score(retained.get(key), row)
     value={'version':1,'checkedAt':at.isoformat(),'providersFailed':failures,'rows':list(retained.values())}
     publish(PATH,value)
     return value
 
 
 def overlay(rows, snapshot):
-    scores = {key_for(r):r for r in snapshot.get('rows',[]) if key_for(r)}
+    scores = {score_key(r):r for r in snapshot.get('rows',[]) if score_key(r)}
     if not scores:
         return rows
     seen = {}
     for r in rows:
-        k=key_for(r)
+        k=score_key(r)
         if k in scores:
             seen[k]=seen.get(k,0)+1
     result=[]
     for row in rows:
-        key=key_for(row)
+        key=score_key(row)
         score=scores.get(key)
         if not score or seen.get(key)!=1 or row.get('finished') and not score.get('finished'):
             result.append(row)

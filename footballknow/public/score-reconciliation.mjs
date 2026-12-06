@@ -26,7 +26,7 @@ export function dailyScore(g){
   return {started:g.started,finished:g.finished,provisional:Boolean(g.provisional),homeGoals,awayGoals,
     result:g.finished&&Number.isInteger(homeGoals)&&Number.isInteger(awayGoals)?homeGoals===awayGoals?'D':homeGoals>awayGoals?'H':'A':null,
     scoreScope:g.scoreScope,state:g.state,status:g.status,clock:g.clock||'',
-    scoreUpdatedAt:observed,updatedAt:observed,scoreSource:g.scoreSource||g.source};
+    scoreUpdatedAt:observed,updatedAt:observed,scoreSource:g.scoreSource||g.source,scoreProvider:g.scoreProvider||null};
 }
 export function reconcileDailyMatches(matches,archive,daily,league,updatedAt){
   return matches.map(m=>{

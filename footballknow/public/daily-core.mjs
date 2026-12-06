@@ -20,7 +20,7 @@ function scoreDisplay(row,now){
   const observed=row.scoreUpdatedAt||row.updatedAt;
   const due=state==='live'||state==='scheduled'&&Date.parse(row.kickoff)<=now;
   const age=now-Date.parse(observed);
-  return {state,status:state==='scheduled'&&due?'已到开赛时间 · 比分待核实':matchStatus({...row,state}),updatedAt:observed,scoreSource:row.scoreSource||row.source,
+  return {state,status:state==='scheduled'&&due?'已到开赛时间 · 比分待核实':matchStatus({...row,state}),updatedAt:observed,scoreSource:row.scoreSource||row.source,scoreProvider:row.scoreProvider||null,
     delayed:due&&(!Number.isFinite(age)||age>180000)};
 }
 export function validDaily(value){

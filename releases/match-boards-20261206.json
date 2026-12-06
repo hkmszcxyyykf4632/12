@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "path": "football/macau_scores.py",
+      "bytes": 3054,
+      "sha256": "d7d55de31bf991f33053b6525f0b799a0fd978d3643be7c1f381a5abc1adc979",
+      "previousSha256": null
+    },
+    {
+      "path": "football/dongqiudi_scores.py",
+      "bytes": 3948,
+      "sha256": "84667f831ff48595cc117e0351c82a5280d2dabc1a164904f98813f4a6a08b14",
+      "previousSha256": null
+    },
+    {
+      "path": "football/live_score_feed.py",
+      "bytes": 10856,
+      "sha256": "dd4febeb1a77043a6ef8166814480b88317cd24f09784d3d40d063d0ccd936d7",
+      "previousSha256": "a3f7018404d9b9337959b2d3a7af4137cd26365555a1a6040d11238d74fb22db"
+    },
+    {
+      "path": "public/daily-core.mjs",
+      "bytes": 4611,
+      "sha256": "28743a7810249e7869b0df937810aa5d5d55654badc1d7c36a2d916ee20039fd",
+      "previousSha256": "6010572e489dcf3bf9f48865848ba8adbae252fda3512d8927c899c55d1a26ea"
+    },
+    {
+      "path": "public/daily-page.mjs",
+      "bytes": 17846,
+      "sha256": "28f7c5a20d2d35e6c00f0b4ee3066b9cdaf1479494021e103d6e9931f60e88f6",
+      "previousSha256": "63a8bd20aa9e84bd441b652031628807a26aff635106d419c8b40f7dcc87c8c2"
+    },
+    {
+      "path": "public/score-reconciliation.mjs",
+      "bytes": 2516,
+      "sha256": "3e91a913d90d242c6a2cd735e6c74d9b1437044186f5f936a9e9e10c363c07c0",
+      "previousSha256": "78bdd5930b79816a24b997f21e3e80e90a7441e1da1b1c1ca4d8acda862d7f23"
+    }
+  ]
+}
